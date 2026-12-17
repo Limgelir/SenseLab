@@ -1,0 +1,96 @@
+@cover.place 遮盖物品|观察动词作用的对象。|一层东西在表面形成遮挡
+Q1.1 Cover the pot with a *lid.|用盖子盖住锅。
+Q1.2 Clouds cover the *sun.|云遮住太阳。
+Q1.3 Please cover the food with *foil.|请用锡纸盖住食物。
+Q1.4 Use a *blanket to cover your *knees.|用毯子盖住膝盖。
+Q1.5 Thick *leaves cover the ground.|厚厚的树叶覆盖地面。
+Q2.1 We need enough *paint to cover the entire *wall.|我们需要足够的油漆刷满整面墙。
+Q2.2 Use this *cloth to cover the old *sofa.|用这块布盖住旧沙发。
+Q2.3 At night they cover the seedlings against *frost.|夜里他们盖上幼苗防霜冻。
+Q2.4 A *scarf can cover both *ears.|围巾能包住双耳。
+Q2.5 Fresh snow will cover our *footprints.|新雪将盖住我们的脚印。
+Q3.1 Old ~newspapers cover the wet *floor.|旧报纸铺满了湿地板。
+Q3.2 The ~reporter used a coat to cover the *lens.|记者用外套遮住镜头。
+Q3.3 During the ~broadcast cover the light with a *cloth.|直播时用布遮住灯。
+Q3.4 ~Headlines in large type cover the entire *window.|大字标题遮住了整扇窗。
+Q3.5 The ~editor used a *sticker to cover a *stain.|编辑用贴纸遮住污渍。
+@cover.report 新闻工作|看主语做这件事是为了什么。|媒体向公众介绍发生的事件
+Q1.1 Journalists cover the *election.|记者报道选举。
+Q1.2 We cover local *news.|我们报道本地新闻。
+Q1.3 Our *reporter will cover the summit.|本报记者将报道峰会。
+Q1.4 Two *networks cover the race.|两家电视网报道比赛。
+Q1.5 The *press will cover the trial.|媒体将报道庭审。
+Q2.1 She flew to Rome to cover the talks for a *magazine.|她飞到罗马为杂志报道会谈。
+Q2.2 Who will cover the festival *live?|谁来现场报道节庆活动？
+Q2.3 A small *crew arrived to cover the launch.|一个小摄制组前来报道发射。
+Q2.4 My first *assignment was to cover a strike.|我的第一个采访任务是报道罢工。
+Q2.5 They cover the tournament from the *studio.|他们在演播室报道锦标赛。
+Q3.1 Despite heavy ~snow we will cover the match *live.|尽管下大雪，我们仍将直播比赛。
+Q3.2 The ~blanket drive drew *reporters to cover the event.|毯子募捐活动吸引了记者来报道。
+Q3.3 From under a ~roof the *journalists cover the storm.|记者们在屋檐下报道风暴。
+Q3.4 A *newspaper sent me to cover the ~flood.|报社派我报道洪灾。
+Q3.5 With the ~lens repaired we can cover the parade for *television.|镜头修好后我们可以为电视台报道游行。
+@concern.worry 焦虑情绪|先分清目标词在这里的词性。|这里表达对某种风险的不安
+Q1.1 Her *voice showed *deep concern.|她的声音流露出深深的忧虑。
+Q1.2 We expressed concern about *safety.|我们表达了对安全的担忧。
+Q1.3 The delay caused *widespread concern.|延误引起普遍担忧。
+Q1.4 There is no *cause for concern.|没有理由担心。
+Q1.5 Parents feel concern about *bullying.|家长担心欺凌现象。
+Q2.1 The news sparked *growing concern.|消息引起越来越多的担忧。
+Q2.2 He called out of concern for my *health.|他担心我的健康而打来电话。
+Q2.3 Her *silence *filled us with concern.|她的沉默让我们担心。
+Q2.4 What began as mild concern became *panic.|轻微的担忧变成了恐慌。
+Q2.5 Officials tried to *ease public concern.|官员试图缓解公众的忧虑。
+Q3.1 The new ~rules caused *considerable concern.|新规引起了相当大的担忧。
+Q3.2 All ~applicants *voiced concern about the *delay.|所有申请人都对延误表示担忧。
+Q3.3 A ~report revealed public concern over *pollution.|报告揭示了公众对污染的担忧。
+Q3.4 Her concern *grew as the ~discussion continued.|随着讨论继续，她越来越担心。
+Q3.5 The ~policy triggered concern about job *losses.|这项政策引发了对失业的担忧。
+@concern.involve 内容范围|找出目标词前后的两部分。|这里说明某项内容与什么人或事有关
+Q1.1 These rules concern ticket *sales.|这些规则涉及门票销售。
+Q1.2 Both chapters concern *trade.|两章都涉及贸易。
+Q1.3 The questions concern your *education.|问题涉及你的教育情况。
+Q1.4 Our talks concern the new *budget.|我们的会谈涉及新预算。
+Q1.5 These changes concern only the *layout.|这些变化只涉及版面。
+Q2.1 Does the letter concern our *visit?|信里谈到我们的访问了吗？
+Q2.2 Most of the files concern land *ownership.|大部分文件涉及土地所有权。
+Q2.3 The final two items concern office *hours.|最后两项涉及办公时间。
+Q2.4 Several clauses concern the *transfer of shares.|几项条款涉及股份转让。
+Q2.5 None of these notes concern the *schedule.|这些笔记都不涉及日程。
+Q3.1 The ~safety guidelines concern three types of *equipment.|安全指南涉及三类设备。
+Q3.2 Both ~alarming headlines concern the same *event.|两条令人不安的标题涉及同一事件。
+Q3.3 Two ~urgent *calls concern a missing *shipment.|两通紧急电话都涉及失踪的货物。
+Q3.4 The ~risk assessments concern only coastal *areas.|风险评估只涉及沿海地区。
+Q3.5 Many questions about ~anxiety concern sleep *patterns.|许多关于焦虑的问题涉及睡眠模式。
+@reflect.return 光声传播|留意有没有实体表面。|光线或声波碰到表面后返回
+Q1.1 Mirrors reflect *light.|镜子反射光线。
+Q1.2 White walls reflect *sunlight.|白墙反射阳光。
+Q1.3 Cliffs reflect *sound.|悬崖反射声音。
+Q1.4 Still pools reflect the *sky.|平静的水池映出天空。
+Q1.5 Her glasses reflect the *lamp.|她的眼镜映出灯光。
+Q2.1 Smooth tiles reflect more *light than rough ones.|光滑瓷砖比粗糙的反光更多。
+Q2.2 The *windows reflect the buildings opposite.|窗户映出对面的楼。
+Q2.3 Some clouds reflect *heat back into *space.|一些云把热量反射回太空。
+Q2.4 Road signs reflect car *headlights.|路标反射车灯的光。
+Q2.5 These panels reflect *music toward the audience.|这些面板将乐声反射向观众。
+Q3.1 The ~survey measured how well roofs reflect *sunlight.|调查测量了屋顶反射阳光的能力。
+Q3.2 Despite ~changes in color the walls still reflect *sound.|虽然颜色变了，墙壁仍反射声音。
+Q3.3 The ~chart shows which materials reflect *heat.|图表显示哪些材料反射热量。
+Q3.4 New ~designs use glass to reflect *daylight.|新设计用玻璃反射日光。
+Q3.5 Our ~data show that these surfaces reflect radio *waves.|数据表明这些表面反射无线电波。
+@reflect.show 现象与信息|想想后文有没有抽象的特征。|具体表现揭示了背后的情况
+Q1.1 Prices reflect *demand.|价格反映需求。
+Q1.2 Her choices reflect her *values.|她的选择反映出价值观。
+Q1.3 The results reflect real *progress.|结果反映了实际进步。
+Q1.4 Clothes can reflect *personality.|衣服能反映个性。
+Q1.5 Polls reflect public *opinion.|民调反映民意。
+Q2.1 Sales often reflect seasonal *changes.|销量常反映季节变化。
+Q2.2 These scores may reflect a lack of *sleep.|分数可能反映睡眠不足。
+Q2.3 The stories reflect *life in *poverty.|故事反映了贫困生活。
+Q2.4 His actions reflect a strong sense of *duty.|他的行动体现了责任感。
+Q2.5 The figures fail to reflect hidden *costs.|这些数字没有反映隐性成本。
+Q3.1 Her ~mirror collection may reflect a *love of *design.|她的镜子收藏或许体现了对设计的热爱。
+Q3.2 High ~lighting bills reflect rising energy *prices.|高额照明账单反映能源涨价。
+Q3.3 The ~glass towers reflect the *wealth of the city.|玻璃塔楼体现城市的富裕。
+Q3.4 Changing ~colors in the map reflect population *growth.|地图上的颜色变化反映人口增长。
+Q3.5 The ~sound of his voice seemed to reflect his *mood.|他说话的声音似乎反映了心情。

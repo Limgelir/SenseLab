@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:">
+<title>词境 · 3.2 人工抽查</title>
+<style>
+:root{color-scheme:light;--ink:#1c3040;--muted:#556977;--green:#08665c;--line:#d5dfdc;--mint:#e2f4ef;--rust:#963f16}
+*{box-sizing:border-box}
+body{margin:0;background:#f4f5ef;color:var(--ink);font:16px/1.65 system-ui,"Microsoft YaHei",sans-serif}
+main{max-width:920px;margin:auto;padding:34px 24px}
+header,nav,.row,.end{display:flex;align-items:center;gap:12px;flex-wrap:wrap;justify-content:space-between}
+header{border-bottom:1px solid var(--line);padding-bottom:22px}
+h1{font-size:24px;margin:4px 0 0}h2{font:600 34px/1.2 Georgia,serif;margin:8px 0 0}
+.eyebrow,#status,.tiny{color:var(--green);font:bold 12px/1.6 system-ui;letter-spacing:.08em}
+button,select,textarea{font:inherit;border:1px solid #b7cbc8;border-radius:10px;color:var(--ink);background:white;padding:9px 15px}
+button,select{cursor:pointer}button:disabled{cursor:default;opacity:.48}
+button:not(:disabled):hover{border-color:var(--green);box-shadow:0 0 0 1px var(--green)}
+button:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid #277bdb;outline-offset:2px}
+.active,.primary{background:var(--green);color:white;border-color:var(--green)}
+.secondary{background:var(--mint);color:var(--green);font-weight:bold}
+nav{margin:24px 0 12px}
+#dots{display:grid;grid-template-columns:repeat(9,1fr);gap:7px;margin-bottom:16px}
+#dots button{font-size:13px;padding:8px 0;border-radius:8px}
+#dots [aria-current=true]{outline:2px solid var(--ink);outline-offset:1px}
+.pass{background:var(--mint);color:var(--green)}
+.flag{background:#ffeedc;border-color:#dcab81;color:var(--rust)}
+article{background:white;padding:28px 32px;border-radius:17px;border:1px solid var(--line);box-shadow:0 4px 20px #334a4006}
+p{margin:.45em 0}small,.sub,footer{font-size:14px;color:var(--muted)}
+#sentence{font:23px/2.05 Georgia,serif;padding:14px 0 16px;overflow-wrap:anywhere}
+#sentence button,#sentence strong{font:inherit;color:inherit;border-radius:5px;line-height:1.5;padding:0 3px;border:0;border-bottom:1px dashed #9db6bf}
+#sentence strong{color:var(--green);border:0;font-weight:bold;background:var(--mint)}
+#sentence .picked{background:#fde7ca;color:#75430f;border-color:#c47f33}
+#sentence .proof{box-shadow:inset 0 -3px var(--green)}
+#sentence button:disabled{opacity:1}
+#choices{display:flex;gap:12px;margin-bottom:20px}
+#choices button{flex:1;font-size:17px;padding:13px 3px}
+#choices button:disabled{opacity:1}
+#answer{padding:15px 18px;margin-top:15px;background:#f4f8f6;border-radius:10px}
+#verdict{font-weight:bold;color:var(--green)}
+#why{font-size:15px}#detail{overflow-wrap:anywhere;font-size:13px;color:var(--muted)}
+textarea{width:100%;margin:10px 0;resize:vertical}#actions{display:flex;gap:10px;flex-wrap:wrap}
+#alert{color:var(--rust);font-size:14px}
+.end{margin:16px 0}footer{border-top:1px solid var(--line);margin-top:24px;padding-top:14px}
+@media(max-width:620px){main{padding:15px 12px}article{padding:18px}#dots{grid-template-columns:repeat(3,1fr)}#sentence{font-size:21px}h2{font-size:29px}button,select{font-size:14px;padding:9px 11px}nav{margin-top:15px}}
+</style></head>
+<body>
+<main>
+<header><div><div class="eyebrow">词境　/　SENSELAB　 ·　练习 v2</div><h1>题库人工抽查</h1></div>
+<div class="row"><span id="status"></span><button id="export">导出记录</button></div></header>
+<nav><label>批次　<select id="batch" aria-label="批次"></select></label><span class="sub" id="local"></span></nav>
+<div id="dots" aria-label="本批九个难度组合"></div>
+<article>
+<div class="row"><div class="tiny" id="tag"></div><span id="result"></span></div>
+<h2 id="word"></h2>
+<p class="sub">先独立选义，再点选 1～2 个英文依据词。再点一次可取消。</p>
+<div id="sentence"></div>
+<div id="choices"></div>
+<div class="row" id="submit"><span id="selected" class="sub"></span><button class="primary" id="reveal">核对答案</button></div>
+<div id="answer" hidden>
+<div id="verdict"></div><p id="translation"></p><p id="why"></p><p id="detail"></p>
+</div>
+<div id="audit" hidden>
+<p class="sub">逐项核对英文是否自然、词义是否唯一、线索能否支持答案、翻译和解析是否准确。选错也请独立评价题目。</p>
+<textarea id="note" rows="2" aria-label="抽查意见" placeholder="记录疑问或理由。标记返工时请写明原因。"></textarea>
+<div id="actions"><button id="pass" class="primary">确认通过</button><button id="flag" class="flag">标记返工</button></div>
+</div>
+<p id="alert" role="status"></p>
+</article>
+<div class="end"><button id="back">上一题</button><button id="pending">首个未审核</button><button id="next">下一题</button></div>
+<footer><p>每批 9 题，共 180 题。绿色为已通过，橙色为待返工。抽查结果只在此浏览器本地保存，请定期导出 JSON 文件。</p>
+<p id="version"></p></footer>
+</main>
+<script>
+'use strict';
+const data=/*SAMPLE_DATA*/null;
+const $=id=>document.getElementById(id);
+const questions=data.questions,key='senselab-review-'+data.hash;
+let log={},cursor=0,picked=[],choice=null;
+try {log=JSON.parse(localStorage.getItem(key)||'{}')||{};} catch {}
+const current=()=>questions[cursor];
+function button(parent,text,click,style=''){
+  const b=document.createElement('button'); b.textContent=text; b.onclick=click;b.className=style;
+  $(parent).append(b);return b;
+}
+function persist(){
+  try{localStorage.setItem(key,JSON.stringify(log));}
+  catch{ $('version').textContent='浏览器未允许本地保存，请在关闭前导出记录。'; }
+}
+function tally(){
+  const results=questions.map(q=>log[q.questionId]?.status);
+  const passed=results.filter(s=>s==='pass').length, flagged=results.filter(s=>s==='flag').length;
+  $('status').textContent='已审核 '+(passed+flagged)+' / 180　返工 '+flagged;
+  $('local').textContent='本批已审 '+results.slice(cursor-cursor%9,cursor-cursor%9+9).filter(Boolean).length+' / 9';
+  $('dots').replaceChildren();
+  for(let i=cursor-cursor%9;i<cursor-cursor%9+9;i++){
+    const q=questions[i],status=results[i];
+    const b=button('dots',q.wordLevel+' / '+q.questionLevel,()=>go(i),status);
+    b.setAttribute('aria-current',String(cursor===i));
+    if(status)b.setAttribute('aria-label',b.textContent+(status==='pass'?' 已通过':' 待返工'));
+  }
+}
+function go(i){
+  if(i<0||i>=questions.length)return;
+  cursor=i;const q=current(),saved=log[q.questionId];
+  picked=saved?[...saved.indices]:[];choice=saved?.choice??null;
+  $('batch').value=q.batch;
+  $('tag').textContent='第 '+(cursor+1)+' 题　·　'+q.wordLevel+' / '+q.questionLevel;
+  $('word').textContent=q.wordId;$('alert').textContent='';
+  $('note').value=saved?.note||'';
+  $('back').disabled=i===0;$('next').disabled=i===questions.length-1;
+  tally();paint();
+}
+function paint(){
+  const q=current(),saved=log[q.questionId];
+  $('sentence').replaceChildren();$('choices').replaceChildren();
+  let k=0;
+  for(const part of q.sentence.match(/[a-z]+|[^a-z]+/ig)){
+    if(!/^[a-z]/i.test(part)){$('sentence').append(part);continue;}
+    const n=k++;
+    if(n===q.targetIndex){
+      const mark=document.createElement('strong');mark.textContent=part;$('sentence').append(mark);continue;
+    }
+    const b=button('sentence',part,()=>{
+      if(picked.includes(n)) picked=picked.filter(p=>p!==n);
+      else if(picked.length<2)picked.push(n);
+      else {$('alert').textContent='最多两个依据词，请先取消一个。';return;}
+      $('alert').textContent='';paint();
+    });
+    b.classList.toggle('picked',picked.includes(n));b.setAttribute('aria-pressed',String(picked.includes(n)));
+    b.classList.toggle('proof',!!saved&&q.cueIndices.includes(n));b.disabled=!!saved;
+  }
+  q.options.forEach((label,i)=>{
+    const b=button('choices','AB'[i]+'. '+label,()=>{choice=i;paint();},choice===i?'active':'');
+    b.disabled=!!saved;b.setAttribute('aria-pressed',String(choice===i));
+  });
+  $('selected').textContent='已选依据 '+picked.length+' / 2';
+  $('reveal').disabled=choice===null||!picked.length;
+  $('submit').hidden=!!saved;$('submit').style.display=saved?'none':'';
+  $('answer').hidden=$('audit').hidden=!saved;
+  $('result').textContent=({pass:'已通过',flag:'待返工'})[saved?.status]||'';
+  if(!saved)return;
+  $('verdict').textContent='参考选项 '+('AB'[q.answer])+' · '+q.options[q.answer]+'　'+
+    (choice===q.answer?'词义一致':'词义不同')+' / '+(picked.some(p=>q.cueIndices.includes(p))?'命中参考词':'依据不同');
+  $('translation').textContent=q.translation;$('why').textContent=q.explanation;
+  $('detail').textContent='橙底是你的依据，绿线是参考依据。'+(q.hint?'引导提示为“'+q.hint+'”　':'')+q.questionId;
+}
+$('reveal').onclick=()=>{
+  log[current().questionId]={choice,indices:[...picked],status:null,note:'',answeredAt:new Date().toISOString()};
+  persist();paint();
+};
+$('note').oninput=()=>{
+  const entry=log[current().questionId]; entry.note=$('note').value.trim();entry.status=null;delete entry.checkedAt;
+  persist();tally();$('result').textContent='请重新确认';$('alert').textContent='';
+};
+function decide(status){
+  const entry=log[current().questionId];
+  if(status==='flag'&&!entry.note){$('alert').textContent='请先写明需要返工的原因。';$('note').focus();return;}
+  entry.status=status;entry.checkedAt=new Date().toISOString();persist();go(cursor);$('alert').textContent='已记录，可切换到下一题。';
+}
+$('flag').onclick=()=>decide('flag');$('pass').onclick=()=>decide('pass');
+$('back').onclick=()=>go(cursor-1);$('next').onclick=()=>go(cursor+1);
+$('pending').onclick=()=>{
+  const i=questions.findIndex(q=>!log[q.questionId]?.status);
+  if(i<0)$('alert').textContent='抽查记录已齐，请查看返工数并导出。';else go(i);
+};
+$('export').onclick=()=>{
+  const rows=questions.map(q=>{
+    const entry=log[q.questionId];
+    return {questionId:q.questionId,batch:q.batch,word:q.wordId,level:q.questionLevel,wordLevel:q.wordLevel,
+      ...entry,selectedSense:entry?q.choiceIds[entry.choice]:null,
+      ...(entry?{correctSense:q.correctSense,cueIndices:q.cueIndices}:{})};
+  });
+  const a=document.createElement('a');
+  a.href=URL.createObjectURL(new Blob([JSON.stringify({packSha256:data.hash,exportedAt:new Date().toISOString(),rows},null,2)],{type:'application/json'}));
+  a.download='SenseLab-review-'+Date.now()+'.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),2000);
+};
+for(let i=0;i<questions.length;i+=9){
+  const b=questions[i].batch;$('batch').add(new Option(b+'　'+questions[i].wordId,b));
+}
+$('batch').onchange=()=>go($('batch').selectedIndex*9);
+$('version').textContent='本地抽查工具 · 题包指纹 '+data.hash.slice(0,16)+' · 不写入 App 或服务端';
+go(0);
+</script></body></html>

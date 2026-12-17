@@ -1,0 +1,96 @@
+@record.entry 信息存档|判断它保存的是信息还是某种极值。|这里指保存下来供查阅的资料
+Q1.1 Keep a *written record of each *payment.|保留每次付款的书面记录。
+Q1.2 The doctor updated my *medical record.|医生更新了我的病历。
+Q1.3 This file contains a record of *attendance.|文件中有出勤记录。
+Q1.4 The *birth record lists both *parents.|出生记录列有父母双方。
+Q1.5 We found an official record of the *sale.|我们找到了销售的正式记录。
+Q2.1 No record of the call was *saved.|这次通话没有留下记录。
+Q2.2 The *museum holds a record of every *donation.|博物馆保存每笔捐赠的记录。
+Q2.3 She requested a copy of her *dental record.|她申请了牙科病历的副本。
+Q2.4 One record was missing from the *database.|数据库少了一条记录。
+Q2.5 The diary provides a detailed record of his *journey.|日记详细记录了他的旅程。
+Q3.1 Each ~runner has a medical record on *file.|每位跑者都有病历存档。
+Q3.2 The ~champion kept a written record of daily *expenses.|冠军每天书面记录开销。
+Q3.3 We found a record of ~race entries in the *archive.|我们在档案中找到了参赛报名记录。
+Q3.4 The ~fastest train left no record of passenger *names.|最快的列车没有留下乘客姓名记录。
+Q3.5 The ~swimmer asked for her vaccination record from the *clinic.|游泳选手向诊所索要接种记录。
+@record.best 刷新最佳成绩|留心是否有人超越先前的成绩。|这里指某项表现曾达到的最高水平
+Q1.1 She *broke the world record.|她打破了世界纪录。
+Q1.2 He *set a new record for *speed.|他创造了速度新纪录。
+Q1.3 Our national record stands *unbeaten.|全国纪录至今无人打破。
+Q1.4 They *beat the record by two *seconds.|他们以两秒优势打破纪录。
+Q1.5 Who holds the *high *jump record?|谁保持着跳高纪录？
+Q2.1 No team has ever *matched that record.|从未有队伍追平那项纪录。
+Q2.2 Her *winning time was just *short of the record.|她的夺冠成绩离纪录只差一点。
+Q2.3 The city *set a record for the *highest temperature.|这座城市创下了最高温纪录。
+Q2.4 A teenager *shattered a record that had *stood for decades.|一名少年打破了保持数十年的纪录。
+Q2.5 One more goal would *break the club scoring record.|再进一球就会打破俱乐部进球纪录。
+Q3.1 The ~newspaper reported that our team *broke the relay record.|报纸报道我们队打破了接力纪录。
+Q3.2 Sales figures in the ~report *exceeded the previous record.|报告中的销量超过了原有纪录。
+Q3.3 Her ~diary describes the day she *set a world record.|日记记述了她创造世界纪录的那天。
+Q3.4 A ~document confirms that he still *holds the national record.|一份文件证实他仍保持全国纪录。
+Q3.5 The ~database shows the record was *broken twice.|数据库显示该纪录被打破了两次。
+@reference.mention 话语提及|谁在什么场合说到了什么事？|说话或行文时顺带谈到某件事
+Q1.1 He *made no reference to the *delay.|他没提延误。
+Q1.2 Her speech included a *brief reference to her *childhood.|她演讲时略提了童年。
+Q1.3 I missed the reference to our *trip.|我没听出谈话中提到了我们的旅行。
+Q1.4 She made a *passing reference to the *weather.|她顺口提了天气。
+Q1.5 His *joke contained a reference to *football.|他的笑话里提到了足球。
+Q2.1 Nobody understood his *indirect reference to the *scandal.|没人听懂他对丑闻的暗指。
+Q2.2 She avoided any reference to her *age.|她避而不谈年龄。
+Q2.3 My reference to the *wedding *surprised him.|我提到婚礼让他吃了一惊。
+Q2.4 There was a *playful reference to his hat in the *toast.|祝酒词里打趣地提到他的帽子。
+Q2.5 A single reference to *money ended the *conversation.|一提钱谈话就结束了。
+Q3.1 The ~author made a *casual reference to her *dog.|作者随口提起她的狗。
+Q3.2 In the ~library he *made no reference to our *argument.|在图书馆里他没提我们的争执。
+Q3.3 The ~professor dropped a *joking reference to his *holiday.|教授开玩笑提起他的假期。
+Q3.4 At the ~book launch her reference to *home made us smile.|新书发布会上她提到家乡让我们微笑。
+Q3.5 During the ~lecture he made a *passing reference to *lunch.|讲座中他顺口提了午餐。
+@reference.source 文献著录|看看对象是否带有作者、刊名等出版信息。|这里指供查证出处的文献条目
+Q1.1 Each reference must include the *publisher.|每条参考文献必须包括出版方。
+Q1.2 The last reference lacks a publication *date.|最后一条参考文献缺少出版日期。
+Q1.3 Add this reference to the *bibliography.|把这条参考文献加到书目里。
+Q1.4 The reference lists two *authors.|该参考文献列有两位作者。
+Q1.5 Format each reference in *APA style.|每条参考文献采用美国心理学会格式。
+Q2.1 A missing *page *number made the reference hard to trace.|页码缺失让这条文献很难追溯。
+Q2.2 I checked the journal *title in the first reference.|我核对了第一条参考文献中的期刊名。
+Q2.3 The editor moved one reference to the final *bibliography.|编辑把一条参考文献移到文末书目。
+Q2.4 One reference contained an invalid *DOI.|一条参考文献的数字对象标识符无效。
+Q2.5 We corrected the *volume *number in that reference.|我们更正了那条文献里的卷号。
+Q3.1 The ~speech transcript ends with a reference listing the *publisher.|演讲稿以一条列有出版方的参考文献结尾。
+Q3.2 The ~joke came from a *book listed as reference *seven.|这个笑话来自第七条参考文献列出的书。
+Q3.3 A ~brief article served as the only reference in our *bibliography.|一篇短文是我们书目中唯一的参考文献。
+Q3.4 After the ~talk I fixed a misspelled *surname in the reference.|演讲后我更正了参考文献中拼错的姓。
+Q3.5 The ~discussion paper gives a *DOI for every reference.|讨论稿给每条参考文献提供了数字对象标识符。
+@contract.agreement 签订协议|目标词前面有没有限定词？|这里指约定双方权利义务的文件
+Q1.1 Please *sign the contract.|请签合同。
+Q1.2 My employment contract *expires soon.|我的劳动合同快到期了。
+Q1.3 They *renewed the rental contract.|他们续签了租房合同。
+Q1.4 Read the contract *terms.|阅读合同条款。
+Q1.5 Both *parties accepted the contract.|双方接受了合同。
+Q2.1 A lawyer reviewed every *clause in the contract.|律师审查了合同中的每一项条款。
+Q2.2 We can cancel the contract without a *penalty.|我们可以解除合同而不付违约金。
+Q2.3 The supplier refused to *negotiate a new contract.|供应商拒绝商谈新合同。
+Q2.4 One *signature was missing from the contract.|合同上少了一个签名。
+Q2.5 The contract requires payment in *advance.|合同要求预付款。
+Q3.1 The ~metal factory *won a *supply contract.|金属厂拿下了供货合同。
+Q3.2 The contract includes a *clause about ~temperature.|合同里有一项关于温度的条款。
+Q3.3 The ~cooling system is covered by a *service contract.|冷却系统受服务合同保障。
+Q3.4 Even as orders ~shrink the contract remains *valid.|虽然订单减少，合同仍有效。
+Q3.5 The ~muscle study requires a *signed contract.|肌肉研究要求签署合同。
+@contract.shrink 物理收缩|注意动作前后的尺寸变化。|材料或组织变小、变紧或变短
+Q1.1 Metals contract when *cooled.|金属遇冷收缩。
+Q1.2 Muscles contract and *relax.|肌肉收缩再放松。
+Q1.3 These pipes contract in *winter.|这些管子冬天收缩。
+Q1.4 Your pupils contract in bright *light.|你的瞳孔在强光下收缩。
+Q1.5 The fibers contract as they *dry.|纤维干燥时收缩。
+Q2.1 Watch the rubber band contract when *released.|看橡皮筋松开时收缩。
+Q2.2 Cold can make blood *vessels contract.|寒冷会使血管收缩。
+Q2.3 Some fabrics contract after *washing.|有些织物洗后缩水。
+Q2.4 When we breathe in the chest *muscles contract.|吸气时胸肌收缩。
+Q2.5 The rails *expand by day and contract at *night.|铁轨白天膨胀夜间收缩。
+Q3.1 The ~builder warned that the wood might contract in dry *air.|建筑商提醒木材在干燥空气里可能收缩。
+Q3.2 The ~terms describe how much these seals contract in the *cold.|条款描述了这些密封圈遇冷收缩的程度。
+Q3.3 Our ~supplier says the plastic will contract as it *cools.|供应商说塑料冷却时会收缩。
+Q3.4 While ~signing his name he felt his fingers contract in a *spasm.|签名时他感到手指痉挛收紧。
+Q3.5 The ~agreement specifies how far the joints may contract in *winter.|协议规定了接缝冬天允许收缩的幅度。

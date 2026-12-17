@@ -1,0 +1,294 @@
+@watch.clock
+#gift
+My grandmother gave me a gold watch.
+A silver watch made a lovely present.
+We chose a waterproof watch for his birthday.
+Her graduation gift was a watch with a gold band.
+He treasures the watch his father left him.
+#time
+I checked my watch before leaving.
+Your watch runs a minute slow.
+My watch showed half past six.
+Does this watch keep accurate time?
+According to her watch we were early.
+#repair
+The watch needs a fresh battery.
+A jeweler repaired my broken watch.
+Water damaged the inside of his watch.
+This watch needs a stronger strap.
+My old watch stopped at midnight.
+#sport
+Runners use a digital watch during training.
+His watch recorded the final lap.
+She wore a sports watch while swimming.
+This watch measures distance and speed.
+I started the timer on my watch.
+#style
+Her leather watch strap matches her shoes.
+That elegant watch suits your wrist.
+He prefers a watch with large numbers.
+My new watch has a blue face.
+She wears a slim watch to work.
+#loss
+I lost my watch at the beach.
+Someone found a watch beneath the seat.
+His missing watch turned up inside a shoe.
+Is that your watch on the shelf?
+She slipped her watch into a drawer.
+#shopping
+The jeweler showed me an expensive watch.
+How much does this gold watch cost?
+Each watch comes with a spare band.
+We compared several famous watch brands.
+He saved enough to buy a mechanical watch.
+#travel
+Set your watch to local time.
+My watch alarm rang before sunrise.
+Tourists checked a pocket watch for the time.
+His watch still displayed London time.
+The guide glanced at her watch impatiently.
+@watch.look
+#movie
+We often watch movies after dinner.
+Which film should we watch tonight?
+Students can watch the documentary online.
+I stayed to watch the final scene.
+Friends gathered to watch a new comedy.
+#sports
+Thousands came to watch our team play.
+Fans watch the race from nearby hills.
+Shall we watch football together tomorrow?
+We prefer to watch matches live.
+Children love to watch the swimmers compete.
+#nature
+Visitors watch birds through binoculars.
+I like to watch clouds drift past.
+They sat quietly to watch wild deer.
+Scientists watch the animals at night.
+We could watch dolphins from the boat.
+#television
+Parents rarely watch daytime television.
+Do you watch the evening news?
+My sisters watch cartoons before school.
+I often watch cooking shows with friends.
+People across town will watch the broadcast.
+#stage
+Crowds gathered to watch dancers perform.
+We bought tickets to watch a play.
+You can watch rehearsals from upstairs.
+Her family came to watch her sing.
+Tourists stopped to watch street performers.
+#sky
+Let us watch the sun rise.
+Neighbors went outside to watch the fireworks.
+We lay back to watch the stars.
+Tourists watch balloons float above the valley.
+Would you like to watch the eclipse?
+#tutorial
+Students watch a short video before class.
+Beginners can watch an expert solve problems.
+We use tablets to watch recorded lectures.
+You may watch the demonstration twice.
+I paused to watch her technique closely.
+#street
+Children watch buses pass their window.
+I sat outside to watch people dance.
+From here we can watch ships arrive.
+Pedestrians stopped to watch the parade.
+We climbed higher to watch the procession.
+@state.condition
+#repair
+The cottage was in a terrible state.
+Inspectors reported the poor state of the roof.
+Repairs restored the building to its original state.
+What state is the kitchen in now?
+The fence remains in a dangerous state.
+#mood
+The news left everyone in a confused state.
+Music improved her emotional state.
+His expression revealed a nervous state of mind.
+I found him in a cheerful state.
+Her calm mental state surprised us.
+#science
+Water changes from a liquid to a solid state.
+Heating alters the physical state of wax.
+The metal remained in a liquid state.
+Each sample returned to its initial state.
+Ice represents water in its frozen state.
+#nature
+Researchers studied the state of local forests.
+Pollution worsened the river's already fragile state.
+We documented the current state of the beach.
+The reserve returned to a natural state.
+Photographs show the lake's original state.
+#economy
+Economists discussed the weak state of trade.
+Jobs reflect the general state of the economy.
+What explains the present state of business?
+Local markets remain in a healthy state.
+These figures reveal the true state of public finances.
+#equipment
+Check the state of your tires regularly.
+The machine reached a stable operating state.
+Engineers examined the battery's current state.
+The equipment arrived in a damaged state.
+Nobody knew the true state of the engine.
+#room
+Clothes lay everywhere in a state of disorder.
+My room was in a shocking state.
+Visitors complained about the dirty state of the hall.
+The kitchen remained in a messy state overnight.
+Books lay in a sorry state after the leak.
+#team
+The team arrived in an anxious state.
+His physical state improved with rest.
+Coaches assessed each player's mental state.
+Defeat left the players in a miserable state.
+Supporters worried about the current state of their club.
+@state.say
+#forms
+Please state your full name clearly.
+Applicants should state their date of birth.
+You must state where you live.
+Remember to state your preferred contact method.
+Can you state your occupation for the record?
+#essay
+State your argument in the introduction.
+Writers should state their main ideas clearly.
+Please state why you support this view.
+Each paragraph should state one central point.
+I forgot to state my conclusion explicitly.
+#research
+Authors must state their research questions.
+We should state our assumptions before analysis.
+Reports usually state the purpose of each experiment.
+State whether your results support the theory.
+Can you state the problem in plain language?
+#meeting
+Members may state their opinions freely.
+The chair invited me to state my concerns.
+Please state which proposal you favor.
+Both sides will state their demands tomorrow.
+Representatives should state any personal interest in advance.
+#rules
+The instructions state when registration begins.
+Regulations state that visitors need identification.
+Our guidelines state the maximum file size.
+Tickets clearly state where passengers should wait.
+Does the agreement state who pays for repairs?
+#law
+Witnesses should state what they remember.
+Could you state your reasons for leaving?
+The judge asked him to state the facts.
+Both lawyers will state their cases briefly.
+Officers should state the grounds for refusal.
+#service
+Customers should state their order number.
+Please state how many seats you need.
+Guests must state any special requirements.
+Did you state your complaint in writing?
+Callers should state the reason for their request.
+#news
+Officials refused to state the total cost.
+The reports state that sales increased.
+Several newspapers state the same facts.
+Can reporters state who supplied this information?
+Authorities will state their decision publicly.
+@engage.involve
+#class
+Teachers use games to engage reluctant learners.
+Questions engage children in active discussion.
+Can we engage everyone in this lesson?
+Stories help engage students during class.
+Our goal is to engage pupils in reading.
+#town
+Local councils engage residents in planning.
+Surveys can engage citizens in public decisions.
+We hope to engage families in neighborhood projects.
+Festivals engage newcomers in community life.
+How can volunteers engage more local people?
+#audience
+Actors engage the audience through direct questions.
+Speakers use humor to engage listeners.
+Good hosts engage guests in conversation.
+The performance aims to engage children in singing.
+Stories can engage viewers in deeper reflection.
+#research
+Universities engage students in real research.
+Museums engage visitors in scientific experiments.
+We use field trips to engage young scientists.
+Citizen projects engage volunteers in collecting data.
+Researchers engage farmers in testing new methods.
+#work
+Managers should engage employees in decision making.
+Weekly meetings engage staff in planning.
+We need to engage colleagues in training.
+Leaders engage workers through open discussion.
+Small teams engage everyone in solving problems.
+#family
+Schools engage parents in classroom activities.
+Reading projects engage whole families.
+Volunteers engage children in outdoor play.
+How do we engage fathers in school life?
+Simple games engage adults and children together.
+#online
+Polls engage readers in online debate.
+Interactive maps engage users in exploring cities.
+Our videos engage viewers through weekly challenges.
+We aim to engage teenagers in creative writing.
+Digital tools can engage visitors in learning.
+#culture
+Local artists engage children in painting.
+Sports clubs engage young people in teamwork.
+Libraries engage readers through book discussions.
+Groups use music to engage older residents.
+Theater workshops engage students in creating plays.
+@engage.hire
+#law
+We plan to engage a lawyer next week.
+Clients often engage legal advisers for negotiations.
+The company paid to engage outside counsel.
+Should I engage a specialist attorney?
+Both sides agreed to engage independent lawyers.
+#building
+They decided to engage a professional architect.
+We must engage contractors to repair the roof.
+Owners can engage builders at a fixed price.
+The council will engage an engineer on contract.
+Our budget allows us to engage a designer.
+#music
+Couples often engage musicians for weddings.
+We lack the funds to engage a pianist.
+Organizers will engage a singer for the ceremony.
+The hotel plans to engage a jazz band.
+We paid a fee to engage local performers.
+#education
+Parents sometimes engage private tutors.
+We could engage a teacher for evening lessons.
+Colleges engage visiting lecturers on short contracts.
+They intend to engage a paid instructor.
+The school will engage a coach for summer.
+#accounts
+Directors voted to engage an independent auditor.
+Small businesses often engage accountants at tax time.
+We need funds to engage a financial adviser.
+Trustees may engage consultants for a fee.
+The firm will engage a tax specialist.
+#translation
+Organizers hope to engage a professional interpreter.
+We should engage a translator for this book.
+The agency helped us engage bilingual guides.
+Delegates paid to engage an interpreter for talks.
+Publishers engage freelance editors under contract.
+#events
+Let us engage a photographer for graduation.
+We agreed to engage a professional host.
+They set aside money to engage a caterer.
+Hotels engage decorators before major events.
+Can the club engage a paid event planner?
+#technology
+Firms engage programmers for temporary projects.
+The startup chose to engage a software consultant.
+They intend to engage an outside technician.
+Managers approved funds to engage web designers.
+We will engage an expert under contract.

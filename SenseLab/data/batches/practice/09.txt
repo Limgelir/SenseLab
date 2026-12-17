@@ -1,0 +1,96 @@
+@point.idea 观点交流|目标词可以被讨论，还是可以被标记？|这里指说话者提出的看法
+Q1.1 I *agree with your point.|我赞同你的观点。
+Q1.2 She made a *valid point.|她提出了合理的观点。
+Q1.3 His point sparked *debate.|他的观点引发了辩论。
+Q1.4 Please *explain your point.|请解释你的观点。
+Q1.5 That is an *interesting point.|这个观点很有意思。
+Q2.1 No evidence *supports his point.|没有证据支持他的观点。
+Q2.2 You missed the point of my *argument.|你没抓住我的论点。
+Q2.3 The speaker *repeated her last point.|发言人重复了最后一个观点。
+Q2.4 A short example *illustrates my point.|一个简短例子可以说明我的观点。
+Q2.5 I see your point but *disagree.|我明白你的观点但不赞同。
+Q3.1 The ~map helps *prove my point.|地图有助于证明我的观点。
+Q3.2 At the ~gate she raised an *important point.|在门口她提出了重要的看法。
+Q3.3 I *accept his point about the new ~location.|我接受他对新地点的看法。
+Q3.4 The ~guide *made a *good point about safety.|导游对安全提出了很好的见解。
+Q3.5 At the ~crossing he made a point I could not *refute.|在路口他提出了一个我无法反驳的观点。
+@point.location 地点定位|看它能否用坐标表示。|这里指空间中可以找到的地点
+Q1.1 This is our *meeting point.|这是我们的集合点。
+Q1.2 Mark the point on the *map.|在地图上标出该点。
+Q1.3 We reached the highest point on the *hill.|我们到了山丘最高点。
+Q1.4 Our starting point is the *gate.|我们的起点是大门。
+Q1.5 Two roads *meet at this point.|两条路在此交汇。
+Q2.1 The boat left from a point *upstream.|船从上游某处出发。
+Q2.2 We chose a point midway between two *bridges.|我们选了两桥中间的一个地点。
+Q2.3 The *coordinates identify a single point.|这组坐标标出一个点。
+Q2.4 At the narrowest point the *river is shallow.|河面最窄处水很浅。
+Q2.5 Follow the path to the *viewing point.|沿小路走到观景点。
+Q3.1 After much ~debate we marked the *pickup point.|经过争论我们标出了接人地点。
+Q3.2 We ~agreed to meet at the point where the *paths cross.|我们商定在小路交叉处见面。
+Q3.3 His ~argument began at the *entry point to the park.|他在公园入口处和人争了起来。
+Q3.4 The ~speaker stood at the central point of the *stage.|演讲者站在舞台中心。
+Q3.5 I ~explained how to reach the *exit point.|我解释了如何到达出口。
+@object.thing 有形物件|先判断目标词在句中是什么词性。|这里是有形状或占据空间的东西
+Q1.1 A round object *rolled away.|一个圆东西滚走了。
+Q1.2 I lifted a *heavy object.|我举起一个重物。
+Q1.3 Something hit a *solid object.|有东西撞上了硬物。
+Q1.4 A strange object *floated nearby.|附近漂着一个奇怪的物体。
+Q1.5 Never touch a *sharp object.|切勿触摸尖锐物。
+Q2.1 The object cast a long *shadow.|那个物体投下长长的影子。
+Q2.2 A small object *blocked the pipe.|一个小物件堵住了管道。
+Q2.3 We could barely *see the *distant object in the fog.|雾中我们几乎看不见远处的物体。
+Q2.4 The object weighed less than a *gram.|那件东西不到一克重。
+Q2.5 An object made of *glass lay on the floor.|地上躺着一件玻璃制品。
+Q3.1 The ~protester picked up a *shiny object.|抗议者捡起一个闪亮的物体。
+Q3.2 One ~complaint mentioned a *metal object.|一份投诉提到一个金属物件。
+Q3.3 During the ~dispute an object *fell from the shelf.|争论时一个东西从架子上掉了下来。
+Q3.4 Despite ~opposition the museum kept the *ancient object.|尽管有人反对，博物馆仍保留了那件古物。
+Q3.5 The ~proposal describes an object shaped like a *ring.|提案描述了一个环形物体。
+@object.oppose 表达异议|留意它前面的人和后面的介词。|有人表达不同意或不愿接受
+Q1.1 I object to this *plan.|我反对这个计划。
+Q1.2 Many residents object to the *noise.|许多居民反对噪声扰民。
+Q1.3 Does anyone object to the *proposal?|有人反对这项提案吗？
+Q1.4 We strongly object to the *proposal.|我们强烈反对提案。
+Q1.5 Parents may object to higher *fees.|家长可能反对涨费。
+Q2.1 I would object to *paying twice.|我会反对付两次钱。
+Q2.2 No one dared to object to the new *charges in public.|没人敢公开反对新增费用。
+Q2.3 Staff object to *working late.|员工反对加班到很晚。
+Q2.4 Why object to such a small *change?|为什么反对这么小的改动？
+Q2.5 They have every right to object to the *decision.|他们完全有权反对这个决定。
+Q3.1 We object to *moving the ~statue.|我们反对搬动雕像。
+Q3.2 Some ~box makers object to the new *rules.|一些箱子制造商反对新规。
+Q3.3 Visitors object to *touching the ~glass.|游客反对触碰玻璃。
+Q3.4 I object to that ~shape for *safety *reasons.|出于安全考虑我反对采用那个形状。
+Q3.5 Would you object to *removing the ~mirror?|你会反对拆下镜子吗？
+@establish.found 创办机构|它后面的东西是原来就存在的吗？|这里指使某个机构从无到有
+Q1.1 They will establish a new *school.|他们将创办新学校。
+Q1.2 We hope to establish a *charity.|我们希望创办慈善机构。
+Q1.3 The town plans to establish a *library.|镇上计划建立图书馆。
+Q1.4 She helped establish the *company.|她帮助创立了公司。
+Q1.5 Students can establish a *club.|学生可以成立社团。
+Q2.1 It took years to establish a regional *office.|建立地区办事处用了多年。
+Q2.2 The grant allowed us to establish a *laboratory.|资助使我们得以建立实验室。
+Q2.3 Who provided funds to establish the *museum?|谁出资创办了博物馆？
+Q2.4 Local artists joined forces to establish a *gallery.|当地艺术家合力开办画廊。
+Q2.5 They aim to establish an independent *agency.|他们力求成立独立机构。
+Q3.1 To investigate the ~cause we must establish a *committee.|为调查原因我们得成立委员会。
+Q3.2 The ~evidence persuaded donors to establish a *foundation.|证据说服捐助者创办基金会。
+Q3.3 Police will establish a *unit to ~verify identities.|警方将成立身份核查小组。
+Q3.4 We used ~data to establish a new training *center.|我们利用数据建立新培训中心。
+Q3.5 After a long ~investigation they agreed to establish a *watchdog.|经过长期调查他们同意成立监管机构。
+@establish.verify 调查核实|判断是在创建实体还是核实信息。|这里指通过调查确定事实
+Q1.1 We must establish the *facts.|我们得查清事实。
+Q1.2 Police hope to establish his *identity.|警方希望查清他的身份。
+Q1.3 Tests can establish the *cause.|检测能查明原因。
+Q1.4 Can you establish the exact *date?|你能查明准确日期吗？
+Q1.5 The aim is to establish the *truth.|目的是查明真相。
+Q2.1 The video helped establish *who *entered.|录像帮助查明谁进来了。
+Q2.2 We need more evidence to establish *whether he knew.|我们需要更多证据确定他是否知情。
+Q2.3 Records may establish *where she *lived.|档案可能帮助查明她住过哪里。
+Q2.4 A scan will establish the *extent of the damage.|扫描将查明损伤程度。
+Q2.5 No one could establish *how the fire *started.|没人能查明起火方式。
+Q3.1 The ~committee will establish what went *wrong.|委员会将查明出了什么错。
+Q3.2 Researchers hope to establish the *age of the ~building.|研究人员希望查明建筑年代。
+Q3.3 The ~company hired experts to establish the *cause of failure.|公司请专家查明故障原因。
+Q3.4 We must establish *when the ~school opened.|我们得查清学校何时开办。
+Q3.5 Can the ~lab establish *whether this signature is *genuine?|实验室能核实签名的真伪吗？

@@ -1,0 +1,294 @@
+@bank.finance
+#credit
+Our bank lends money to farmers.
+The bank requested proof of income.
+Can this bank finance my studies?
+We applied to the bank for credit.
+Loan officers at the bank reviewed our plans.
+#deposits
+My bank pays monthly interest.
+We deposited our savings at a local bank.
+Each bank offers different savings rates.
+The bank credited interest yesterday.
+She keeps her savings in one bank.
+#cards
+The bank replaced my lost card.
+Call your bank before traveling abroad.
+A bank employee blocked the stolen card.
+My bank declined the payment.
+The card arrived from our bank today.
+#jobs
+Her brother manages a bank branch.
+I applied for a bank job.
+The bank hired twelve new cashiers.
+Each clerk receives training at the bank.
+Our local bank needs an accountant.
+#transfer
+The bank transferred money overseas.
+My salary reached the bank late.
+Which bank handles foreign payments?
+International transfers cost more at this bank.
+A bank statement confirmed the transaction.
+#business
+We opened a business account with the bank.
+Our bank serves many local companies.
+The company owes its bank millions.
+Bank managers discussed the merger.
+A large bank invested in our factory.
+#branch
+The nearest bank closes before lunch.
+Customers queued outside the bank entrance.
+Our village lost its only bank branch.
+A cashier helped me inside the bank.
+The bank on Main Street exchanges dollars.
+#waterfront
+A river cruise company borrowed from our bank.
+The bank lent fishermen money for engines.
+Boats carry cash to an island bank.
+The bank approved funding for a bridge.
+Loan payments kept the coastal bank busy.
+@bank.shore
+#wildlife
+A heron landed on the muddy bank.
+Ducks nested along the river bank.
+An otter slipped from the bank into water.
+Frogs sang from the opposite bank.
+Birds searched the sandy bank for food.
+#erosion
+Heavy rain washed the bank away.
+A section of river bank collapsed.
+Floodwater ate into the soft bank.
+Grass holds the bank above the stream together.
+Workers planted willows to protect the bank from erosion.
+#boats
+The boat drifted toward the bank.
+We tied our canoe near the grassy bank.
+A rower pushed off from the bank.
+Sailors pulled their boat onto the sandy bank.
+Waves rocked the ferry beside the bank.
+#bridge
+A footbridge connects each bank with the island.
+Houses line the eastern bank below the bridge.
+We crossed to the other bank on foot.
+A path starts on the southern bank upstream.
+From the bridge I saw flowers along the bank.
+#swim
+Swimmers rested on the grassy bank.
+The boy swam toward the nearest bank.
+Mist hid the far bank from swimmers.
+We left our towels on the river bank.
+The current carried me away from the bank.
+#walk
+Walk along the bank until the river bends.
+Cyclists followed the canal bank downstream.
+Our dog ran up the steep bank dripping wet.
+A picnic spot overlooks the opposite bank.
+Reeds fringed the bank beside our campsite.
+#angling
+The angler climbed down the slippery bank.
+Fishing nets dried along the bank.
+A fisherman stood on the bank casting quietly.
+We watched trout from a shaded bank.
+The children fished near the bank all afternoon.
+#finance
+The banker watched the river from its bank.
+A coin rolled down the muddy bank.
+My credit card lay beside reeds on the bank.
+A grant paid for planting reeds along the bank.
+Volunteers raised funds to protect the river bank.
+@account.banking
+#saving
+My account earns interest on deposits.
+We keep savings in a separate account.
+A savings account helped me buy books.
+The bank added interest to my account.
+This account requires a minimum deposit.
+#withdraw
+You can withdraw money from this account.
+My account holds enough cash for rent.
+A withdrawal left the account nearly empty.
+Check the balance before closing your account.
+They took cash from a joint account.
+#setup
+Students can open an account without fees.
+Bring identification to the bank for account registration.
+Our new account came with two cards.
+She opened her first account online.
+Which branch manages your account?
+#transfer
+The funds reached our account overnight.
+Use the account number for transfers.
+She moved money into her business account.
+The bank credited the wrong account yesterday.
+My account received two separate payments.
+#budget
+My account balance dropped after shopping.
+We pay bills from one shared account.
+Purchases appear on your account statement.
+The account went below zero.
+I left enough money in the account for groceries.
+#salary
+Employers need your bank account details.
+His wages arrive in this account weekly.
+Our cashier checked the payroll account.
+Salary deposits kept my account active.
+A bonus appeared in my account today.
+#fraud
+The bank froze a suspicious account.
+Report unauthorized payments on your account immediately.
+Fraud investigators traced the money to an overseas account.
+Nobody could explain the missing account funds.
+The account owner disputed a card transaction.
+#reports
+A newspaper revealed his overseas bank account.
+The witness transferred cash to another account.
+Our report shows the account balance falling.
+Police recorded the number of her savings account.
+The author deposited royalties into a personal account.
+@account.report
+#crash
+Police heard one witness give an account.
+His detailed account helped reconstruct the collision.
+The driver disputed her account of events.
+We compared each account with the traffic video.
+An eyewitness supplied a written account after lunch.
+#travel
+Her account of crossing the desert fascinated readers.
+We enjoyed a vivid account of island life.
+A traveler published his account in a magazine.
+The guide gave a humorous account of their trip.
+No account describes the return journey better.
+#history
+A soldier left a personal account of the battle.
+The earliest account comes from a diary.
+Historians doubt this account of the rebellion.
+An old letter provides a rare account of daily life.
+His written account dates from the last century.
+#rescue
+Survivors wept during her account of their escape.
+Reporters broadcast her account of the storm.
+The captain gave his account to investigators.
+His account described hours spent at sea.
+Another witness confirmed the account on television.
+#family
+Grandfather recorded an account of his childhood.
+Her account of family life includes many jokes.
+I remember a different account of our argument.
+We listened to a long account of the wedding.
+The diary contains an honest account of motherhood.
+#news
+The newspaper published a false account of the meeting.
+A reporter offered an alternative account.
+Readers questioned the account given by officials.
+His account appeared under a misleading headline.
+A radio interview challenged the official account.
+#trial
+The court requested a complete account of events.
+Her account changed during questioning.
+The witness gave an account under oath.
+Several facts were missing from his account.
+The judge found that account convincing.
+#money
+A teller described the robbery in a written account.
+The book offers a colorful account of market panic.
+The cashier gave an account of the missing money.
+His account of borrowing cash surprised everyone.
+Witnesses disputed her account of the bank robbery.
+@observe.watch
+#birds
+Rangers observe owls after dark.
+Visitors observe nesting birds from a shelter.
+We use binoculars to observe migrating geese.
+Children quietly observe the ducks feeding.
+Researchers observe birds without disturbing their nests.
+#sky
+Astronomers observe planets through powerful telescopes.
+We stayed awake to observe a comet.
+Clouds made it difficult to observe Mars.
+Students observe the moon each evening.
+People gathered outside to observe shooting stars.
+#lab
+Use the lens to observe tiny cells.
+Researchers observe color changes in the liquid.
+These cameras let students observe chemical reactions.
+Please observe what happens when ice melts.
+Scientists observe bacterial shapes in prepared slides.
+#class
+Trainees observe experienced teachers at work.
+Parents can observe classes through glass.
+Students observe a demonstration before practicing.
+Would you like to observe our lesson?
+Visitors observe children learning in small groups.
+#behavior
+Scientists observe how monkeys share food.
+Volunteers observe animal behavior in silence.
+I prefer to observe people from a distance.
+A hidden camera helps us observe foxes.
+Field workers observe social behavior over several weeks.
+#ocean
+Divers observe fish among the rocks.
+Marine scientists observe changes in coral color.
+From shore we observe whales breathing.
+We observe the tide through a station window.
+Visitors can observe sea turtles at night.
+#growth
+Pupils observe seedlings every morning.
+A glass box lets us observe root growth.
+Measure the leaves and observe any changes.
+Gardeners observe which plants attract bees.
+Photographs help us observe slow changes in trees.
+#rules
+Safety rules allow us to observe from above.
+Law students observe courtroom proceedings.
+The guide explained where visitors may observe wildlife.
+We follow a strict routine to observe nesting animals.
+Inspectors observe workers using protective equipment.
+@observe.obey
+#road
+Motorists must observe school speed limits.
+Cyclists should observe the traffic code.
+All buses observe local parking restrictions.
+Responsible drivers observe road safety rules.
+Drivers who fail to observe lane restrictions face fines.
+#privacy
+Staff must observe strict privacy rules.
+Researchers agree to observe confidentiality requirements.
+Members observe a code of silence.
+Lawyers must observe professional standards of secrecy.
+Please observe the restrictions on sharing records.
+#lab
+Laboratory users observe strict safety procedures.
+Everyone must observe the chemical storage rules.
+Researchers who observe safety standards avoid accidents.
+Technicians observe the instructions for equipment use.
+We expect students to observe all laboratory precautions.
+#office
+Employees must observe office hours.
+All staff observe the dress regulations.
+New workers agree to observe company policies.
+Managers also observe the attendance rules.
+Please observe the time limit for breaks.
+#law
+Businesses must observe local tax laws.
+Both governments pledged to observe the agreement.
+Employers should observe labor regulations.
+Firms must observe a ban on dumping.
+All members observe the terms of membership.
+#library
+Readers must observe silence in this room.
+We ask visitors to observe borrowing limits.
+Students should observe the library regulations.
+Readers agree to observe all return deadlines.
+Even regular readers must observe food restrictions.
+#park
+Hikers observe park safety guidelines.
+Campers must observe fire restrictions.
+Visitors agree to observe wildlife protection rules.
+Guides observe the limits on group size.
+Everyone must observe the ban on fishing.
+#sport
+Spectators must observe stadium regulations.
+Players agree to observe the rules of fair play.
+Coaches observe restrictions on training hours.
+Fans should observe the seating rules during games.
+Even observers must observe the event code.

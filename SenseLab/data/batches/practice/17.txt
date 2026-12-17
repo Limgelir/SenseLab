@@ -1,0 +1,96 @@
+@board.panel 木工作业|判断动作能否直接作用于实物。|这里指一块可加工的木料
+Q1.1 Cut the *wooden board in half.|把木板切成两半。
+Q1.2 This board is made of *pine.|这块板是松木做的。
+Q1.3 A *nail sticks out of the board.|木板上伸出一根钉子。
+Q1.4 He *sawed the board in two.|他把板锯成两块。
+Q1.5 We painted the *wooden board.|我们给木板刷了漆。
+Q2.1 A loose board *creaked under my feet.|脚下松动的木板吱吱作响。
+Q2.2 I used a thick board as a *shelf.|我把厚板用作搁板。
+Q2.3 The carpenter smoothed the board with *sandpaper.|木匠用砂纸打磨木板。
+Q2.4 One board in the *fence needs replacing.|栅栏上有块木板需要更换。
+Q2.5 A damp board may *warp.|潮湿的木板可能翘曲。
+Q3.1 The ~director carried a heavy *oak board.|主管搬着一块沉重的橡木板。
+Q3.2 A ~meeting ended early when a board in the *floor *split.|地板上的一块木板裂了，会议提前结束。
+Q3.3 The ~chairman *nailed a board over the broken *window.|主席在破窗上钉了块板。
+Q3.4 A ~vote was held on replacing the rotten board in the *deck.|大家投票决定是否更换平台上的腐朽木板。
+Q3.5 The ~company logo was carved into a *wooden board.|公司标志刻在木板上。
+@board.committee 公司治理|看它有没有集体决策的能力。|这里指负责公司决策的一群董事
+Q1.1 The board appointed a new *CEO.|董事会任命了新首席执行官。
+Q1.2 Our company board *voted today.|公司董事会今天投了票。
+Q1.3 She joined the board of *directors.|她加入了董事会。
+Q1.4 The board approved the *merger.|董事会批准了合并。
+Q1.5 He *chairs the *company board.|他担任公司董事长。
+Q2.1 *Investors demanded *seats on the board.|投资者要求获得董事会席位。
+Q2.2 The board meets quarterly to discuss *profits.|董事会每季度开会讨论利润。
+Q2.3 A majority of the board opposed the *takeover.|多数董事反对收购。
+Q2.4 The board asked shareholders to *vote.|董事会请股东投票。
+Q2.5 She resigned from the board after the *scandal.|丑闻后她辞去了董事职务。
+Q3.1 The ~timber company board elected a *chair.|木材公司董事会选出了主席。
+Q3.2 At an ~oak table the board discussed *dividends.|董事会在橡木桌旁讨论股息。
+Q3.3 The board of the ~furniture firm approved a new *budget.|家具公司董事会批准了新预算。
+Q3.4 The ~factory roof repair needs board *approval.|工厂屋顶维修需要董事会批准。
+Q3.5 The ~wood shortage forced the board to cut *production.|木材短缺迫使董事会削减产量。
+@term.semester 学期安排|找找和时间有关的搭配。|这里指学校教学日历中的一段时间
+Q1.1 The autumn term begins in *September.|秋季学期九月开始。
+Q1.2 We have *exams next term.|下学期有考试。
+Q1.3 *School closes at the end of term.|学期结束时学校放假。
+Q1.4 She missed a whole term of *school.|她落下了整学期的课。
+Q1.5 This term lasts ten *weeks.|这学期长十周。
+Q2.1 I *shared a room with Joe *last term.|上学期我和乔住同一间宿舍。
+Q2.2 Our *class moved upstairs *halfway through the term.|学期过半时我们班搬去了楼上。
+Q2.3 *Tuition is due before each term *starts.|每学期开学前要缴学费。
+Q2.4 The *spring term felt unusually *short.|春季学期感觉格外短。
+Q2.5 We have two *weeks off between this term and the *next.|这学期和下学期之间放两周假。
+Q3.1 We study ~vocabulary throughout the *winter term.|我们整个冬季学期都学词汇。
+Q3.2 The ~dictionary arrived on the first *day of term.|词典开学第一天就到了。
+Q3.3 Our ~language class meets *weekly this term.|这学期语言课每周上一次。
+Q3.4 By the end of term she could ~define every word on the *syllabus.|学期结束时她能解释大纲中的每个词。
+Q3.5 ~Grammar lessons resume when the term *begins.|学期开始时恢复语法课。
+@term.expression 专业词语|看看目标词能不能被定义。|这里指表达专门概念的词汇
+Q1.1 *Define this technical term.|请给这个术语下定义。
+Q1.2 What does the term *mean?|这个术语是什么意思？
+Q1.3 Gravity is a term in *physics.|重力是物理学术语。
+Q1.4 I looked up the term in a *dictionary.|我查了词典里的这个术语。
+Q1.5 Doctors use this *medical term.|医生使用这个医学术语。
+Q2.1 The term comes from a Latin *word.|这个术语源自一个拉丁词。
+Q2.2 A scientist *coined the term.|一位科学家创造了这个术语。
+Q2.3 We need a precise term for this *concept.|这个概念需要一个确切术语。
+Q2.4 Is there an English *equivalent for the term?|这个术语有对应的英语说法吗？
+Q2.5 The *glossary explains each unfamiliar term.|术语表解释了每个生疏的术语。
+Q3.1 The ~exam asked us to *define a legal term.|考试要求我们给一个法律术语下定义。
+Q3.2 Our ~teacher wrote a scientific term and its *definition.|老师写下科学术语及其定义。
+Q3.3 By ~June everyone could *pronounce the term.|到六月大家都会读这个术语了。
+Q3.4 During the ~semester we traced the *origin of this term.|学期中我们追溯了这个术语的起源。
+Q3.5 The first ~lesson introduced a term from *economics.|第一课介绍了一个经济学术语。
+@acquire.learn 习得能力|看宾语能否通过练习掌握。|人通过学习或经验掌握本领
+Q1.1 Children acquire *language naturally.|儿童自然习得语言。
+Q1.2 We acquire new *skills.|我们学到新技能。
+Q1.3 How do babies acquire *speech?|婴儿如何学说话？
+Q1.4 Students acquire basic *knowledge.|学生掌握基础知识。
+Q1.5 Readers acquire *vocabulary through books.|读者通过书籍积累词汇。
+Q2.1 It takes years to acquire *fluency.|达到流利程度需要多年。
+Q2.2 Travel helped me acquire a local *accent.|旅行让我学会了当地方言口音。
+Q2.3 Trainees acquire *techniques through practice.|学员通过练习掌握技巧。
+Q2.4 Musicians acquire a sense of *rhythm over time.|音乐家逐渐培养出节奏感。
+Q2.5 The course helps adults acquire digital *literacy.|这门课帮助成人掌握数字技能。
+Q3.1 The ~company lets staff acquire coding *skills.|公司让员工学习编程技能。
+Q3.2 ~Buyers acquire *expertise by visiting workshops.|买手通过参观工坊学到专业知识。
+Q3.3 Before the ~merger we had to acquire a shared *vocabulary.|合并前我们得学会一套共同词汇。
+Q3.4 ~Investors can acquire financial *knowledge online.|投资者可以在线学习金融知识。
+Q3.5 The ~firm helps interns acquire interview *skills.|公司帮助实习生掌握面试技巧。
+@acquire.purchase 企业并购|找出交易双方及相关金额。|企业通过交易获得另一家公司的控制权
+Q1.1 We plan to acquire a rival *company.|我们计划收购竞争公司。
+Q1.2 The group will acquire a small *bank.|集团将收购一家小银行。
+Q1.3 They hope to acquire the *firm.|他们希望收购该公司。
+Q1.4 The chain may acquire three *hotels.|连锁集团可能收购三家酒店。
+Q1.5 A fund wants to acquire the entire *business.|一家基金想收购整个企业。
+Q2.1 Our *bid to acquire the *airline was rejected.|我们收购航空公司的出价遭到拒绝。
+Q2.2 The buyer *borrowed millions to acquire the *factory.|买方借了数百万来收购工厂。
+Q2.3 It took two years to acquire a controlling *stake.|买下控股权用了两年。
+Q2.4 Shareholders voted to acquire a foreign *competitor.|股东投票决定收购一家外国竞争企业。
+Q2.5 The deal lets us acquire the *brand for *cash.|这笔交易让我们用现金买下该品牌。
+Q3.1 A ~language school plans to acquire its main *rival.|一所语言学校计划收购主要竞争对手。
+Q3.2 The ~training group will acquire a local *college.|培训集团将收购一所当地学院。
+Q3.3 To gain ~expertise we may acquire a software *startup.|为获得专业技术我们可能收购一家软件初创企业。
+Q3.4 ~Education firms compete to acquire the online *platform.|教育企业争相收购这家在线平台。
+Q3.5 A ~learning platform offered a *million to acquire a *publisher.|学习平台出价一百万收购一家出版社。

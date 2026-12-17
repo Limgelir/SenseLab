@@ -1,0 +1,96 @@
+@book.volume 阅读书籍|看看它前面的词是什么词性。|这里指有内容供人阅读的作品
+Q1.1 I *read a book on *history.|我读了一本历史书。
+Q1.2 This book has ten *chapters.|这本书有十章。
+Q1.3 She *wrote a book about *birds.|她写了一本关于鸟的书。
+Q1.4 Open the book to *page six.|翻到书的第六页。
+Q1.5 I borrowed a book from the *library.|我从图书馆借了本书。
+Q2.1 The book fell open at my *bookmark.|书翻开到了我夹书签的地方。
+Q2.2 My favorite book is out of *print.|我最喜欢的书绝版了。
+Q2.3 The book won a literary *prize.|这本书获得文学奖。
+Q2.4 A torn *cover made the book hard to sell.|封面破损让这本书很难卖。
+Q2.5 We discussed the book with its *author.|我们跟作者讨论了这本书。
+Q3.1 The ~hotel keeps a book of local *legends.|旅馆藏有一本当地传说集。
+Q3.2 I found a ~ticket between the *pages of this book.|我在这本书的书页间发现一张票。
+Q3.3 The ~flight was long enough to finish *reading my book.|航程很长，足够我读完书。
+Q3.4 Her book about ~travel became a *bestseller.|她的旅行作品成了畅销书。
+Q3.5 The ~restaurant owner published a book of *recipes.|餐馆老板出版了一本食谱。
+@book.reserve 安排预订|想想动作结束后是否会留出名额。|这里指提前留好位置或服务
+Q1.1 Book a *room online.|在线预订房间。
+Q1.2 We need to book *tickets.|我们得订票。
+Q1.3 Please book a *table for two.|请订张双人桌。
+Q1.4 Can I book a *flight?|我能订机票吗？
+Q1.5 They book a *hotel every summer.|他们每年夏天都订酒店。
+Q2.1 You should book well in *advance.|你应该提前很久预订。
+Q2.2 How much does it cost to book a private *tour?|预订私人旅行团要多少钱？
+Q2.3 I forgot to book my return *seat.|我忘记预订返程座位了。
+Q2.4 Call the clinic to book an *appointment.|打电话给诊所预约。
+Q2.5 Customers who book early get a *discount.|早预订的顾客可享折扣。
+Q3.1 The ~author asked me to book a *taxi.|作者让我预约出租车。
+Q3.2 Use the last ~page to book your *visit.|在最后一页预约参观。
+Q3.3 ~Readers can book *seats for the talk.|读者可以预订讲座座位。
+Q3.4 We must book the ~library *hall for *Friday.|我们得预订周五的图书馆大厅。
+Q3.5 Before ~writing the review I had to book a *table.|写评论前我得先订桌。
+@measure.quantify 获取数值|看目标词直接支配什么对象。|这里是通过工具或方法取得数值
+Q1.1 Measure the *length of the desk.|量桌子的长度。
+Q1.2 We measure room *temperature.|我们测量室温。
+Q1.3 Use a scale to measure *weight.|用秤测量重量。
+Q1.4 Can you measure the *distance?|你能测量距离吗？
+Q1.5 Nurses measure blood *pressure.|护士测量血压。
+Q2.1 Satellites measure changes in sea *level.|卫星测量海平面变化。
+Q2.2 The device can measure wind *speed.|这个设备能测量风速。
+Q2.3 It takes seconds to measure your *pulse.|测脉搏只需要几秒。
+Q2.4 How do scientists measure the *depth of a lake?|科学家如何测量湖深？
+Q2.5 Engineers measure each gap in *millimeters.|工程师以毫米为单位测量每处间隙。
+Q3.1 New ~rules require us to measure *noise.|新规要求我们测量噪声。
+Q3.2 As a ~precaution we measure oxygen *levels.|出于谨慎我们测量氧气含量。
+Q3.3 The ~policy requires schools to measure classroom *humidity.|这项政策要求学校测量教室湿度。
+Q3.4 Before taking ~action measure the *width of the crack.|采取行动前先量裂缝宽度。
+Q3.5 A ~ban on traffic allowed us to measure background *sound.|禁止通车让我们能够测量背景声音。
+@measure.action 应对行动|看它能否被采纳或撤销。|这里指为解决问题采取的行动
+Q1.1 The council *adopted a new measure.|议会采用了一项新措施。
+Q1.2 This safety measure *prevents accidents.|这项安全措施预防事故。
+Q1.3 We need a *preventive measure.|我们需要一项预防措施。
+Q1.4 The government approved the *emergency measure.|政府批准了紧急措施。
+Q1.5 *Closing the road was a *temporary measure.|封路是临时措施。
+Q2.1 The measure *took *effect last week.|这项措施上周生效。
+Q2.2 Critics want the measure *withdrawn.|批评者希望撤销这项措施。
+Q2.3 As a precautionary measure we *canceled the trip.|为预防意外我们取消了行程。
+Q2.4 Officials *introduced the measure to reduce *waste.|官员推出这项措施减少浪费。
+Q2.5 No single measure can *solve the shortage.|没有哪一项措施能单独解决短缺。
+Q3.1 Regular ~temperature checks are a *safety measure.|定期测温是一项安全措施。
+Q3.2 The measure *limits the ~speed of buses.|这项措施限制公交车速度。
+Q3.3 A new ~weight limit was introduced as a *protective measure.|新的限重规定作为保护措施推出。
+Q3.4 The ~data persuaded officials to *adopt the measure.|数据说服官员采纳了这项措施。
+Q3.5 The measure to reduce ~noise won public *support.|降噪措施获得公众支持。
+@impose.enforce 制度要求|找出句中施加的具体要求。|有权的一方规定必须接受的义务或限制
+Q1.1 The city will impose a *tax.|市政府将征税。
+Q1.2 Schools impose strict *rules.|学校实行严格规定。
+Q1.3 Judges can impose *fines.|法官可以处以罚款。
+Q1.4 They plan to impose a *ban.|他们计划实施禁令。
+Q1.5 Banks impose daily withdrawal *limits.|银行规定每日取款上限。
+Q2.1 Will the club impose an extra *fee?|俱乐部会加收费用吗？
+Q2.2 The law allows courts to impose *penalties.|法律允许法院实施处罚。
+Q2.3 Local authorities may impose water *restrictions.|地方当局可能实行用水限制。
+Q2.4 The treaty would impose new *obligations on both sides.|条约将给双方规定新的义务。
+Q2.5 Organizers refused to impose an age *limit.|组织者拒绝设置年龄限制。
+Q3.1 To ~help commuters the city may impose parking *controls.|为帮助通勤者市政府可能实行停车管制。
+Q3.2 Our ~hosts impose a midnight *curfew.|主人规定了午夜门禁。
+Q3.3 Can a ~guest association impose a *fine?|住客协会能罚款吗？
+Q3.4 Despite his ~kindness the teacher must impose a *penalty.|尽管为人和善，老师还是得实施处罚。
+Q3.5 The ~neighbor asked the town to impose a noise *limit.|邻居请求镇上实行噪声限制。
+@impose.burden 人情负担|观察说话者有没有在顾虑对方的时间。|说话者担心过分利用别人的好意
+Q1.1 I hate to impose on your *kindness.|我不想给好心的你添麻烦。
+Q1.2 Please do not impose on our *hosts.|请别麻烦主人。
+Q1.3 We rarely impose on our *friends.|我们很少麻烦朋友。
+Q1.4 Would another *visit impose *on you?|再来拜访会给你添麻烦吗？
+Q1.5 I fear I might impose on your *hospitality.|我怕太麻烦热情的主人了。
+Q2.1 We booked a hotel to avoid having to impose *on *relatives.|我们订了酒店以免打扰亲戚。
+Q2.2 May I impose on you for a *ride?|可以麻烦你捎我一程吗？
+Q2.3 I would rather walk than impose *on a busy *neighbor.|我宁可走路也不愿麻烦忙碌的邻居。
+Q2.4 She hesitated to impose on her sister for *childcare.|她不好意思麻烦姐姐照看孩子。
+Q2.5 Asking for another *favor would impose on them.|再请他们帮忙就太打扰了。
+Q3.1 Even without a ~curfew we should not impose on our *host.|即使没有门禁也别给主人添麻烦。
+Q3.2 I paid the ~fee myself so as not to impose on my *parents.|我自己付费免得麻烦父母。
+Q3.3 The ~judge hated to impose on his *friends for a bed.|法官不愿麻烦朋友借宿。
+Q3.4 No ~rule says we can impose on their *generosity.|没有规定允许我们滥用他们的好意。
+Q3.5 Time ~limits forced me to impose *on you for *help.|时间有限，我只好麻烦你帮忙。

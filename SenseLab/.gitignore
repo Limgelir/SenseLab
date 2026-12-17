@@ -1,0 +1,17 @@
+# Local state belongs to one machine.
+/$db
+/$db-shm
+/$db-wal
+/$db-journal
+server/var/
+*.sqlite
+*.sqlite-wal
+*.sqlite-shm
+*.sqlite-journal
+node_modules/
+.DS_Store
+xcuserdata/
+DerivedData/
+data/batches/practice/.cache/
+data/batches/corpus/.cache/
+data/samples/.cache/

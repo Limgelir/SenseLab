@@ -1,0 +1,294 @@
+@plant.living
+#desert
+A desert plant stores water in thick leaves.
+The cactus is a slow growing plant.
+Each plant survived months without rain.
+Sharp spines protect this plant from goats.
+A desert plant may flower overnight.
+#kitchen
+Basil is my favorite kitchen plant.
+Pinch the leaves to keep the plant bushy.
+This herb plant smells like lemon.
+Our tomato plant has tiny yellow flowers.
+Bring that plant indoors before frost.
+#forest
+A climbing plant covered the old tree.
+Dense shade suits this native plant.
+Moss is a simple green plant.
+A forest plant needs soil rich in leaves.
+One poisonous plant grew beside the trail.
+#class
+Pupils measured each plant after watering.
+A bean plant appeared in our jar.
+The teacher drew the roots of a plant.
+Our plant bent toward the light.
+We counted six leaves on one plant.
+#pond
+This aquatic plant floats near the surface.
+Fish hide under the plant leaves.
+The pond plant produces white flowers.
+Its roots anchor the plant in mud.
+Snails ate nearly the whole plant.
+#nursery
+My new plant arrived in a pot.
+Ask the gardener about plant care.
+Each plant came with fresh soil.
+Buy a healthy plant with strong stems.
+The nursery sells one flowering plant per basket.
+#farm
+Disease left the potato plant without leaves.
+The tallest corn plant reached my shoulder.
+One cotton plant yielded several seeds.
+Farmers examine each plant for insect damage.
+Wind snapped the stem of a young plant.
+#office
+A potted plant brightens the factory office.
+The manager waters her desk plant weekly.
+Someone left a dying plant near reception.
+Our office plant finally sprouted fresh leaves.
+Workers rescued a small plant from the windowsill.
+@plant.factory
+#motors
+Engines are built at the new plant.
+The auto plant hired more welders.
+Robots paint cars inside our plant.
+A parts shortage shut the assembly plant.
+One plant produces all our trucks.
+#energy
+The power plant supplies two counties.
+Smoke rose above the generating plant.
+Engineers replaced a turbine at the plant.
+A solar plant opened beyond the hills.
+The old plant burned coal for electricity.
+#dairy
+Farmers send milk to a processing plant.
+Workers package cheese at this plant.
+The dairy plant operates around the clock.
+Cold storage occupies half the plant.
+Our plant bottles fresh milk every morning.
+#textiles
+The cotton plant employs local workers.
+A fire damaged the textile plant.
+We toured a plant that makes carpets.
+The plant exports cloth to Europe.
+Machines in the spinning plant ran continuously.
+#water
+The treatment plant filters dirty water.
+Our town needs a larger recycling plant.
+Waste reaches the plant through pipes.
+A plant operator checks water quality.
+Repairs halted work at the sewage plant.
+#growth
+The company invested in a second plant.
+Building the plant created hundreds of jobs.
+The new plant doubled annual production.
+Managers plan to expand the manufacturing plant.
+Investors visited the plant before signing.
+#labor
+Workers walked out of the chemical plant.
+Our plant manager announced overtime.
+Day shifts begin at the plant gates.
+Union leaders opposed closing the plant.
+The entire plant returned to work.
+#materials
+A steel plant dominates the skyline.
+Limestone travels by rail to the cement plant.
+This plant manufactures glass bottles.
+The paper plant closed its oldest production line.
+Trees surround a noisy brick plant.
+@charge.fee
+#repairs
+Mechanics charge extra for weekend repairs.
+How much do you charge for parts?
+The workshop will charge a service fee.
+Plumbers charge more after dark.
+Some garages charge by the hour.
+#travel
+Airlines charge passengers for heavy bags.
+Does this ferry charge for bicycles?
+Taxis charge a higher fare at night.
+Tour guides charge per person.
+Budget hotels sometimes charge for towels.
+#money
+Banks may charge a monthly account fee.
+These lenders charge high interest on cash advances.
+We charge nothing for online payments.
+Credit unions seldom charge members for checks.
+Agents charge commission on currency sales.
+#events
+Organizers charge admission at the gate.
+The theater will charge less for children.
+Museums rarely charge school groups full price.
+They charge visitors to enter the garden.
+Some clubs charge an annual membership fee.
+#lessons
+Private teachers charge for missed lessons.
+Our instructors charge reasonable rates.
+I charge adults twice the student price.
+Coaches normally charge per session.
+Schools cannot charge pupils for these books.
+#shipping
+Sellers charge a flat shipping rate.
+Some stores charge customers for gift wrapping.
+We charge half price for local deliveries.
+Will the courier charge for returns?
+They charge extra to deliver furniture upstairs.
+#devices
+Phone companies charge for international calls.
+The battery supplier may charge a handling fee.
+Cafes often charge guests for internet access.
+They charge by weight for recycling electronics.
+Electric car owners ask what dealers charge for labor.
+#housing
+Landlords charge tenants for broken windows.
+We charge a deposit on every room.
+The council may charge property owners for waste collection.
+Hotels charge guests at checkout.
+Can the owner charge us additional rent?
+@charge.battery
+#travel
+We stopped to charge our phones at the airport.
+Train passengers can charge laptops here.
+I always charge the tablet before traveling.
+Use a travel adapter to charge your camera.
+No outlet was available to charge my phone.
+#transport
+Drivers charge electric cars overnight.
+You can charge the scooter in the garage.
+How quickly can this station charge a van?
+We charge our bus between journeys.
+New batteries let taxis charge faster.
+#solar
+Sunlight helps charge the garden lights.
+A small solar cell can charge this battery.
+Our panels charge spare batteries during daylight.
+Leave the lamp outside to charge.
+These solar backpacks charge mobile devices.
+#devices
+Remember to charge both headphones.
+This case can charge the earbuds twice.
+I need a cable to charge my watch.
+Please charge the speaker before dinner.
+Wireless pads charge compatible phones automatically.
+#faults
+My laptop will not charge when hot.
+A damaged plug cannot charge your device.
+Check the cable if batteries fail to charge.
+The phone refused to charge past halfway.
+This old adapter takes hours to charge anything.
+#office
+We share a socket to charge our tablets.
+The office dock can charge four radios.
+Employees charge work phones during lunch.
+Let the printer battery charge fully.
+Can this computer charge my keyboard?
+#cost
+Electricity costs less when we charge at night.
+Guests pay to charge their cars here.
+A cheap cable may charge devices slowly.
+The rental fee includes a place to charge your bike.
+Our bank installed outlets to charge phones.
+#outdoors
+Campers charge lamps with portable batteries.
+We used a generator to charge the radio.
+A cyclist stopped to charge her navigation device.
+Hikers need somewhere to charge cameras.
+The rescue team must charge every flashlight.
+@maintain.keep
+#speed
+Pilots maintain constant speed during this test.
+We struggled to maintain our running pace.
+Drivers should maintain a safe following distance.
+Gears help cyclists maintain speed uphill.
+The engine can maintain this pace for hours.
+#climate
+Thick walls maintain a comfortable temperature.
+Fans maintain airflow through the room.
+These controls maintain constant pressure.
+Add water to maintain humidity.
+Curtains help maintain cool conditions indoors.
+#relations
+Emails help families maintain close contact.
+Our clubs maintain friendly relations abroad.
+Visits maintain strong links between communities.
+Graduates maintain contact with former teachers.
+It takes effort to maintain a friendship.
+#public
+Police maintain order outside the stadium.
+Local leaders agreed to maintain peace.
+Staff maintain silence during exams.
+Rules help maintain discipline at school.
+Volunteers maintain a calm atmosphere.
+#business
+Exports help maintain economic growth.
+Restaurants must maintain high service standards.
+Profits allow us to maintain current staffing levels.
+Firms compete to maintain market share.
+Demand may maintain its upward trend.
+#sports
+Training helps runners maintain balance.
+Can our players maintain their early lead?
+Short rests maintain energy during practice.
+Swimmers need to maintain a regular rhythm.
+Athletes work to maintain peak fitness.
+#emotion
+She tried to maintain a cheerful expression.
+Managers must maintain confidence under pressure.
+How do performers maintain focus?
+He could not maintain his usual calm.
+Witnesses managed to maintain eye contact.
+#science
+Researchers maintain stable conditions in the lab.
+The samples must maintain their original shape.
+Special containers maintain a vacuum.
+A pump helps maintain steady flow.
+Plants need light to maintain healthy growth.
+@maintain.assert
+#law
+Lawyers maintain that their client was abroad.
+Both suspects still maintain their innocence.
+Witnesses maintain they heard a crash.
+Police maintain that nobody entered the room.
+Her family continue to maintain she was framed.
+#history
+Historians maintain the ruins are older.
+Critics maintain that the diary is genuine.
+Some scholars maintain the poet lived abroad.
+Others maintain that the letter never arrived.
+Researchers maintain the records were altered.
+#business
+Owners maintain that costs have risen.
+Bankers maintain the economy is improving.
+Executives maintain they followed the rules.
+Workers maintain their wages are unfair.
+Customers maintain the firm charged them twice.
+#health
+Experts maintain that sleep affects memory.
+Coaches maintain the athletes were ready.
+Several doctors maintain that the findings are preliminary.
+The authors maintain stress explains the difference.
+Critics maintain the survey overlooked diet.
+#transport
+Drivers maintain the signs were hidden.
+Officials maintain that the bridge remains safe.
+Passengers maintain nobody warned them.
+Pilots maintain the weather caused the delay.
+Residents maintain that traffic has doubled.
+#debate
+I still maintain that we should wait.
+Both speakers maintain the other is mistaken.
+Do you maintain that this claim is true?
+My friends maintain I misunderstood the question.
+We firmly maintain the decision was justified.
+#education
+Parents maintain that homework takes too long.
+Teachers maintain this method works best.
+Students maintain the exam was unusually difficult.
+Schools maintain that attendance has improved.
+Professors maintain the courses are equally demanding.
+#technical
+Scientists maintain the temperature never changed.
+Engineers maintain that pressure caused the leak.
+Designers maintain the machine needs less energy.
+The operators maintain all systems were stable.
+Technicians maintain that the readings are accurate.

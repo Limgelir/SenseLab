@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>词境 · 练习观察台</title>
+<style>
+*{box-sizing:border-box}
+:root{--ink:#16382e;--green:#11614e;--sub:#536e64;--line:#dae6de;--mint:#e2f2e9;--rust:#9a491d;font:15px/1.55 "Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;color:var(--ink);background:#f3f6f1}
+body,h1,h2,h3,p{margin:0}
+body{background:linear-gradient(165deg,#f7f8f0,transparent 570px);min-height:100vh}
+main,header>div{width:min(1120px,92vw);margin:auto}
+header{background:#ffffffb5;border-bottom:1px solid var(--line)}
+header>div,.row,.brand,.pill,.who,.stats,.choice,.path,.tabs{display:flex;align-items:center;gap:10px}
+header>div,.row{justify-content:space-between}
+header>div{min-height:72px}
+.brand b{font-size:22px;letter-spacing:-1px}
+.brand i{font:italic 22px Georgia,serif;color:#376b58;letter-spacing:-1px}
+.pill{font-size:13px;font-weight:600;color:var(--green);background:var(--mint);border-radius:20px;padding:6px 12px;gap:8px}
+.pill:before{content:"";width:7px;height:7px;background:#218a62;border-radius:50%}
+.pill.off{color:var(--rust);background:#f9eada}.pill.off:before{background:#b85c29}
+main{padding:33px 0}
+h1{font-size:30px;letter-spacing:-1px;line-height:1.3}h2{font-size:18px}h3{font-size:16px}
+small,footer,.caption{color:var(--sub);font-size:13px}
+.title{gap:18px;align-items:flex-end;margin-bottom:23px;flex-wrap:wrap}
+.title p{font:20px/1.4 Georgia,serif;margin-top:7px;color:#476457}
+em{font-weight:600;color:var(--green);background:linear-gradient(transparent 72%,#f8d8a6 72%)}
+.stats{gap:26px;font-size:13px;color:var(--sub)}
+.stats b{display:block;font-size:28px;font-weight:600;line-height:1.2;font-variant-numeric:tabular-nums;color:var(--ink)}
+.stats>div+div{border-left:1px solid #d4e1d8;padding-left:24px}
+#profiles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:17px;margin-bottom:24px}
+article,.records{background:white;border:1px solid var(--line);border-radius:20px;box-shadow:0 4px 14px #153d3009}
+article{padding:20px 21px 16px;--tone:#15614e;--bg:#e1f1e6}
+article:nth-child(2){--tone:#355989;--bg:#e6eefb}
+article:nth-child(3){--tone:#93541b;--bg:#ffefd9}
+.letter{display:grid;place-items:center;height:36px;width:36px;border-radius:50%;background:var(--bg);color:var(--tone);font:600 18px Georgia,serif}
+.path{padding:20px 0 15px;gap:7px}
+.step{flex:1;text-align:center;font-size:13px}
+.step b{display:block;background:var(--bg);color:var(--tone);border-radius:10px;padding:7px 4px;font-size:15px;letter-spacing:.2px}
+.step.pending b{background:transparent;border:1px dashed var(--tone);padding:6px 3px}
+.step small{display:block;margin-top:4px}
+.arrow{color:#8aa699;align-self:flex-start;padding-top:5px}
+.description{font-size:14px;min-height:46px;line-height:1.6}
+.plan{border-top:1px solid var(--line);margin-top:13px;padding-top:13px;color:var(--sub);font-size:13px}
+.plan strong{color:var(--green)}
+.records{overflow:hidden}
+.toolbar{padding:17px 22px;flex-wrap:wrap}
+.tabs{padding:3px;background:#f1f5f1;gap:2px;border-radius:11px}
+button{font:inherit;cursor:pointer;border:0;color:#466356;background:none;font-size:13px;min-width:40px;padding:6px 13px;border-radius:8px}
+button[aria-pressed="true"]{background:white;color:var(--green);font-weight:650;box-shadow:0 1px 4px #294c381f}
+button:hover{color:#063e31;text-decoration:underline}
+table{border-collapse:collapse;width:100%;text-align:left;font-size:14px}
+td,th{padding:13px 22px;border-top:1px solid #e6ede7}
+th{color:var(--sub);background:#fafbf8;font-size:13px;font-weight:500}
+td:first-child{font-weight:600}
+.cue{font:16px Georgia,serif}
+.tag{display:inline-block;border-radius:7px;color:#12614f;background:var(--mint);padding:3px 9px;font-size:13px}
+.tag.warn{background:#fff1d9;color:#8c531c}.tag.miss{background:#fbe9df;color:#9e4524}
+.empty{text-align:center;padding:37px 18px 43px;border-top:1px solid var(--line)}
+.empty p{color:var(--sub);margin-top:6px;font-size:14px}
+.empty code{display:inline-block;background:#f1f5f1;padding:9px 14px;border-radius:9px;margin-top:15px;font-size:13px;word-break:break-all}
+footer{padding:16px 2px} [hidden]{display:none!important}
+@media(max-width:940px){td,th{padding:12px 10px}article{padding:15px}.path{gap:3px}#profiles{gap:10px}.description{min-height:68px}}
+@media(max-width:790px){
+  main{padding:21px 0}#profiles{grid-template-columns:1fr}.description{min-height:auto}
+  .title{align-items:center}.stats{width:100%;gap:18px}.stats b{display:inline;font-size:20px;margin-right:7px}
+  h1{font-size:25px}.title p{font-size:18px}.brand i{font-size:19px}
+  .path{padding:12px 0;gap:10px}.plan{margin-top:10px;padding-top:10px}
+  table,tbody,td{display:block}thead{display:none}
+  tr{display:grid;grid-template-columns:1fr 1fr;gap:6px 10px;border-top:1px solid var(--line);padding:14px 18px}
+  td{border:0;padding:0}td:nth-child(even){text-align:right}td:nth-child(5){grid-column:span 2;color:var(--sub)}
+  .toolbar{padding:14px 18px}.toolbar h2{font-size:17px}button{padding:6px 9px;min-width:31px}
+}
+</style>
+</head>
+<body>
+<header><div>
+  <div class="brand">
+    <svg width="38" height="38" viewBox="0 0 48 48" aria-hidden="true">
+      <rect width="48" height="48" rx="15" fill="#105c4b"/>
+      <path d="M8 15l14.5 5.5V36L8 29.8z" fill="#c2ead0"/>
+      <path d="M25 21l15-6v14.5L25 36z" fill="#fffdf0"/>
+      <path d="M24 18q1-10 12-10-1 9-12 10" fill="#ffc47b"/>
+    </svg>
+    <b>词境</b><i>SenseLab</i>
+  </div>
+  <span id="connection" class="pill off" role="status">连接中</span>
+</div></header>
+<main>
+  <div class="row title">
+    <div><h1>练习观察台</h1><p lang="en">The bank charges <em>interest</em> on student loans.</p></div>
+    <div class="stats"><div><b id="saved">—</b>已保存作答</div><div><b id="correct">—</b>词义答对</div><div><b id="finished">—</b>完成首轮</div></div>
+  </div>
+  <div id="profiles" aria-label="三份档案的首轮路径"></div>
+  <section class="records">
+    <div class="row toolbar"><h2>作答明细</h2><div class="tabs" aria-label="按档案筛选">
+      <button aria-pressed="true">全部</button><button aria-pressed="false">A</button><button aria-pressed="false">B</button><button aria-pressed="false">C</button>
+    </div></div>
+    <table hidden><thead><tr><th>档案与题号</th><th>所选词义</th><th>判断依据</th><th>反馈</th><th>下一步</th></tr></thead><tbody></tbody></table>
+    <div class="empty" id="empty"><strong>正在读取本机数据库…</strong></div>
+  </section>
+  <footer>本机只读演示　仅展示 A、B、C 三份档案。作答明细取最近 18 条，时间按香港时区显示。</footer>
+</main>
+<script>
+const el = s => document.querySelector(s);
+const statusChip = el('#connection');
+const date = iso => new Intl.DateTimeFormat('zh-CN',{timeZone:'Asia/Hong_Kong',month:'numeric',day:'numeric',hour:'2-digit',minute:'2-digit',hourCycle:'h23'}).format(new Date(iso));
+const roles = {Q101:'首题',Q102:'对照',Q103:'换句',Q104:'引导'};
+const follow = {contrast:'对照练习',guided:'带提示练习',transfer:'独立换句',today:'当日再练',tomorrow:'间隔 1 天',review_3d:'间隔 3 天',review_7d:'间隔 7 天'};
+const reasons = {
+  Q102:'首题把「利息」选成「兴趣」，先对照两种用法。',
+  Q103:'首题词义和依据都对，直接换一句检验。',
+  Q104:'首题词义正确，依据还不充分。先给提示，再换句。'
+};
+let snapshot = null, filter = '全部';
+function node(name, cls, text) {
+  const n = document.createElement(name);
+  if (cls) n.className = cls;
+  if (text !== undefined) n.textContent = text;
+  return n;
+}
+function card(p) {
+  const box=node('article'), head=node('div','row'), who=node('div','who');
+  who.append(node('span','letter',p.profileId),node('h3','','学生 '+p.profileId));
+  head.append(who,node('small','',p.total ? '答对 '+p.correct+' / '+p.total+' 题' : '尚未作答'));
+  const flow=node('div','path');
+  const steps=p.due?p.steps:[...p.steps,p.next];
+  steps.forEach((id,i)=>{
+    if(i) flow.append(node('span','arrow','→'));
+    const step=node('div','step'+(i===p.steps.length?' pending':''));
+    step.append(node('b','',id),node('small','',roles[id]));flow.append(step);
+  });
+  const description = node('p','description',reasons[steps[1]]||'提交第一题后，查看选义和依据如何影响下一题。');
+  const plan=node('div','row plan');
+  plan.append(node('span','',p.due?'复习安排':'等待作答'),node('strong','',(p.due?date(p.due)+'　':'')+p.next));
+  box.append(head,flow,description,plan);
+  return box;
+}
+function showRows() {
+  if (!snapshot) return;
+  const rows=snapshot.events.filter(e=>filter==='全部'||filter===e.profileId);
+  el('table').hidden=!rows.length;
+  el('#empty').hidden=!!rows.length;
+  if(!rows.length) {
+    el('#empty').replaceChildren(node('strong','','还没有匹配的作答'));
+    if(!snapshot.savedCount) el('#empty').append(node('p','','在 SenseLab 目录另开一个终端，先回放三人的第一题。'),node('code','','node tools/replay.mjs --first'));
+  }
+  el('tbody').replaceChildren(...rows.map(e=>{
+    const row=node('tr'), ok=e.answer===e.choice;
+    const feedback=node('td');
+    feedback.append(node('span','tag '+(!ok?'miss':e.cueMatched?'':'warn'),!ok?'词义混淆':e.cueMatched?'有依据':'依据待确认'));
+    const path = e.nextQuestionId || date(e.reviewAt);
+    row.append(node('td','',e.profileId+'　'+e.questionId),node('td','',e.choice+(ok?'':' → '+e.answer)),
+      node('td','cue',e.cues.join(' / ')||'我说不准'),feedback,node('td','',path+'　'+follow[e.reason]));
+    return row;
+  }));
+}
+document.querySelectorAll('.tabs button').forEach(button=>button.addEventListener('click',()=>{
+  filter=button.textContent;
+  for(const b of document.querySelectorAll('.tabs button')) b.setAttribute('aria-pressed',b===button);
+  showRows();
+}));
+const feed=new EventSource('/demo/events');
+feed.addEventListener('snapshot',event=>{
+  snapshot=JSON.parse(event.data);
+  statusChip.className='pill';statusChip.textContent='实时连接';
+  const ps=snapshot.profiles;
+  el('#saved').textContent=snapshot.savedCount;
+  el('#correct').textContent=ps.reduce((n,p)=>n+p.correct,0);
+  el('#finished').textContent=ps.filter(p=>p.due).length+' / 3';
+  el('#profiles').replaceChildren(...ps.map(card));showRows();
+});
+feed.onerror=()=>{statusChip.className='pill off';statusChip.textContent='连接中断，正在重连'};
+</script>
+</body>
+</html>

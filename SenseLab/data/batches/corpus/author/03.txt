@@ -1,0 +1,294 @@
+@capital.city
+#geography
+The national capital sits between mountains.
+A wide river divides the capital.
+Snow covered the hills outside our capital.
+The old capital lies inland.
+Coastal roads lead north toward the capital.
+#government
+Parliament meets in the capital each spring.
+Ambassadors gathered in the national capital.
+Most ministries remain in the old capital.
+The president addressed crowds across the capital.
+Officials returned to the capital for elections.
+#routes
+Express buses connect the capital with villages.
+My flight reached the capital early.
+The railway runs straight into the capital.
+Commuters travel to the capital daily.
+The airport lies just north of the capital.
+#tourism
+We explored the capital on foot.
+Visitors admire the capital for its museums.
+Our guide knows every street in the capital.
+Tourists filled hotels throughout the capital.
+A city tour introduced us to the capital.
+#history
+The king chose a new capital inland.
+Ancient walls protected the former capital.
+The palace marks the center of the capital.
+Rome once served as an imperial capital.
+Historians uncovered streets beneath the old capital.
+#life
+Rent in the capital keeps rising.
+Thousands moved from farms to the capital.
+Her parents run a small zoo near the capital.
+Schools across the capital closed yesterday.
+Shopping districts surround the capital station.
+#finance
+Foreign banks rent offices in the capital.
+Our firm sent accountants to the capital.
+Investors met at a hotel in the capital.
+Bankers moved east to offices outside the capital.
+Trade delegates arrived in the capital by train.
+#news
+A festival transformed the capital overnight.
+Traffic stopped throughout the national capital.
+Rain flooded several capital streets.
+Local papers report from the capital daily.
+The capital celebrated its anniversary with a parade.
+@capital.funds
+#startup
+Our founders raised capital from friends.
+Starting a bakery requires little capital.
+The venture needs capital before hiring staff.
+They exchanged shares for startup capital.
+Her savings provided the initial capital.
+#credit
+Banks supply working capital to exporters.
+A loan increased our available capital.
+Borrowed capital carries interest charges.
+The firm lacks capital to pay suppliers.
+Short term credit provides extra capital.
+#equity
+Investors put fresh capital into the business.
+The company raised equity capital abroad.
+Shareholders contributed half the necessary capital.
+Another round of investment brought new capital.
+A fund offered capital for expansion.
+#equipment
+Machines account for most invested capital.
+Replacing trucks would tie up scarce capital.
+We spent our remaining capital on tools.
+The factory needs capital for new machinery.
+Farmers invest capital in irrigation equipment.
+#risk
+Losses reduced the capital available for lending.
+Investors risk losing their original capital.
+Our bank holds extra capital against losses.
+The business ran short of capital.
+Protecting capital matters more than earning income.
+#trade
+Private capital flows across national borders.
+Foreign capital financed the port expansion.
+Governments compete to attract investment capital.
+Trade restrictions discourage the movement of capital.
+New markets offer access to international capital.
+#planning
+We calculated the capital needed for construction.
+The budget includes capital for repairs.
+Our partners agreed to provide additional capital.
+Higher costs increased our capital requirements.
+How much capital will expansion consume?
+#city
+The city raised capital through bonds.
+A new hospital requires major capital investment.
+London banks supplied capital for the railway.
+Private donors provided capital to rebuild schools.
+Municipal funds cover only part of the capital costs.
+@address.location
+#mail
+Print the full address on each envelope.
+A missing address delayed the letter.
+Mail reached us at our former address.
+The stamp belongs above the delivery address.
+Include a return address with your parcel.
+#move
+Please send us your new home address.
+After moving I changed my postal address.
+Nobody knew his forwarding address in Canada.
+Their old address remains on the register.
+We have lived at this address since June.
+#travel
+Give the taxi driver our hotel address.
+The map showed an address near downtown.
+Our guide wrote the street address in Chinese.
+I entered the address into my phone.
+The driver recognized the address immediately.
+#forms
+Your application requires a permanent address.
+Use the address on your identity card.
+Underneath your name enter a contact address.
+One form listed an outdated address.
+Is your billing address still valid?
+#shopping
+Customers can update their shipping address online.
+The shop sent shoes to another address.
+Check your delivery address before paying.
+A driver called to confirm our apartment address.
+An incomplete address caused the order to fail.
+#directions
+The street name is missing from this address.
+We traced the address to a small village.
+A postcode alone cannot identify the exact address.
+Our office address includes a floor number.
+She found the address by asking a neighbor.
+#people
+His grandmother kept every family address in a notebook.
+I gave the visitor my home address.
+A friend mailed invitations to our campus address.
+The landlord wanted an address for future letters.
+They left the wedding address on my desk.
+#issues
+A complaint arrived at our business address.
+The report gave the address of each school.
+To solve the problem verify your street address.
+His letter listed the wrong return address.
+A typing error changed the apartment address.
+@address.tackle
+#climate
+Cities must address rising pollution levels.
+New laws address the issue of waste.
+Farmers work together to address soil loss.
+Our plan will address water shortages.
+Scientists urged action to address climate risks.
+#school
+Teachers address gaps in basic reading skills.
+We organized workshops to address student anxiety.
+The school will address complaints about bullying.
+More funding could address classroom shortages.
+New lessons address common spelling problems.
+#business
+Managers met to address falling sales.
+A joint team will address staff concerns.
+Discounts alone cannot address weak demand.
+The company must address customer complaints quickly.
+Directors promised to address unequal pay.
+#care
+Clinics hired nurses to address long waits.
+How can schools address sleep problems?
+The project aims to address rural isolation.
+Volunteers address the needs of older residents.
+Health workers address concerns about access to care.
+#systems
+An update should address the software error.
+Engineers address faults before launch.
+The patch will address a problem with printing.
+Technicians met to address repeated network failures.
+We need another test to address reliability concerns.
+#policy
+Both parties pledged to address housing costs.
+Can the council address traffic congestion?
+Lawmakers failed to address the underlying issue.
+The new policy will address poverty in cities.
+Public meetings address local safety concerns.
+#research
+Further studies should address this limitation.
+The paper tries to address two objections.
+We collected more data to address uncertainty.
+Researchers address the question through interviews.
+This survey cannot address every possible source of bias.
+#postal
+The carrier must address missing deliveries.
+Extra drivers could address shipping delays.
+Can the post office address our complaint?
+An online form helps address labeling errors.
+We changed suppliers to address damaged parcels.
+@appreciate.value
+#visual
+Visitors stopped to appreciate the artwork.
+I appreciate the quiet beauty of landscapes.
+Children can appreciate a comic drawing.
+The gallery helps people appreciate modern sculpture.
+A closer look lets you appreciate the colors.
+#music
+Musicians appreciate the richness of her voice.
+Listen carefully to appreciate each melody.
+He learned to appreciate jazz after college.
+We appreciate the gentle rhythm of folk songs.
+Not everyone can appreciate a long opera.
+#poetry
+Readers appreciate the wit of this poem.
+Her class taught us to appreciate fine writing.
+I particularly appreciate his simple style.
+You need time to appreciate these verses.
+Critics appreciate the beauty of her language.
+#nature
+We slowed down to appreciate the mountain view.
+Walkers appreciate the colors of autumn.
+Sunrise is easier to appreciate from the hill.
+Visitors appreciate the beauty of wild flowers.
+Few sights make me appreciate nature more.
+#craft
+I appreciate the fine detail in handmade furniture.
+Students learn to appreciate local crafts.
+Collectors appreciate the skill behind each bowl.
+She can appreciate an elegant design.
+Watch the maker to appreciate the workmanship.
+#theater
+Audiences appreciate her graceful dancing.
+Few critics appreciate the subtle humor here.
+We returned to appreciate the costumes again.
+Children easily appreciate the magic of theater.
+I appreciate the beauty of that final scene.
+#film
+Movie fans appreciate his clever camera work.
+The festival helped us appreciate silent films.
+Viewers appreciate the unusual visual style.
+We paused the film to appreciate one shot.
+You can appreciate the music without following the story.
+#food
+Guests appreciate the delicate flavor of fresh tea.
+It took practice to appreciate bitter chocolate.
+Chefs appreciate the beauty of simple dishes.
+I appreciate the smell of warm bread.
+Visitors learn to appreciate regional cooking.
+@appreciate.realize
+#risk
+Tourists often fail to appreciate the danger involved.
+We now appreciate how unsafe the road is.
+Parents must appreciate that accidents happen quickly.
+I did not appreciate the full risk until later.
+Few people appreciate how serious flooding can be.
+#cost
+Managers rarely appreciate how much repairs cost.
+Do you appreciate the scale of our debt?
+She began to appreciate what the delay would mean.
+We appreciate that funds are limited.
+Buyers may not appreciate the hidden expense.
+#effort
+Outsiders seldom appreciate how hard farming is.
+Only parents fully appreciate the difficulty of that choice.
+I soon began to appreciate the pressure involved.
+Students rarely appreciate how demanding the course can be.
+You cannot appreciate the workload from a timetable.
+#impact
+Experts appreciate that one change affects everyone.
+Few citizens appreciate the consequences of this policy.
+Leaders now appreciate how deeply families suffered.
+We failed to appreciate what the decision meant.
+Only then did the team appreciate how widespread the damage was.
+#limits
+Most readers appreciate that the figures are estimates.
+I now appreciate how little evidence exists.
+Engineers appreciate the limits of the design.
+Some researchers fail to appreciate the uncertainty involved.
+You must appreciate that the test can fail.
+#culture
+Visitors may not appreciate how offensive the joke sounds.
+We appreciate that customs vary between regions.
+Newcomers rarely appreciate the importance of local titles.
+She did not appreciate why the remark upset him.
+They soon came to appreciate how complex translation is.
+#timing
+Do you appreciate how late it is?
+Clients must appreciate that delivery takes weeks.
+We failed to appreciate the urgency of her request.
+Few travelers appreciate how quickly darkness falls.
+He began to appreciate that time was running out.
+#art
+Performers appreciate how dangerous this dance can be.
+Few music fans appreciate the cost of touring.
+Few painters appreciate how sensitive old canvas is to moisture.
+Film students appreciate how quickly light changes.
+Critics rarely appreciate the pressure on young writers.

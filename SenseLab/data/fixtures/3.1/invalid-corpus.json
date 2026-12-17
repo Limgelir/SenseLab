@@ -1,0 +1,39 @@
+[
+  {
+    "schemaVersion": 1,
+    "catalogVersion": 1,
+    "batch": "01",
+    "sentenceId": "ex-c1",
+    "purpose": "train",
+    "groupId": "forecast-assumption",
+    "sentence": "We assume that bus fares will stay low.",
+    "wordId": "assume",
+    "targetIndex": 1,
+    "correctSense": "interest.hobby"
+  },
+  {
+    "schemaVersion": 1,
+    "catalogVersion": 1,
+    "batch": "01",
+    "sentenceId": "ex-c2",
+    "purpose": "validation",
+    "groupId": "taking-office",
+    "sentence": "The new officers assume responsibility for the budget in May.",
+    "wordId": "assume",
+    "targetIndex": 3,
+    "correctSense": "assume.accept",
+    "questionLevel": "Q2"
+  },
+  {
+    "schemaVersion": 1,
+    "catalogVersion": 1,
+    "batch": "01",
+    "sentenceId": "ex-c2",
+    "purpose": "test",
+    "groupId": "forecast-assumption",
+    "sentence": "The committee will debate the issue at noon.",
+    "wordId": "issue",
+    "targetIndex": 5,
+    "correctSense": "issue.topic"
+  }
+]

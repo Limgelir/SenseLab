@@ -1,0 +1,96 @@
+@field.land 乡间农作|看周围的名词能否出现在同一地点。|这里是种植作物或放牧的土地
+Q1.1 A field of *wheat turned gold.|麦田变得金黄。
+Q1.2 We *plowed the field.|我们犁了田。
+Q1.3 *Cows graze in the field.|牛在田里吃草。
+Q1.4 The farmer *watered his field.|农民给田地浇水。
+Q1.5 *Corn fills the field.|田里长满玉米。
+Q2.1 The field lay *fallow all winter.|这块地休耕了整个冬天。
+Q2.2 A *tractor crossed the muddy field.|拖拉机穿过泥泞的田地。
+Q2.3 They fenced the field to keep *sheep in.|他们给田地围上篱笆防止羊跑出去。
+Q2.4 The field behind us smells of freshly cut *hay.|身后的田里有新割干草的气味。
+Q2.5 Floods ruined a field of *rice.|洪水毁了一片稻田。
+Q3.1 A ~scientist collected *soil from the field.|科学家在田里采土。
+Q3.2 The ~research team planted *beans in this field.|研究团队在这片地里种了豆子。
+Q3.3 A ~specialist inspected the field after the *harvest.|收割后专家检查了田地。
+Q3.4 Students of ~biology found insects in a *cotton field.|生物学学生在棉田里发现昆虫。
+Q3.5 This field supplies *vegetables to our ~university.|这块地为大学供应蔬菜。
+@field.discipline 职业与学术|考虑它是否有明确的物理边界。|这里指知识或工作的专业范围
+Q1.1 She works in the field of *law.|她从事法律工作。
+Q1.2 Robotics is a growing field of *research.|机器人学是不断发展的研究领域。
+Q1.3 Choose a field of *study.|选一个学习领域。
+Q1.4 He entered the *medical field.|他进入了医学界。
+Q1.5 She is an *expert in her field.|她是业内专家。
+Q2.1 Hardly any field offers such diverse *careers.|很少有领域能提供如此多样的职业。
+Q2.2 This discovery transformed the field of *genetics.|这项发现改变了遗传学领域。
+Q2.3 My degree opened doors in a new *professional field.|学位让我进入了新的职业领域。
+Q2.4 Few *scholars in this field agree on a definition.|这个领域的学者很少能对定义达成一致。
+Q2.5 His work links art to the field of *psychology.|他的作品把艺术和心理学联系起来。
+Q3.1 ~Farmers can benefit from advances in the field of *robotics.|农民能从机器人学的进步中受益。
+Q3.2 She left ~agriculture for the field of *finance.|她离开农业转入金融业。
+Q3.3 The field of ~soil *science fascinates me.|我对土壤科学领域着迷。
+Q3.4 The ~harvest inspired her to enter the field of *economics.|收获季促使她进入经济学领域。
+Q3.5 ~Crop insurance is a specialized field of *law.|农作物保险属于专门的法律领域。
+@present.gift 赠送物品|看看它前面是冠词还是助动词。|这里是送给别人的物品
+Q1.1 My *birthday present was a *toy.|我的生日礼物是个玩具。
+Q1.2 She *wrapped the present.|她包好了礼物。
+Q1.3 Open your *Christmas present.|打开你的圣诞礼物。
+Q1.4 I *bought a present for *Mum.|我给妈妈买了礼物。
+Q1.5 His present came in a *box.|他的礼物装在盒子里。
+Q2.1 The present had no *tag.|礼物上没有标签。
+Q2.2 We chose a *scarf as her present.|我们选了围巾当她的礼物。
+Q2.3 The twins bought a *wedding present together.|双胞胎合送了一件结婚礼物。
+Q2.4 I hid the present under the *tree.|我把礼物藏到树下。
+Q2.5 Who left this present on my *pillow?|谁把礼物放在我枕头上了？
+Q3.1 After the ~talk I *gave her a small present.|演讲后我送了她一份小礼物。
+Q3.2 My ~slides showed a *wrapped present.|我的幻灯片上是一件包好的礼物。
+Q3.3 The ~speaker *received a present from the *children.|演讲者收到了孩子们送的礼物。
+Q3.4 We bought the ~lecturer a *farewell present.|我们给讲师买了临别礼物。
+Q3.5 A present with a red *bow lay beside the ~report.|一件系着红蝴蝶结的礼物放在报告旁。
+@present.show 汇报展示|先找出句中谁对什么做了动作。|有人把信息呈现给听众
+Q1.1 I will present our *findings.|我要展示研究结果。
+Q1.2 Please present your *ideas.|请展示你的想法。
+Q1.3 They present the *data in charts.|他们用图表展示数据。
+Q1.4 We must present a *report.|我们要作报告。
+Q1.5 She will present the *results.|她会展示结果。
+Q2.1 Each group has five minutes to present its *plan.|每组有五分钟展示方案。
+Q2.2 Charts help us present complex *information.|图表帮助我们呈现复杂信息。
+Q2.3 Can you present the *evidence clearly?|你能清楚展示证据吗？
+Q2.4 He learned to present his *argument calmly.|他学会了冷静陈述论点。
+Q2.5 Both teams present their *designs on Friday.|两队周五展示设计。
+Q3.1 We present ~gift sales as a *graph.|我们用图表展示礼品销售情况。
+Q3.2 On her ~birthday she will present her *thesis.|她将在生日当天介绍论文。
+Q3.3 The ~toy maker will present a *demo.|玩具制造商将进行演示。
+Q3.4 Use a ~box to present your *model on stage.|用盒子在台上展示你的模型。
+Q3.5 Before ~Christmas we must present a budget *proposal.|圣诞节前我们得提交预算方案。
+@yield.produce 产出成果|后面接结果还是介词短语？|某个过程带来具体结果
+Q1.1 These trees yield *fruit.|这些树结果。
+Q1.2 Experiments yield useful *data.|实验产生有用数据。
+Q1.3 The search may yield *clues.|搜索可能带来线索。
+Q1.4 Investments can yield *profits.|投资可能带来利润。
+Q1.5 Tests yield quick *results.|测试很快出结果。
+Q2.1 Will the mine yield enough *copper?|这座矿能产出足够的铜吗？
+Q2.2 A closer look might yield new *insights.|仔细看可能会有新发现。
+Q2.3 Both methods yield the same *answer.|两种方法得出相同答案。
+Q2.4 The talks failed to yield an *agreement.|会谈没有达成协议。
+Q2.5 One sample can yield several *measurements.|一个样本可以得出多个测量值。
+Q3.1 Under ~pressure these rocks yield *oil.|在压力下这些岩石会出油。
+Q3.2 A ~demand for records may yield fresh *evidence.|要求查阅记录可能带来新证据。
+Q3.3 Our ~opponents expect the polls to yield clear *results.|对手预计民调会得出明确结果。
+Q3.4 Even a ~compromise can yield *benefits.|即使妥协也能带来好处。
+Q3.5 The ~protest might yield real *change.|抗议可能带来真正的改变。
+@yield.giveway 争论让步|想想动作之后谁改变了主意。|主语停止坚持或向外界压力屈服
+Q1.1 Never yield to *pressure.|不要向压力屈服。
+Q1.2 He refused to yield to their *demands.|他拒绝向他们的要求让步。
+Q1.3 I will not yield to *threats.|我不会向威胁屈服。
+Q1.4 Neither *side would yield.|双方都不肯让步。
+Q1.5 They finally yield to public *opinion.|他们终于向舆论让步。
+Q2.1 It was her turn to yield in the *dispute.|争论中轮到她让步了。
+Q2.2 Sooner or later one *negotiator must yield.|迟早得有一位谈判者让步。
+Q2.3 We cannot yield on this *principle.|我们在这个原则上不能让步。
+Q2.4 Why should I yield to your *wishes?|我为什么要顺从你的愿望？
+Q2.5 The council may yield after weeks of *protests.|抗议数周后议会可能让步。
+Q3.1 Despite poor ~results the coach would not yield to *critics.|尽管成绩很差，教练仍不肯向批评者低头。
+Q3.2 ~Farmers refused to yield to price *demands.|农民拒绝向价格要求让步。
+Q3.3 The ~investors may yield under public *pressure.|投资者可能迫于舆论让步。
+Q3.4 The latest ~data did little to persuade him to yield to his *rivals.|最新数据并未让他愿意向竞争对手让步。
+Q3.5 The ~profit target forced us to yield in *negotiations.|利润目标迫使我们在谈判中让步。

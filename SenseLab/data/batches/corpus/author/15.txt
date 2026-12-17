@@ -1,0 +1,294 @@
+@change.shift
+#weather
+A sudden change in temperature surprised us.
+We noticed a change in wind direction.
+Did you expect such a dramatic weather change?
+The change from rain to sunshine was welcome.
+A gradual change in climate affects crops.
+#mood
+Her friends noticed a change in attitude.
+What caused this sudden change of heart?
+His voice revealed a slight change of mood.
+Everyone welcomed the change in her behavior.
+I sensed a change in their feelings.
+#plans
+A change of plans delayed our trip.
+The schedule change confused several students.
+Please report any change in departure time.
+Was the venue change necessary?
+Our new route marks a major change.
+#town
+The village has seen enormous change.
+One obvious change is the larger market.
+Residents described a rapid change in local life.
+The new bridge brought lasting change.
+What a remarkable change from last year!
+#school
+Students welcomed a change in teaching methods.
+This policy change affects every class.
+Parents requested a small change to the timetable.
+A curriculum change introduced more science.
+Teachers discussed the proposed change yesterday.
+#science
+Heat produces a change in color.
+Scientists measured a slight change in pressure.
+No visible change occurred overnight.
+What explains this change in water level?
+The experiment showed a permanent chemical change.
+#life
+Starting college meant a big change.
+Moving abroad brought a welcome change of pace.
+My biggest change was living alone.
+That experience inspired a change in lifestyle.
+A small change of habit made mornings easier.
+#trade
+Prices showed little change in June.
+Buyers reported a change in spending patterns.
+The sudden change in demand worried suppliers.
+Technology drives rapid change across the industry.
+Shops adapted quickly to this unexpected change.
+@change.money
+#market
+The seller counted my change twice.
+I handed over cash and waited for change.
+Keep your change from the fruit stall.
+The vendor returned too much change.
+Where is my change for those apples?
+#cafe
+She left her change as a tip.
+The waiter forgot to bring our change.
+I received three coins in change.
+Your coffee and change are on the counter.
+The cashier offered my change with a smile.
+#bus
+The driver gave me no change.
+I asked for my change after paying the fare.
+This ticket machine returns change in coins.
+Passengers should collect their change below.
+He pocketed his change and boarded.
+#store
+The clerk handed back the wrong change.
+Customers checked their change at the checkout.
+I received a dollar in change for the shirt.
+Did the shopkeeper give you enough change?
+I found my change beside the receipt.
+#food
+The baker placed my change in a tray.
+She paid for lunch and collected her change.
+Here is your change for the sandwich.
+I put the change from breakfast into my purse.
+The cook owed me some change.
+#tickets
+We bought two tickets and got change back.
+The attendant returned my change in small bills.
+Count the change from your ticket purchase.
+She forgot her change at the window.
+I accepted the change and thanked him.
+#taxi
+I waited in the taxi for my change.
+Our driver searched for the correct change.
+We told the driver to keep the change.
+He printed a receipt and counted out my change.
+She took her change and stepped outside.
+#machine
+The vending machine failed to return my change.
+Collect your change from the slot.
+My change fell into the metal tray.
+This machine gives exact change after each sale.
+I heard my change drop below.
+@position.place
+#map
+Mark our position on this chart.
+The red dot shows your current position.
+Sailors calculated their position from the stars.
+Can you locate the ship's exact position?
+Our position remained unknown until sunrise.
+#room
+We moved the desk to a better position.
+The chair's position blocks the door.
+Notice the position of each lamp.
+What was the mirror's original position?
+Her bed occupies a sunny position near the window.
+#sky
+Astronomers track the position of distant planets.
+The moon's position changes each night.
+Estimate the sun's position at noon.
+Clouds hid the satellite's exact position.
+We recorded each star's position carefully.
+#sport
+Players returned to their starting position.
+The goalkeeper moved into a better position.
+Her position near the net allowed a quick return.
+Coaches marked each player's position with cones.
+Remain in position until the whistle.
+#photo
+Adjust the camera position slightly.
+The photographer selected a position above the crowd.
+Check the position of your subject.
+A lower position improves this view.
+We photographed the tower from the same position.
+#body
+Keep your head in a comfortable position.
+The dancer changed the position of her hands.
+A bent knee affected his standing position.
+Return your feet to their original position.
+I adjusted my sleeping position several times.
+#town
+The hotel's central position attracts visitors.
+Its position beside the river offers fine views.
+We chose the cafe for its convenient position.
+A hilltop position made the castle visible.
+Describe the bridge's position relative to town.
+#text
+Change the position of this comma.
+The title occupies a central position above the photograph.
+Our editor questioned the paragraph's position.
+Note the position of the verb here.
+A different word position can affect meaning.
+@position.stance
+#policy
+The party explained its position on taxes.
+What is your position on immigration?
+Voters questioned the candidate's official position.
+His political position changed after the election.
+A spokesperson defended the government's position.
+#debate
+Speakers must defend their chosen position.
+I understand your position but disagree.
+Strong evidence supports her position in this debate.
+Both sides maintained the same position throughout.
+Can you summarize the opposing position?
+#union
+Workers rejected management's position on pay.
+The union softened its position yesterday.
+Negotiators refused to abandon their original position.
+Employers adopted a firm position against cuts.
+Our position remains open to discussion.
+#climate
+Scientists clarified their position on climate policy.
+Campaigners welcomed her new position on recycling.
+Residents took a clear position against pollution.
+What position does the council take on waste?
+His public position favors cleaner energy.
+#essay
+State your position early in the essay.
+The author supports this position with facts.
+Readers can easily identify her main position.
+Your conclusion should reflect the position you defend.
+I challenged the writer's position on freedom.
+#education
+Teachers adopted a common position on exams.
+Parents asked about our position on homework.
+The school maintains a neutral position in this dispute.
+Students opposed the board's position on fees.
+She expressed her position during class discussions.
+#trade
+The company announced its position on imports.
+Officials reviewed their position before trade talks.
+Both countries share a position on tariffs.
+His position conflicts with that of exporters.
+We clearly outlined our legal position.
+#ethics
+Her personal position reflects deeply held beliefs.
+I respect his position on animal welfare.
+Some critics question the committee's moral position.
+He took a strong position against discrimination.
+They refuse to change their position on fairness.
+@secure.safe
+#storage
+Keep valuables in a secure locker.
+The archive offers secure storage for records.
+Is this drawer secure enough for cash?
+Documents remained secure behind locked doors.
+Our passports are secure in the hotel safe.
+#web
+Users expect a secure internet connection.
+This website provides secure online payments.
+Choose a secure password for your account.
+How secure is our wireless network?
+Customers want their banking details kept secure.
+#home
+The house felt secure after repairs.
+Strong locks make our apartment more secure.
+We found a secure place to stay.
+The garden is secure behind high fences.
+A secure entrance protects residents at night.
+#children
+Children feel secure among familiar faces.
+A warm welcome makes newcomers feel secure.
+The child seemed happy and secure.
+Parents provide a secure environment for learning.
+She felt secure beside her grandmother.
+#work
+A permanent contract offers secure employment.
+His job seems secure for now.
+Workers hoped for a more secure future.
+Their monthly income remains secure.
+She left a secure career in teaching.
+#travel
+Find a secure parking area overnight.
+Our campsite felt quiet and secure.
+The station provides secure luggage storage.
+Are the bicycles secure inside this garage?
+Hotels offer guests a secure place for bags.
+#data
+Secure servers protect private files.
+Our messages travel through a secure channel.
+A secure backup protects important photos.
+Personal information must remain secure during transfers.
+Engineers tested the secure communication system.
+#shelter
+Birds need secure nesting sites.
+The cave provided secure shelter from rain.
+A secure enclosure keeps young animals safe.
+Pets feel secure in familiar surroundings.
+This valley offers wildlife a secure home.
+@secure.get
+#funds
+Researchers hope to secure additional funding.
+We managed to secure a bank loan.
+Can they secure enough money for equipment?
+Students helped secure grants for the laboratory.
+Several donors helped us secure funds for travel.
+#jobs
+Graduates struggle to secure suitable jobs.
+She hopes to secure a summer internship.
+Excellent references helped him secure an interview.
+Training may help workers secure employment abroad.
+I applied early to secure a teaching post.
+#permission
+Builders must secure permission before construction.
+Diplomats tried to secure official approval.
+Our club needs to secure a permit.
+Did the organizers secure consent from parents?
+Lawyers helped secure the necessary licenses.
+#sport
+Victory looked difficult to secure after halftime.
+Our runners hope to secure a medal.
+His next race could secure a place on the team.
+The team fought to secure three points.
+A draw would secure the championship.
+#deals
+Sales staff traveled abroad to secure orders.
+The firm hopes to secure a major contract.
+Negotiators worked overnight to secure an agreement.
+Both sides want to secure better terms.
+Local businesses helped secure the deal.
+#study
+Applicants compete to secure scholarships.
+High marks helped her secure admission.
+He hopes to secure a university place.
+How can students secure research opportunities?
+They applied together to secure exchange positions.
+#support
+Leaders sought to secure public support.
+Several groups helped secure votes for reform.
+Can the mayor secure a majority?
+Campaigners aim to secure backing from teachers.
+We tried to secure cooperation across departments.
+#travel
+Book early to secure a seat.
+Families called ahead to secure hotel rooms.
+Our guide helped secure tickets for everyone.
+Travelers queued to secure places on the ferry.
+We paid a deposit to secure our reservation.

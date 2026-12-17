@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "modelVersion": "1.0.0",
+  "corpusSha256": "0e477b52dc5c03df2c1edaab80b369da02ed5da331a6c68eb5edd80cc284f919",
+  "catalogSha256": "7da5a4af0eea07321b2befd7f9a26340fe9044b74857726345387fc26011e4ad",
+  "trainSha256": "2f3bf140985d236a9724b2ecbf44442b1bd4fc492db55fd2dba0cafd65d9c031",
+  "validationSha256": "9e9bdb90c71655bcf6c1aa9c12a4a214fb9fe8af40b8cbec90e38225089e7d10",
+  "engineSha256": "bf50fd6d410997de6a3b46c9cc1b8fe1965b73883b8feb34c31b70c4e7bdb42b",
+  "modelSha256": "a9a2e7b6be8fc9276f88214d7fc00e06f7bc6a0f2955ea7e3ab151a893d5bb59",
+  "settingsSha256": "d2c568c586ac216cc8dcb51ec00492f958ca520c5c86a99266177cc6cd57c3fa",
+  "trainingSha256": "6598648cbad1188690a0587fd918be9709f9f2a041f6ac15cf4f0e4f708642d9"
+}

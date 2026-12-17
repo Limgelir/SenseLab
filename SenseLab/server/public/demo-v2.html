@@ -1,0 +1,238 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>多词观察台 · 词境 SenseLab</title>
+<style>
+:root{--ink:#17322e;--green:#0c6554;--light:#e3f3e9;--line:#dce5df;--muted:#576e67;--paper:#f5f6f1;--amber:#984415;--soft:#ffefe0}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.55 "Segoe UI","Microsoft YaHei",sans-serif;font-variant-numeric:tabular-nums}
+main,header>div,footer{margin:auto;width:min(1140px,93%)}
+header{background:#fffefa;border-bottom:1px solid var(--line)}
+.row,header>div,.brand,.level{display:flex;align-items:center;gap:12px}
+.row,header>div{justify-content:space-between;flex-wrap:wrap}
+header>div{padding:13px 0}
+.brand{font-size:18px;font-weight:750;letter-spacing:.04em;gap:10px}
+a,button{color:var(--green)}
+a{font-size:14px;text-underline-offset:4px}
+button,select{font:inherit;cursor:pointer;border:1px solid var(--line);border-radius:9px;background:white;padding:6px 12px}
+select{color:var(--ink);font-size:14px}
+button:hover,button[aria-pressed=true]{background:var(--light);border-color:#6caa94}
+:focus-visible{outline:3px solid #c26119;outline-offset:2px}
+#connection{font-size:14px;color:var(--amber)}
+#connection:before{content:"";display:inline-block;margin-right:7px;background:currentColor;width:8px;height:8px;border-radius:100%}
+#connection.up{color:var(--green)}
+h1,h2,h3,p{margin:0}h1{font-size:clamp(24px,3vw,33px);letter-spacing:.02em}h2{font-size:18px}h3{font-size:16px}
+h1 small{display:inline-block;font-size:13px;vertical-align:middle;letter-spacing:.07em;border:1px solid #b7ccc1;padding:3px 9px;border-radius:7px;color:var(--green)}
+.intro{margin:23px 0 15px}.note,small,footer{font-size:13px;color:var(--muted)}
+.metrics{display:grid;grid-template-columns:repeat(4,1fr);background:#123f36;color:#ebf8ed;border-radius:17px;padding:20px 0}
+.metrics div{padding:0 23px;border-left:1px solid #ffffff35}.metrics div:first-child{border:0}
+.metrics b{display:block;font-size:32px;line-height:1.4;font-weight:600}.metrics small{display:block;color:#bbdacf}
+.metrics label{color:#f2d29e;font-weight:600;font-size:14px}
+.split,.log{display:grid;gap:16px;margin-top:16px;grid-template-columns:1.16fr 1fr}
+section,.panel,article{background:white;border:1px solid var(--line);border-radius:16px;padding:20px 22px;min-width:0}
+#queue>div,#bars>button{margin-top:12px}
+#queue .entry{padding:11px 14px;background:#f4f8f4;border-left:4px solid #89b99e;border-radius:2px 10px 10px 2px}
+#queue .entry.open{background:#fff6eb;border-color:#efac65}
+#queue strong,.term{font-family:Georgia,"Times New Roman",serif;font-size:21px}
+#queue b{font-size:14px;color:var(--green)}
+code{font:13px/1.5 Consolas,monospace;color:var(--muted);overflow-wrap:anywhere}
+#queue p{font-size:14px;margin:2px 0}
+.level{width:100%;padding:10px 12px;text-align:left}
+.level>span:first-child{width:35%;overflow-wrap:anywhere}
+.track{height:9px;background:#e5eae5;border-radius:10px;flex:1;overflow:hidden}
+.fill{height:100%;background:#168067;display:block;border-radius:10px}
+.level b{min-width:55px;text-align:right}
+#mistakes{margin-top:16px;border-top:1px solid var(--line);padding-top:13px}
+#mistakes button{margin:4px 6px 3px 0;background:var(--soft);color:var(--amber);border:0;font-size:14px}
+#mistakes button:hover{text-decoration:underline}
+.panel{margin:16px 0 0}
+.log{grid-template-columns:minmax(265px, .72fr) 1.28fr}
+#events{max-height:370px;overflow-y:auto;padding:3px;display:grid;align-content:start;gap:6px}
+#events button{width:100%;justify-content:start;gap:10px;color:var(--ink);padding:9px 12px}
+#events .term{font-size:19px;margin-right:auto}
+.flag{border-radius:6px;color:var(--green);background:var(--light);padding:2px 7px;font-size:13px}
+.warn{color:var(--amber);background:var(--soft)}
+article{background:#fbfcf9;overflow-wrap:anywhere}
+article .sentence{font:22px/1.45 Georgia,serif;margin:12px 0 16px}
+mark{border-radius:3px;color:var(--green);background:#dcf2e4;font-weight:bold}
+.detail{display:grid;grid-template-columns:78px 1fr;gap:7px 12px;font-size:14px}
+.detail span:nth-child(odd){color:var(--muted)}
+#reset{font-size:14px}
+.empty{padding:19px 6px;color:var(--muted)}
+footer{padding:20px 0 32px}
+@media(max-width:840px){
+  .split,.log{grid-template-columns:1fr}.metrics div{padding:0 15px}
+  .metrics{grid-template-columns:1fr 1fr;row-gap:18px}.metrics div:nth-child(3){border:0}
+  .log #events{max-height:250px}section,.panel,article{padding:16px}
+}
+@media(max-width:490px){
+  header a{display:none}.brand{font-size:15px}.brand svg{width:29px}.metrics b{font-size:26px}
+  .metrics small{font-size:12px}.metrics div{padding:0 11px}header>div,.row{gap:6px}
+  .detail{grid-template-columns:62px 1fr}.log #events button{gap:6px;padding:8px}
+  article .sentence{font-size:19px}.level{padding:9px}.intro{margin:18px 0 12px}
+}
+</style>
+</head>
+<body>
+<header><div>
+<div class="brand"><svg width="36" height="36" viewBox="0 0 48 48" aria-hidden="true">
+<rect width="48" height="48" rx="15" fill="#105c4b"/><path d="M8 15l14.5 5.5V36L8 29.8z" fill="#c2ead0"/>
+<path d="M25 21l15-6v14.5L25 36z" fill="#fffdf0"/><path d="M24 18q1-10 12-10-1 9-12 10" fill="#ffc47b"/></svg>词境 SenseLab</div>
+<div class="row"><a href="/demo">六题观察台</a><span id="connection" role="status">正在连接</span></div>
+</div></header>
+<main>
+<div class="row intro"><h1>多词观察台 <small>MIX · v2</small></h1><p class="note" id="coverage">正在读取演示档案</p></div>
+<div class="metrics">
+<div><label>词义答对</label><b id="score">—</b><small id="saved">等待作答</small></div>
+<div><label>无提示答对</label><b id="solo">—</b><small id="hints"></small></div>
+<div><label>首次迁移通过</label><b id="transfer">—</b><small>选对并命中依据</small></div>
+<div><label>重复提交</label><b id="replays">—</b><small id="seen">重发不重复计分</small></div>
+</div>
+<div class="split">
+<section>
+<div class="row"><h2>接下来练什么</h2><span class="note">香港时间</span></div>
+<div id="queue"></div>
+</section>
+<section>
+<div class="row"><h2>无提示答对数 / 题数</h2>
+<select id="group" aria-label="统计维度"><option value="byWordLevel">按单词难度</option><option value="byQuestionLevel">按题目难度</option><option value="byWord">按单词</option><option value="bySense">按词义</option></select>
+</div>
+<div id="bars"></div><div id="mistakes"></div>
+</section>
+</div>
+<div class="panel">
+<div class="row"><h2>作答记录</h2><div class="row"><span class="note" id="scope"></span><button id="reset">全部记录</button></div></div>
+<div class="log"><div id="events" aria-label="按提交序号逆序排列"></div><article id="detail"></article></div>
+</div>
+</main>
+<footer>仅显示演示档案 MIX。点击统计条或混淆词义可筛选原题。服务重启后自动恢复已提交的记录。</footer>
+<script>
+const $=id=>document.getElementById(id);
+function el(tag,text,cls) {
+  const e=document.createElement(tag);
+  if (text!=null) e.textContent=text;
+  if (cls) e.className=cls;
+  return e;
+}
+function row(...nodes) {const wrap=el('div',null,'row');wrap.append(...nodes);return wrap;}
+const ratio=(a,b)=>a+' / '+b;
+const role={contrast:'对照',guided:'提示',start:'首题',transfer:'迁移',retry:'复习',legacy:'原六题'};
+const meaning={today:'今天再练',tomorrow:'次日复习',review_3d:'3 天后复习',review_7d:'7 天后复习',keep_due:'保留原复习日'};
+const dim={byWordLevel:'wordLevel',byQuestionLevel:'questionLevel',byWord:'wordId',bySense:'correctSense'};
+const names={L1:'L1 简单',L2:'L2 中等',L3:'L3 困难',Q1:'Q1 基础',Q2:'Q2 进阶',Q3:'Q3 干扰'};
+const hk=iso=>new Date(Date.parse(iso)+28800000).toISOString().slice(0,16).replace('T',' ');
+let snap,records=[],filter=null,pinned=null,revision=0;
+function choose(key,id,desc) {
+  filter=key?{key,id,desc}:null;
+  pinned=null;
+  renderStats();
+  renderLog();
+  $('scope').scrollIntoView({block:'nearest'});
+}
+function renderStats() {
+  const s=snap.summary;
+  const group=$('group').value;
+  const bars=$('bars'),mistakes=$('mistakes');
+  bars.replaceChildren();mistakes.replaceChildren();
+  for (const r of [...s[group]].sort((a,b)=>a.id.localeCompare(b.id))) {
+    const btn=el('button',null,'level'),track=el('span',null,'track'),fill=el('span',null,'fill');
+    fill.style.width=(100*r.independentCorrect/(r.independentTotal||1))+'%';
+    track.append(fill);
+    const label=group==='bySense'?(records.find(e=>e.correctSense===r.id)?.answer??r.id):names[r.id]??r.id;
+    btn.append(el('span',label),track,el('b',ratio(r.independentCorrect,r.independentTotal)));
+    btn.title=r.id+' · 全部 '+r.total+' 题，带提示 '+r.hints+' 题';
+    btn.setAttribute('aria-pressed',String(filter?.key===dim[group] && filter.id===r.id));
+    btn.onclick=()=>choose(dim[group],r.id,label);
+    bars.append(btn);
+  }
+  if (!bars.children.length) bars.append(el('p','完成练习后可按两个难度维度查看。','empty'));
+  mistakes.append(el('small',s.confusions.length?'常见混淆 · 点击查看原题':'尚无词义混淆记录'));
+  if (s.confusions.length) mistakes.append(el('br'));
+  for (const c of s.confusions) {
+    const label=c.answer+' → '+c.choice;
+    const btn=el('button',label+' × '+c.count);
+    btn.onclick=()=>choose('confusion',c.from+'/'+c.to,label);
+    mistakes.append(btn);
+  }
+}
+function renderDetail(r) {
+  const out=$('detail');out.replaceChildren();
+  if (!r) {out.append(el('p','选中一条记录，查看原句、依据和选题理由。','empty'));return;}
+  const sentence=el('p',null,'sentence');
+  for (const token of r.sentence.split(/([a-z]+)/i)) {
+    sentence.append(token.toLowerCase()===r.wordId?el('mark',token):token);
+  }
+  const info=el('div',null,'detail');
+  const put=(title,value)=>info.append(el('span',title),el('span',value));
+  put('所选词义',r.choice+'　·　正确义为「'+r.answer+'」');
+  put('所选依据',(r.cues.join('、')||'我说不准')+'　·　参考 '+r.reference.join('、'));
+  put('本题来源',r.selectedBecause);
+  put('下一步',r.nextReason?r.nextReason+'　'+r.nextQuestionId:
+    r.reviewAt?(meaning[r.reason]??'复习')+'　'+hk(r.reviewAt):r.nextQuestionId);
+  if (r.repeated || r.replays) put('重复记录',(r.repeated?'再次练习':'首次作答')+'　·　网络重发 '+r.replays+' 次');
+  out.append(row(el('b','#'+r.sequence+'　'+r.wordLevel+' / '+r.questionLevel+'　'+role[r.role]),el('code',r.questionId)),sentence,info);
+}
+function renderLog() {
+  const list=records.filter(r=>!filter || (filter.key==='confusion'?r.correctSense+'/'+r.chosenSense:r[filter.key])===filter.id);
+  const selected=list.find(r=>r.sequence===pinned)??list[0];
+  $('scope').textContent=(filter?.desc??'全部')+' · '+list.length+' 条';
+  const events=$('events');events.replaceChildren();
+  for (const r of list) {
+    const btn=el('button',null,'row');
+    btn.append(el('code','#'+r.sequence),el('b',r.wordId,'term'),el('small',role[r.role]),
+      el('span',!r.correct?'错义':r.hintUsed?'带提示':r.pass?'有依据':'缺依据','flag'+(r.pass?'':' warn')));
+    btn.setAttribute('aria-pressed',String(selected===r));
+    btn.onclick=()=>{
+      pinned=r.sequence;
+      for(const b of events.children) b.setAttribute('aria-pressed',String(b===btn));
+      renderDetail(r);
+    };
+    events.append(btn);
+  }
+  if (!list.length) events.append(el('p','等待 MIX 提交练习。','empty'));
+  renderDetail(selected);
+}
+function render() {
+  const {summary:s,queue:q}=snap;
+  $('coverage').textContent='已练 '+s.words+' / 60 词　·　'+s.senses+' / 120 个义项　·　'+s.questions+' 道不同题目';
+  $('score').textContent=ratio(s.correct,s.total);
+  $('saved').textContent='已保存 '+s.total+' 条作答';
+  $('solo').textContent=ratio(s.independentCorrect,s.independentTotal);
+  $('hints').textContent='另有 '+s.hints+' 次带提示作答';
+  $('transfer').textContent=ratio(s.firstPassed,s.firstTransfers);
+  $('replays').textContent=s.replays+' 次';
+  $('seen').textContent='另有 '+s.repeatedQuestions+' 次重练旧题';
+  $('queue').replaceChildren();
+  for (const c of [...q.pending,...q.items]) {
+    const label=records.find(e=>e.correctSense===c.targetSense)?.answer??c.targetSense;
+    const item=el('div',null,'entry'+(c.reviewAt?'':' open'));
+    item.append(row(el('strong',c.wordId+' · '+label),el('b',c.reviewAt?'复习　'+hk(c.reviewAt):'待做'+role[c.role]+'题')),
+      el('p',c.reason+(c.notice?' · '+c.notice:'')),el('code',c.wordLevel+' / '+c.questionLevel+'　'+(c.nextQuestionId??c.questionId)));
+    $('queue').append(item);
+  }
+  if (!$('queue').children.length) $('queue').append(el('p','用 replay-v2.mjs --first 送入两道首题，查看分流。','empty'));
+  renderStats();renderLog();
+}
+$('reset').onclick=()=>choose(null);
+$('group').onchange=()=>choose(null);
+const stream=new EventSource('/demo/v2/events');
+stream.onopen=()=>{$('connection').className='up';$('connection').textContent='实时连接';};
+stream.onerror=()=>{$('connection').className='';$('connection').textContent='连接中断，正在重连';};
+stream.addEventListener('snapshot',async e=>{
+  const ticket=++revision;
+  snap=JSON.parse(e.data);
+  records=snap.events;
+  render();
+  if (snap.savedCount>records.length) {
+    try {
+      const response=await fetch('/v2/history',{headers:{'X-Profile-ID':'MIX'}});
+      const all=await response.json();
+      if (ticket===revision && all.items.length===snap.savedCount) {records=all.items.reverse(); render();}
+    } catch { if (ticket===revision) $('scope').textContent='暂显最近 18 条，重连后补齐'; }
+  }
+});
+</script>
+</body>
+</html>

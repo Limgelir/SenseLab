@@ -1,0 +1,193 @@
+{
+  "header": {
+    "X-Profile-ID": "MIX",
+    "Content-Type": "application/json"
+  },
+  "preview": {
+    "path": "/v2/next?mode=fixed&wordLevel=L1&wordId=interest&targetSense=interest.money&questionLevel=Q3&selectedAt=2026-12-12T15%3A55%3A00Z",
+    "body": {
+      "lastSequence": 0,
+      "selection": {
+        "mode": "fixed",
+        "wordLevel": "L1",
+        "wordId": "interest",
+        "targetSense": "interest.money",
+        "questionLevel": "Q3",
+        "selectedAt": "2026-12-12T15:55:00Z"
+      },
+      "card": {
+        "roundId": "r1-2-interest.money",
+        "packVersion": 2,
+        "ruleVersion": "1.0.0",
+        "mode": "fixed",
+        "wordId": "interest",
+        "wordLevel": "L1",
+        "targetSense": "interest.money",
+        "questionLevel": "Q3",
+        "reason": "专项练习 · 初练「利息」 · 固定 Q3",
+        "role": "start",
+        "questionId": "P-4b981a8c55eec67e",
+        "hintUsed": false,
+        "repeated": false,
+        "notice": null
+      }
+    }
+  },
+  "submit": {
+    "path": "/v2/attempts",
+    "status": 200,
+    "request": {
+      "eventId": "5e550035-8db1-4846-b171-100000000001",
+      "sequence": 1,
+      "packVersion": 2,
+      "questionId": "P-4b981a8c55eec67e",
+      "chosenSense": "interest.hobby",
+      "cueIndices": [],
+      "hintUsed": false,
+      "answeredAt": "2026-12-12T15:55:15Z",
+      "roundId": "r1-2-interest.money",
+      "ruleVersion": "1.0.0",
+      "selection": {
+        "mode": "fixed",
+        "wordLevel": "L1",
+        "wordId": "interest",
+        "targetSense": "interest.money",
+        "questionLevel": "Q3",
+        "selectedAt": "2026-12-12T15:55:00Z"
+      }
+    },
+    "expected": {
+      "ackSequence": 1,
+      "card": {
+        "roundId": "r1-2-interest.money",
+        "packVersion": 2,
+        "ruleVersion": "1.0.0",
+        "mode": "fixed",
+        "wordId": "interest",
+        "wordLevel": "L1",
+        "targetSense": "interest.money",
+        "questionLevel": "Q3",
+        "reason": "专项练习 · 初练「利息」 · 固定 Q3",
+        "role": "start",
+        "questionId": "P-4b981a8c55eec67e",
+        "hintUsed": false,
+        "repeated": false,
+        "notice": null
+      },
+      "correct": false,
+      "cueMatched": false,
+      "pass": false,
+      "firstTransfer": false,
+      "targetSense": "interest.money",
+      "nextQuestionId": "P-a5dff4ca077ae5ed",
+      "next": {
+        "roundId": "r1-2-interest.money",
+        "packVersion": 2,
+        "ruleVersion": "1.0.0",
+        "mode": "fixed",
+        "wordId": "interest",
+        "wordLevel": "L1",
+        "targetSense": "interest.money",
+        "questionLevel": "Q3",
+        "reason": "刚把「利息」选成「兴趣」，对照另一义",
+        "role": "contrast",
+        "questionId": "P-a5dff4ca077ae5ed",
+        "hintUsed": false,
+        "repeated": false,
+        "notice": null
+      },
+      "reason": "contrast",
+      "reviewAt": null,
+      "reviewQuestionId": null,
+      "stage": 0
+    }
+  },
+  "errors": [
+    {
+      "after": 0,
+      "request": {
+        "eventId": "5e550035-8db1-4846-b171-100000000001",
+        "sequence": 1,
+        "packVersion": 2,
+        "questionId": "P-4b981a8c55eec67e",
+        "chosenSense": "interest.hobby",
+        "cueIndices": [
+          999
+        ],
+        "hintUsed": false,
+        "answeredAt": "2026-12-12T15:55:15Z",
+        "roundId": "r1-2-interest.money",
+        "ruleVersion": "1.0.0",
+        "selection": {
+          "mode": "fixed",
+          "wordLevel": "L1",
+          "wordId": "interest",
+          "targetSense": "interest.money",
+          "questionLevel": "Q3",
+          "selectedAt": "2026-12-12T15:55:00Z"
+        }
+      },
+      "status": 422,
+      "expected": {
+        "code": "INVALID_ATTEMPT",
+        "field": "cueIndices"
+      }
+    },
+    {
+      "after": 1,
+      "request": {
+        "eventId": "5e550035-8db1-4846-b171-100000000001",
+        "sequence": 1,
+        "packVersion": 2,
+        "questionId": "P-4b981a8c55eec67e",
+        "chosenSense": "interest.money",
+        "cueIndices": [],
+        "hintUsed": false,
+        "answeredAt": "2026-12-12T15:55:15Z",
+        "roundId": "r1-2-interest.money",
+        "ruleVersion": "1.0.0",
+        "selection": {
+          "mode": "fixed",
+          "wordLevel": "L1",
+          "wordId": "interest",
+          "targetSense": "interest.money",
+          "questionLevel": "Q3",
+          "selectedAt": "2026-12-12T15:55:00Z"
+        }
+      },
+      "status": 409,
+      "expected": {
+        "code": "EVENT_CONFLICT",
+        "lastSequence": 1
+      }
+    },
+    {
+      "after": 6,
+      "request": {
+        "eventId": "5e550035-8db1-4846-b171-100000000008",
+        "sequence": 8,
+        "packVersion": 2,
+        "questionId": "P-4b981a8c55eec67e",
+        "chosenSense": "interest.hobby",
+        "cueIndices": [],
+        "hintUsed": false,
+        "answeredAt": "2026-12-12T15:55:15Z",
+        "roundId": "r1-2-interest.money",
+        "ruleVersion": "1.0.0",
+        "selection": {
+          "mode": "fixed",
+          "wordLevel": "L1",
+          "wordId": "interest",
+          "targetSense": "interest.money",
+          "questionLevel": "Q3",
+          "selectedAt": "2026-12-12T15:55:00Z"
+        }
+      },
+      "status": 409,
+      "expected": {
+        "code": "SEQUENCE_GAP",
+        "lastSequence": 6
+      }
+    }
+  ]
+}

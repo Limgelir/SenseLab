@@ -1,0 +1,294 @@
+@paper.material
+#drawing
+Sketch the outline on plain paper.
+Rough paper catches more charcoal.
+Spread paper across your drawing desk.
+This pencil tears thin paper.
+Choose cream paper for portraits.
+#packing
+Brown paper protected the books inside.
+Wrap each glass in soft paper.
+We folded packing paper around the frame.
+The parcel needed another layer of paper.
+Please tear off the outer paper.
+#printing
+Load fresh paper into the tray.
+Our copier accepts thick paper.
+The paper jam stopped printing.
+This machine prints on glossy paper.
+Damp paper sticks inside printers.
+#craft
+Cut colorful paper into narrow strips.
+A folded paper boat floated downstream.
+Children glued paper onto cardboard.
+We made paper flowers for dinner.
+Wet paper bends without breaking.
+#letters
+Ink fades on cheap paper.
+Her letter came on blue paper.
+Write your name on spare paper.
+A pen rolled across the blank paper.
+He kept writing paper beside his bed.
+#waste
+Collect used paper for recycling.
+Shredded paper filled two sacks.
+Our office now wastes less paper.
+The mill turns old paper into boxes.
+Separate paper from plastic waste.
+#kitchen
+Wipe the spill with paper towels.
+Baking paper lines the tin.
+Oil soaked a paper bag.
+Serve fruit on paper plates.
+I dried the herbs between paper sheets.
+#study
+The scientist ordered waterproof paper labels.
+Students traced graphs onto transparent paper.
+Laboratory paper filters trapped dust.
+Editors chose smooth paper for photographs.
+We covered our textbooks in paper.
+@paper.article
+#review
+Referees recommended publishing the paper.
+My paper survived two rounds of review.
+The journal rejected a poorly argued paper.
+Anonymous reviewers questioned the paper's conclusions.
+One editor requested a shorter paper.
+#science
+Our paper reports new experimental results.
+Scientists published a paper about ocean currents.
+A recent paper challenges these measurements.
+The paper describes an unusual reaction.
+That chemistry paper won international recognition.
+#economics
+We studied a paper on inflation.
+Her economics paper predicts slower growth.
+The paper uses data from banks.
+Researchers cited his trade paper repeatedly.
+Their joint paper models consumer demand.
+#conference
+My colleague presented our joint paper abroad.
+The best conference paper earned a prize.
+Speakers discussed one paper per session.
+Submit a paper before registration closes.
+A student paper opened the symposium.
+#writing
+Outline your paper before drafting the introduction.
+The professor corrected my history paper.
+My first paper needed better sources.
+Your paper should defend one argument.
+We revised the discussion section of our paper.
+#sources
+Every reference in the paper needs checking.
+She cited a paper from another journal.
+The library database indexed our paper yesterday.
+Download the paper using its publication number.
+This widely cited paper inspired further studies.
+#team
+Five researchers wrote the paper together.
+The lead author withdrew the paper.
+His name appears last on our paper.
+An earlier paper lists two coauthors.
+Our department published its first joint paper.
+#medium
+A printed paper can still contain research errors.
+My thesis cites a paper about recycling.
+The paper analyzes ancient handwriting.
+We read the entire academic paper online.
+A paper on printing history attracted reviewers.
+@conduct.research
+#interviews
+Researchers conduct interviews with migrant workers.
+Reporters will conduct a phone interview.
+Can we conduct sessions in private?
+Trained volunteers conduct each interview separately.
+We need permission to conduct recorded interviews.
+#polls
+Students plan to conduct opinion polls.
+We conduct surveys among bus passengers.
+Local teams conduct a census every decade.
+The paper hired experts to conduct polling.
+Please conduct the survey anonymously.
+#science
+Our class will conduct a chemistry experiment.
+Scientists conduct research under controlled conditions.
+These instruments help conduct accurate measurements.
+We conduct experiments using household materials.
+Physics students conduct tests on magnets.
+#medical
+Doctors conduct trials with volunteers.
+Specialists conduct an examination before admission.
+The hospital will conduct interviews with patients.
+Nurses conduct daily health checks.
+Several clinics conduct joint research into sleep.
+#investigation
+Auditors conduct a review of expenses.
+An independent panel will conduct the inquiry.
+Detectives conduct searches with permission.
+Officials conduct investigations into missing funds.
+Inspectors must conduct another safety check.
+#education
+Tutors conduct workshops for new writers.
+Who can conduct the oral examination?
+Lecturers conduct seminars each week.
+Volunteers conduct reading sessions after class.
+Schools conduct regular language assessments.
+#trade
+Companies conduct business across borders.
+Managers conduct negotiations in English.
+A committee will conduct the annual review.
+Our agents conduct quality inspections abroad.
+Retailers conduct market research before expansion.
+#energy
+Technicians conduct tests on electrical cables.
+Power companies conduct energy surveys.
+Students conduct an experiment involving heat transfer.
+Engineers conduct research on conducting materials.
+We plan to conduct a battery trial.
+@conduct.transmit
+#kitchen
+Copper pans conduct heat quickly.
+Plastic handles rarely conduct much heat.
+Metals conduct energy from burner to food.
+Thin bases conduct heat unevenly.
+Wooden spoons conduct less heat than steel.
+#building
+Thick stone walls conduct heat slowly.
+Pipes conduct heat through the floor.
+How effectively do windows conduct thermal energy?
+These bricks conduct very little heat.
+Metal frames conduct warmth outdoors.
+#water
+Salt solutions readily conduct electricity.
+Pure water may conduct little current.
+Dissolved minerals help liquids conduct electricity.
+Wet soil can conduct electrical current.
+Ice and water conduct heat differently.
+#electronics
+Copper tracks conduct current between components.
+These wires conduct electric signals.
+A damaged cable may conduct less electricity.
+Contacts conduct current through the switch.
+Thin layers of gold conduct electricity reliably.
+#materials
+Does dry wood conduct electricity well?
+Most rubber sheets barely conduct current.
+Some carbon fibers conduct electricity readily.
+Special coatings conduct electric charge.
+Unlike glass these metals conduct current easily.
+#textiles
+Silver threads conduct electricity through fabric.
+Wet clothes conduct heat away from skin.
+Wool fibers conduct little heat.
+Scientists designed gloves that conduct current.
+These fabrics conduct electrical signals when stretched.
+#biology
+Nerves conduct electrical impulses rapidly.
+Healthy cells conduct signals across tissue.
+Some tissues conduct heat better than others.
+Tiny fibers conduct impulses toward the brain.
+Body fluids conduct electricity because they contain salts.
+#testing
+Experiments reveal which metals conduct heat fastest.
+Our tests show both samples conduct electricity.
+Researchers compared how rods conduct thermal energy.
+In the lab graphite strips conduct current.
+Measurements show these tiles conduct little heat.
+@acknowledge.admit
+#error
+Leaders should acknowledge their mistakes publicly.
+I must acknowledge an error in judgment.
+Managers seldom acknowledge their own failures.
+We openly acknowledge the mistake in pricing.
+Will anyone acknowledge being wrong?
+#limits
+The authors acknowledge several research limitations.
+Scientists acknowledge uncertainty in the estimates.
+Our report must acknowledge this weakness.
+Researchers acknowledge that evidence remains scarce.
+The study should acknowledge possible bias.
+#law
+Both drivers acknowledge some responsibility.
+He refused to acknowledge any wrongdoing.
+Witnesses now acknowledge their earlier claims were false.
+Directors acknowledge a duty to shareholders.
+Lawyers reluctantly acknowledge the contract was invalid.
+#past
+Historians acknowledge that the figures were exaggerated.
+Communities must acknowledge past injustice.
+Officials acknowledge their part in the crisis.
+Few people acknowledge how serious the damage was.
+We should acknowledge the failures of earlier policies.
+#competition
+Rivals finally acknowledge our victory.
+The captain would not acknowledge losing fairly.
+Critics acknowledge that the team improved.
+Candidates sometimes refuse to acknowledge election results as valid.
+Even opponents acknowledge her superior skill.
+#feelings
+I find it difficult to acknowledge my fear.
+Children sometimes acknowledge feeling lonely.
+Both sisters acknowledge their disagreement.
+We need to acknowledge that grief takes time.
+He would never acknowledge being nervous.
+#work
+Employers acknowledge that wages are low.
+Our staff acknowledge the need for training.
+Suppliers now acknowledge serious delays.
+Union leaders acknowledge conditions have changed.
+Most teams acknowledge a shortage of equipment.
+#letters
+In your reply please acknowledge the original mistake.
+Editors acknowledge that the letter was misleading.
+The message made us acknowledge our failure.
+Even in writing they refuse to acknowledge blame.
+We acknowledge an error in the shipping notice.
+@acknowledge.confirm
+#parcel
+Recipients must acknowledge delivery by signature.
+Sign here to acknowledge the parcel arrived.
+We acknowledge receipt of three packages today.
+The courier asked me to acknowledge delivery online.
+Customers acknowledge receiving goods at the door.
+#mail
+Reply briefly to acknowledge my email.
+We automatically acknowledge incoming mail with a receipt.
+Kindly acknowledge that this message reached you.
+A return postcard will acknowledge receipt.
+The secretary must acknowledge all letters by post.
+#funds
+We acknowledge receipt of your deposit.
+Banks acknowledge incoming transfers electronically.
+Send a receipt to acknowledge the payment.
+Our office will acknowledge donations by return mail.
+The cashier signed to acknowledge receiving cash.
+#journal
+Editors acknowledge manuscript submissions by email.
+The journal will acknowledge receipt within days.
+Authors ask us to acknowledge receiving revised drafts.
+An automated response will acknowledge your submission.
+Editors acknowledge each paper with a tracking number.
+#job
+We acknowledge arriving applications with a dated receipt.
+Employers usually acknowledge applications electronically.
+Could someone acknowledge my resume with a short confirmation?
+Recruiters acknowledge each submission by text message.
+A confirmation email will acknowledge your application.
+#orders
+Suppliers acknowledge purchase orders in writing.
+The store must acknowledge receipt before dispatch.
+Vendors acknowledge incoming orders with a reference number.
+We will acknowledge your booking request by email.
+Please reply to acknowledge receiving the invoice.
+#notice
+Sign below to acknowledge receipt of this notice.
+Staff must acknowledge receiving updated instructions.
+Use the reply button to acknowledge delivery.
+The system will acknowledge a request with a timestamp.
+Tenants acknowledge receipt when collecting keys.
+#dispute
+The insurer must acknowledge each claim by letter.
+We acknowledge receiving your complaint this morning.
+A receipt will acknowledge delivery of disputed goods.
+Please acknowledge that my appeal arrived.
+Officers acknowledge accident reports with a reference code.

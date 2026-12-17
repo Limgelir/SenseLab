@@ -1,0 +1,8 @@
+{
+  "version": 1,
+  "registeredAt": "2026-12-14T07:24:24Z",
+  "freezeSha256": "502632426f9029000c14c5b8718deb8ce17f0ce80824ca7f5e3b18492cd66ae9",
+  "casesSha256": "356c1c89d86fb013cdc2f70d2b8b28b64660480f84999b1679ab5844b58dad34",
+  "testSha256": "cc6c46235d05bd1e4f0afcb1b6c8e0b1a6b2b70b4c1c3211d6e65560886eb2ef",
+  "protocol": "All 600 held-out rows, once. Predict with sentence and target only. Compare to the first catalog sense. Abstentions count toward the full denominator. Report every failure. Never refit or retune on these rows."
+}

@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data:; style-src 'unsafe-inline';script-src 'unsafe-inline'">
+<title>词境 · 青岚书房体验版</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#e8eee8;color:#183f36;font:15px/1.6 "Segoe UI","Microsoft YaHei",sans-serif}
+main{display:grid;grid-template-columns:390px minmax(0,400px);justify-content:center;align-items:center;gap:clamp(25px,6vw,96px);min-height:100vh;padding:24px}
+#phone{background:#f9f8f0;border:6px solid #1c3631;border-radius:39px;height:min(865px,94vh);min-height:620px;display:flex;flex-direction:column;box-shadow:0 18px 34px #23483922;overflow:hidden}
+#page{flex:1;padding:23px 19px 19px;overflow:auto;scrollbar-width:thin;scrollbar-color:#d0ded3 transparent;overflow-wrap:anywhere}
+h1,h2,h3,p{margin:0}h1{font:700 34px/1.35 Georgia,SimSun,serif}h2{font:700 29px/1.4 Georgia,SimSun,serif}h3{font-size:17px}
+button,select,input,textarea{font:inherit;color:inherit;border:1px solid #d1dfd4;border-radius:12px;padding:10px;background:#fffef9}
+button,select{cursor:pointer}button:hover{border-color:#10614c}button:focus-visible{outline:3px solid #bc6038}button:disabled{opacity:.48;cursor:default}
+input,textarea{width:100%}textarea{font:19px/1.5 Georgia;resize:vertical}select{max-width:100%}
+p{margin:7px 0}small,.sub{display:block;color:#567369;font-size:13px}.sub{margin:3px 0 14px}
+.line,nav,.row{display:flex;align-items:center;justify-content:space-between;gap:9px;flex-wrap:wrap}
+.row{margin:11px 0}.row>*{flex:1;min-width:0}nav{background:#fffef9;border-top:1px solid #d7e2da;padding:6px 24px 11px}nav button,.link,.token{border:0;background:transparent}nav button{display:grid;justify-items:center;gap:4px;font-size:12px;padding:6px 12px;color:#637b72}
+nav button.active{font-weight:700;color:#11634d;background:#e5f0e6}.hero{background:#e6efe3;border-radius:18px;padding:20px;position:relative;isolation:isolate;overflow:hidden;margin-top:20px}
+.hero svg{position:absolute;inset:0;width:100%;height:100%;z-index:-1}.hero h1{font-size:clamp(26px,4vw,38px);margin:5px 0}.hero small{color:#164f40;font-weight:bold;letter-spacing:2px}
+.action{display:block;background:#10614c;color:white;font-weight:650;padding:12px 14px;border:0;width:100%;margin-top:16px}
+.hero .action{width:auto;margin-top:33px}.panel,.tile{background:#fffef9;border:1px solid #dae4d9;padding:15px;margin:14px 0;border-radius:16px}
+.tile{text-align:left;margin:3px 0 8px}.tile b{display:block;font-size:16px;margin:6px 0 0}.tile svg{color:#10614c}.tile:nth-child(2) svg{color:#ab572d}
+.record{border:0;border-top:1px solid #d9e1d6;background:none;text-align:left;display:block;padding:12px 0;width:100%;border-radius:0}
+.record strong{font:700 20px Georgia;margin-right:8px}.record i{font-style:normal;float:right}.badge{display:inline-block;background:#e2eee3;border-radius:8px;padding:2px 8px;font-size:12px}
+.chosen{background:#deede1;border:1.5px solid #0e634d}.token{font:23px/1.6 Georgia;padding:0 4px;margin:6px 1px;break-inside:avoid;border-radius:4px}.token:disabled{opacity:1}
+.target{font-weight:bold;color:white;background:#223f63}.mine{outline:2px dashed #b3693f;outline-offset:1px}.ref{text-decoration:underline 3px #138b64;text-underline-offset:4px}
+.feedback{background:#e4efe4;padding:15px;border-radius:14px}.bad{color:#a14824}.note{background:#fff3df;border-radius:9px;padding:8px}.sample{width:100%;border:1px solid #d7ddce;border-radius:12px}.eng{font:20px/1.5 Georgia}
+aside{padding:0 8px}aside h1{margin:10px 0 18px}aside p{color:#466258;margin:12px 0 18px}aside .line{font-size:14px;border-bottom:1px solid #c8d8cc;padding:12px 0}
+aside button{font-size:14px;margin:14px 0}.kicker{color:#11644c;font-weight:700;letter-spacing:3px;font-size:12px}
+.meter{display:block;height:7px;border-radius:7px;background:#d6e2d6;margin-top:6px}.meter b{display:block;background:#267962;border-radius:7px;height:100%}
+@media(max-width:785px){main{display:block;padding:12px}#phone,aside{width:min(100%,410px);margin:auto}aside{padding:28px 12px}#phone{height:94dvh;min-height:550px}}
+@media(max-width:400px){main{padding:0}#phone{border:0;border-radius:0;height:100dvh}.hero{padding:14px}#page{padding:18px 14px}.hero h1{font-size:30px}}
+</style></head><body>
+<main><div id="phone"><div id="page"></div><nav></nav></div>
+<aside><div class="kicker">SENSELAB　/　青岚书房</div><h1>读懂一句话，<br>再记住一个词。</h1>
+<p>Windows 交互预演。试一张样图，选「兴趣」和 student，再点「确认判断」。观察下一题为何会改变。</p>
+<div id="summary"></div><button id="reset">清空本页练习</button>
+<small>使用正式题库、选题规则和本地模型。样图采用预置识别文本。记录仅存本浏览器，和 iOS、观察台互相独立。Vision、朗读、SwiftData 和同步请到 Mac 实测。</small></aside></main>
+<template id="scape"><svg aria-hidden="true" viewBox="0 0 320 210" preserveAspectRatio="none"><!--ILLUSTRATION--><path d="M293 160l-9 30h5l-10 18h27l-10-18h5zM308 141l-10 35h6l-11 22h29l-10-22h6Z" fill="#24594a"/></svg></template>
+<script>
+'use strict';
+/*ENGINE*/
+const bundle=/*DATA*/;
+const {rows,catalog,model,settings,manifest}=bundle;
+const predictor=createPredictor(model,settings);
+const indexRows=arr=>new Map(arr.map(q=>[q.questionId,q]));
+const pack={manifest,questions:indexRows(rows),words:new Map(catalog.words.map(w=>[w.wordId,w])),
+ senses:new Map(catalog.words.flatMap(w=>w.senses.map(s=>[s.id,{...s,word:w}]))),pools:Map.groupBy(rows,q=>q.correctSense+'/'+q.questionLevel)};
+const packs={get:()=>pack},previewKey='sense-studio-v4-'+manifest.packSha256.slice(0,10);
+const $=id=>document.getElementById(id),page=$('page');
+const esc=x=>String(x).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
+const label=id=>pack.senses.get(id).label;
+const icon=n=>`<svg width="23" height="23" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linejoin="round"><path d="${['M3 10L12 3L21 10V21H15V14H9V21H3Z','M3 9V4H8M16 4H21V9M3 15V20H8M16 20H21V15M5 12H19M9 8H15M9 16H15','M3 20V13H7V20H3ZM10 20V5H14V20H10ZM17 20V9H21V20H17Z','M12 6Q6 3 2 5V19Q7 17 12 20Q17 17 22 19V5Q17 3 12 6V20'][n]}"/></svg>`;
+let state=emptyState(),log=[],current=null,query='',wl='',ql='',tab=0;
+const now=()=>new Date().toISOString();
+const date=iso=>new Date(Date.parse(iso)+28800000).toISOString().slice(5,16).replace('T',' ');
+const name=k=>({L1:'简单',L2:'中等',L3:'困难',Q1:'基础',Q2:'进阶',Q3:'干扰',start:'语境辨析',transfer:'换句练习',guided:'提示练习',contrast:'两义对照',retry:'到期复习'})[k];
+const smart=opts=>({mode:'smart',selectedAt:now(),...opts});
+const btn=(text,action,cls='')=>`<button class="${cls}" data-do="${action}">${text}</button>`;
+const cardRow=(w,title,note,action)=>btn(`<i>›</i><strong>${w}</strong> ${title}<small>${esc(note)}</small>`,action,'record');
+const title=(t,back='home')=>`<div class="line">${btn('‹ 返回',back,'link')}<h3>${t}</h3><span></span></div>`;
+const display=(html,t=0)=>{
+ tab=t;page.innerHTML=html;page.scrollTop=0;
+ document.querySelector('nav').innerHTML=['今天','读图','复习'].map((v,i)=>btn(icon(i)+v,['home','read','review'][i],tab===i?'active':'')).join('');
+ const solo=log.filter(e=>!e.request.hintUsed),last=log.at(-1)?.response;
+ $('summary').innerHTML=[['练过的词',new Set(log.map(r=>r.response.card.wordId)).size+' / 60'],['无提示答对',solo.filter(r=>r.response.correct).length+' / '+solo.length],['带提示作答',log.length-solo.length+' 次'],['最近一次分流',last?.next?.reason??(last?'复习 · '+date(last.reviewAt):'等待作答')]].map(([a,b])=>`<div class="line"><span>${a}</span><b>${esc(b)}</b></div>`).join('');
+};
+function home(){
+ const next=selectCard(packs,state,smart(),{demo:true}),first=!log.length,open=Object.values(state.rounds).sort((a,b)=>b.updated-a.updated);
+ const card=first?{wordId:'interest',wordLevel:'L1',questionLevel:'Q1'}:next;
+ const queue=reviews(pack,state).filter(r=>Date.parse(r.reviewAt)<=Date.now());
+ display(`<h2>今日阅读</h2><span class="sub">一词两义，慢慢读懂。</span><div class="hero">${$('scape').innerHTML}<small>${first?'今日一词　/　01':open.length?'上次练习':'今日推荐'}</small><h1>${card?.wordId??'Review'}</h1>${card?name(card.wordLevel)+'词　·　'+name(card.questionLevel)+'题':'暂无待练'}
+ ${btn((first?'试一张样图':open.length?'继续练习':card?'开始练习':'查看复习')+'　→',first?'sample':card?'go':'review','action')}</div>
+ <div class="row">${btn(icon(3)+'<b>分级词库</b><small>60 词 · 1,800 道题</small>','library','tile')}${btn(icon(1)+'<b>读图练习</b><small>样图或粘贴英文</small>','read','tile')}</div>
+ ${open.length?'<h3>接着练</h3>'+open.map(r=>cardRow(r.card.wordId,name(r.card.role),r.card.wordLevel+' / '+r.card.questionLevel,'resume:'+r.card.wordId)).join(''):''}
+ <div class="line"><h3>待复习</h3>${btn(queue.length+' 个词义　›','review','link')}</div>${queue.length?queue.map(c=>cardRow(c.wordId,label(c.targetSense),c.reason,'due:'+c.targetSense)).join(''):'<div class="panel">完成一轮后，可在「复习」查看下次安排。</div>'}`)
+}
+function begin(opts={}){
+ const selection=smart(opts);
+ try{
+  const card=selectCard(packs,state,selection,{demo:true});
+  if(!card)return alert('当前暂无到期题，请选择固定难度提前练习。');
+  const q=pack.questions.get(card.questionId);
+  current={selection,card,q,choices:Math.random()>.5?q.choiceIds.slice().reverse():q.choiceIds,choice:null,cues:[],unsure:false};
+  exercise();
+ }catch(e){alert(e.message==='ROUND_LOCKED'?'请先继续这个词的未完成练习。':e.message)}
+}
+function exercise(){
+ const {q,card,choice,choices,cues,unsure,done,layer}=current;
+ const hint=done?practiceFeedback(q,'built-in',q.sentence,q.wordId,q.targetIndex,choice,predictor(q.sentence,q.wordId),settings).hint:null;
+ const refs=done?(layer&&hint?hint.cues.map(c=>c.index):q.cueIndices):[];
+ const words=q.sentence.match(/[a-z]+[^a-z\s]*/gi);
+ display(title(name(card.role))+`<div class="panel"><div class="line"><b>${name(card.wordLevel)}词 · ${name(q.questionLevel)}题</b><span class="badge">${card.wordLevel} / ${q.questionLevel}</span></div>
+ ${card.notice??''}${card.hintUsed?'<p class="note">'+esc(q.hint)+'</p>':''}
+ <p>${words.map((w,i)=>`<button class="token ${i===q.targetIndex?'target':''} ${cues.includes(i)?'mine':''} ${refs.includes(i)?'ref':''}" data-do="cue:${i}" ${done||i===q.targetIndex?'disabled':''}>${esc(w)}</button>`).join(' ')}</p><small>${done?'虚线为你的依据，实线为'+(layer?'模型线索':'题库依据'):'点击句中的词，标记 1～2 个依据'}</small></div>`+
+ (!done?`<h3>这里的 ${q.wordId} 是什么意思？</h3><div class="row">${choices.map(id=>btn(label(id),'choice:'+id,id===choice?'chosen':'')).join('')}</div><div class="line"><b>我的依据 · ${cues.length}/2</b>${btn('我说不准','unsure',unsure?'chosen':'')}</div>
+ <p>${cues.map(i=>btn(tokens(q.sentence)[i]+' ×','cue:'+i)).join(' ')}</p>
+ <small>${!choice?'请先选择词义':!unsure&&!cues.length?'再点英文依据，或选「我说不准」':'再次点选可撤销依据。'}</small><button class="action" data-do="submit" ${choice&&(unsure||cues.length)?'':'disabled'}>确认判断</button>`:
+ `<div class="feedback"><h3>${done.correct?'词义判断正确':'这里是「'+label(q.correctSense)+'」'}</h3><p>你选了「${label(choice)}」 · ${card.hintUsed?'带提示':'无提示'}</p>${esc(q.translation)}<p>${hint?btn(layer?'显示题库依据':'显示模型线索','layer'):''}</p>
+ <p>${layer?'模型线索':'题库依据'} · ${refs.map(i=>tokens(q.sentence)[i]).join('、')}</p>${esc(q.explanation)}
+ <p><b>${done.next?done.next.reason:'下次复习 · '+date(done.reviewAt)+'（香港）'}</b></p></div>${btn(done.next?'换一句试试':'查看复习安排',done.next?'resume:'+card.wordId:'review','action')}`));
+}
+function submit(){
+ const c=current;
+ if(!c||c.done||!c.choice||!(c.cues.length||c.unsure))return;
+ const {packVersion,questionId,roundId,ruleVersion,hintUsed}=c.card;
+ const request={packVersion,questionId,roundId,ruleVersion,hintUsed,selection:c.selection,eventId:crypto.randomUUID(),sequence:state.lastSequence+1,answeredAt:now(),chosenSense:c.choice,cueIndices:c.cues};
+ c.done=applyAttempt(packs,state,request,{demo:true});
+ log.push({request,response:c.done});
+ try{localStorage.setItem(previewKey,JSON.stringify(log.map(s=>s.request)))}catch{}
+ exercise();
+}
+
+function library(){
+ const picker=(id,keys,head)=>`<select id="${id}" aria-label="${head}"><option value="">${head}</option>${keys.map(k=>`<option value="${k}">${k} · ${name(k)}</option>`).join('')}</select>`;
+ display(title('分级词库')+`<p><input id="search" placeholder="搜单词或中文释义" value="${esc(query)}"></p><div class="row">${picker('words',['L1','L2','L3'],'全部词档')}${picker('questions',levels,'智能题档')}</div><div id="results"></div>`);
+ $('words').value=wl;$('questions').value=ql;
+ const update=()=>{
+  query=$('search').value;wl=$('words').value;ql=$('questions').value;
+  const list=catalog.words.filter(w=>(!wl||wl===w.wordLevel)&&[w.wordId,...w.senses.map(s=>s.label)].some(s=>s.includes(query.trim().toLowerCase())));
+  $('results').innerHTML=`<small>${list.length} 个词 · ${ql?'每词 10 题':'每词 30 题'}</small>`+(list.map(w=>cardRow(w.wordId,w.wordLevel,w.senses.map(s=>s.label).join(' / ')+(state.rounds[w.wordId]?' · 练习中':''),'word:'+w.wordId)).join('')||'<p>没有匹配的单词，试试其他词档。</p>');
+ };
+ $('search').oninput=$('words').onchange=$('questions').onchange=update;update();
+}
+function detail(key){
+ const w=pack.words.get(key),pending=state.rounds[key];
+ display(title('单词详情','library')+`<h1>${key}</h1>${name(w.wordLevel)}词 · ${ql?name(ql)+'题':'智能选题'}<div class="panel">${w.senses.map(s=>`<p><b>${s.pos} ${s.label}</b></p><div class="eng">${s.pattern}</div>`).join('')}</div>${w.distinction}
+ ${pending?btn('继续本轮 · '+pending.card.questionLevel,'resume:'+key,'action'):btn(ql?'开始专项练习':'开始智能练习','start:'+key,'action')}`);
+}
+let sample=false;
+const sampleQ=pack.questions.get(manifest.legacyMap.Q101);
+function reader(useSample){
+ sample=useSample;
+ display(title('读图练习')+`<div class="line"><h3>校对或粘贴英文</h3>${btn(sample?'清空':'标准样图',sample?'read':'sample','link')}</div>
+ ${sample?'<img alt="标准样图" class="sample" src="data:image/png;base64,/*SAMPLE*/"><small>预置识别文本 · 仅模拟校对</small>':''}
+ <p><textarea id="draft" maxlength="2000" rows="3" placeholder="输入含有词库单词的英文句子">${sample?sampleQ.sentence:''}</textarea></p><div id="known"></div><div id="analysis"></div>`,1);
+ function update(){
+  const known=tokens($('draft').value).map((k,i)=>pack.words.has(k.toLowerCase())?btn(k,'target:'+i,'token target'):'').join('');
+  $('known').innerHTML=known?'<small>确认整句后，选择目标词。</small>'+known:'<small>没有找到词库中的原形词，可试试标准样图。</small>';
+  $('analysis').innerHTML='';
+ }
+ $('draft').oninput=update;update();
+}
+function analyse(i){
+ const s=$('draft').value,w=tokens(s)[i].toLowerCase(),pred=predictor(s,w);
+ const result=practiceFeedback(sampleQ,sample?'built-in':'external',s,w,i,null,pred,settings);
+ $('analysis').innerHTML=result.formal?btn('确认校对，开始正式练习','formal','action'):
+ `<div class="panel"><h3>自由辨析 · 不计分</h3><p>${pred.sense?'模型建议 · '+label(pred.sense)+'<br>支持词 · '+esc(pred.cues.map(c=>c.word).join('、')):'暂时无法判断，看看两种搭配。'}</p>${pack.words.get(w).senses.map(s=>`<p>${s.pattern} · ${s.label}</p>`).join('')}</div>`;
+}
+function review(){
+ const solo=log.filter(e=>!e.request.hintUsed),list=reviews(pack,state);
+ const bars=[['独立词义答对',solo.filter(e=>e.response.correct).length],['独立找到依据',solo.filter(e=>e.response.cueMatched).length],['独立通过',solo.filter(e=>e.response.pass).length]];
+ display(`<h2>复习</h2><div class="panel">${bars.map(([t,n])=>`<p class="line">${t}<b>${n} / ${solo.length}</b></p><span class="meter"><b style="width:${100*n/(solo.length||1)}%"></b></span>`).join('')}</div>
+ <h3>复习安排</h3><small>香港时间 · 未到期可到词库做专项练习</small>${list.map(r=>cardRow(r.wordId,label(r.targetSense),date(r.reviewAt)+' · '+r.reason,(Date.parse(r.reviewAt)<=Date.now()?'due:'+r.targetSense:'word:'+r.wordId))).join('')||'<p>还没有完成一轮练习。</p>'}
+ <h3>作答记录 · ${log.length}</h3>${log.slice().reverse().map(({request:r,response:a})=>cardRow(a.card.wordId,name(a.card.role)+' · '+(r.hintUsed?'带提示':a.pass?'独立通过':a.correct?'依据不足':'词义选错'),pack.questions.get(r.questionId).sentence,'history:'+r.sequence)).join('')}`,2)
+}
+function historyEntry(i){
+ const {request:r,response:a}=log[i-1],q=pack.questions.get(r.questionId);
+ display(title('作答记录','review')+`<div class="panel"><p class="eng">${q.sentence}</p>${q.translation}<p>选择 · ${label(r.chosenSense)}　答案 · ${label(q.correctSense)}</p>你的依据 · ${r.cueIndices.map(j=>tokens(q.sentence)[j]).join('、')||'我说不准'}<p>${q.explanation}</p></div>${a.next?.reason??('下次复习 · '+date(a.reviewAt))}`,2)
+}
+document.querySelector('main').onclick=e=>{
+ const b=e.target.closest('button[data-do]');if(!b||b.disabled)return;
+ const [action,value]=b.dataset.do.split(':'),c=current,i=Number(value);
+ switch(action){
+ case 'home':home();break;
+ case 'read':case 'sample':reader(action==='sample');break;
+ case 'target':analyse(i);break;
+ case 'formal':begin({mode:'demo',questionId:sampleQ.questionId});break;
+ case 'library':library();break;
+ case 'word':detail(value);break;
+ case 'go':begin();break;
+ case 'start':begin({wordId:value,...(ql?{mode:'fixed',questionLevel:ql}:{})});break;
+ case 'resume':begin({wordId:value});break;
+ case 'due':begin({targetSense:value});break;
+ case 'choice':c.choice=value;exercise();break;
+ case 'unsure':c.unsure=!c.unsure;c.cues=[];exercise();break;
+ case 'cue':c.unsure=false;if(c.cues.includes(i))c.cues=c.cues.filter(x=>x!==i);else if(c.cues.length<2)c.cues.push(i);exercise();break;
+ case 'submit':submit();break;
+ case 'layer':c.layer=!c.layer;exercise();break;
+ case 'review':review();break;
+ case 'history':historyEntry(i);break;
+ }
+};
+$('reset').onclick=()=>{
+ if(!confirm('清空本页的体验记录？不会影响 App 和观察台。'))return;
+ try{localStorage.removeItem(previewKey)}catch{}
+ state=emptyState();log=[];current=null;query=wl=ql='';home();
+};
+try{
+ for(const request of JSON.parse(localStorage.getItem(previewKey)||'[]'))log.push({request,response:applyAttempt(packs,state,request,{demo:true})});
+}catch{state=emptyState();log=[];$('summary').before('未能恢复体验记录。')}
+home();
+</script></body></html>

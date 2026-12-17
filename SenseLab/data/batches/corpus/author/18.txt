@@ -1,0 +1,294 @@
+@train.rail
+#station
+Our train leaves from platform six.
+The next train is already on the platform.
+Which station does this train serve?
+A whistle sounded as the train pulled away from us.
+People rushed to board the last train.
+#tickets
+I bought a return train ticket.
+Can we reserve seats on that train?
+Her train fare included breakfast.
+Tickets for the night train sold quickly.
+Show your pass before boarding the train.
+#window
+We watched fields pass from the train.
+Snow covered the hills beside our train.
+She sat by a train window.
+Mountains appeared as the train left town.
+Children waved at the passing train.
+#delay
+Bad weather delayed our morning train.
+The train was running twenty minutes late.
+A signal failure stopped the express train.
+When will the delayed train arrive?
+Commuters complained about frequent train delays.
+#trip
+We traveled north by train.
+A fast train connects both cities.
+He prefers the train to flying.
+Their train journey lasted nine hours.
+Can I reach the coast by train?
+#freight
+A freight train carried coal inland.
+The goods train crossed a steel bridge.
+Workers loaded containers onto the train.
+Each train pulls dozens of heavy cars.
+The train delivered grain to the port.
+#route
+This train stops at every village.
+The express train bypasses smaller stations.
+Our train entered a dark tunnel.
+Does that train go through London?
+The railway added a direct train downtown.
+#commute
+I catch an early train to work.
+She reads during her daily train ride.
+A crowded train pulled into the station.
+We missed our usual commuter train.
+Office workers filled every train carriage.
+@train.teach
+#workers
+Experienced staff train new employees.
+Our supervisor will train the recruits tomorrow.
+We train workers to operate machinery.
+Factories need instructors to train apprentices.
+Who will train the new team?
+#sports
+Coaches train young players after school.
+Our club will train beginners in tennis.
+We invited experts to train local athletes.
+She hopes to train the national team.
+Experienced swimmers help train younger members.
+#teachers
+Colleges train teachers for rural schools.
+We train tutors to give clear feedback.
+Specialists train instructors in classroom management.
+Universities train future educators through practical courses.
+They hired a professor to train teaching assistants.
+#volunteers
+Organizers train volunteers before each festival.
+Our guides train helpers to welcome visitors.
+The center will train student mentors.
+Museums train volunteers in local history.
+We need people to train community leaders.
+#service
+Hotels train receptionists to handle complaints.
+Managers train staff in customer service.
+Restaurants train waiters before opening.
+Airlines train crews to assist travelers.
+Companies train salespeople through role play.
+#technology
+We train students to write software.
+The firm will train more computer technicians.
+Experts train employees in digital design.
+Our department helps train software developers.
+Online courses train users to edit videos.
+#music
+Music schools train singers and composers.
+Directors train actors to speak clearly.
+The academy will train young dancers.
+Professional musicians train students for concerts.
+We train choir members to read music.
+#animals
+Farmers train dogs to guide sheep.
+Specialists train horses for competition.
+How do people train guide dogs?
+Keepers train animals using simple commands.
+Local instructors help owners train their puppies.
+@claim.assert
+#advertising
+Sellers claim their products last longer.
+Some advertisements claim that prices have fallen.
+Manufacturers claim this model saves energy.
+Why do brands claim such remarkable results?
+Dealers claim the car needs little maintenance.
+#science
+Researchers claim they found a new species.
+Several experts claim the theory is incomplete.
+Scientists claim that the planet contains water.
+Authors claim their experiment proves the link.
+Others claim these findings lack evidence.
+#local
+Residents claim that noise has increased.
+Drivers claim the new road saves time.
+Some neighbors claim they saw strange lights.
+Officials claim the river is cleaner now.
+Farmers claim recent storms damaged their fields.
+#education
+Students claim the exam was unfair.
+Teachers claim smaller classes improve results.
+Some schools claim to offer better training.
+Some parents claim exams begin too early.
+Researchers claim music helps children learn.
+#history
+Historians claim the town once had walls.
+Some writers claim this story is true.
+Local guides claim a king lived here.
+Experts claim the painting dates from ancient times.
+Several families claim that poet was their ancestor.
+#news
+Reporters claim the talks have failed.
+Both sides claim they followed the rules.
+Leaders claim that unemployment is falling.
+Critics claim the figures are misleading.
+Witnesses claim to know the truth.
+#sport
+Players claim the ball crossed the line.
+Fans claim the referee made a mistake.
+Coaches claim their team deserves another chance.
+Both runners claim they finished first.
+Reporters claim the captain may retire.
+#personal
+They claim to speak five languages.
+My cousins claim they met a famous singer.
+Friends claim that he never sleeps.
+Visitors claim to have heard footsteps upstairs.
+Some people claim they can predict the weather.
+@claim.request
+#travel
+Passengers may claim compensation for cancellations.
+Keep your tickets to claim travel expenses.
+How can I claim a fare refund?
+Commuters can claim money back after long delays.
+Guests must claim refunds through the booking office.
+#insurance
+Drivers can claim insurance payments after accidents.
+You need photographs to claim repair costs.
+Families may claim compensation for flood damage.
+Policy holders must claim payment within thirty days.
+She contacted the insurer to claim damages.
+#work
+Employees claim expenses through the company website.
+Submit receipts to claim meal costs.
+Workers may claim overtime pay this month.
+I forgot to claim my transport allowance.
+Can interns claim reimbursement for office supplies?
+#tax
+Parents can claim a tax credit.
+Many workers claim tax refunds online.
+Complete this form to claim tax relief.
+Students may claim deductions for tuition.
+We helped clients claim the money owed by the tax office.
+#benefits
+Families can claim housing benefits.
+Retired workers may claim their pensions now.
+You must register before you claim this allowance.
+Applicants need identification to claim financial assistance.
+New parents can claim a monthly payment.
+#shopping
+Customers may claim a full refund.
+Where should buyers claim their refunds?
+Buyers can claim compensation for faulty goods.
+Members claim cash rewards at checkout.
+Please claim your deposit before leaving the store.
+#study
+Students claim research expenses with receipts.
+Graduates may claim their housing deposit online.
+Scholars must claim travel grants by June.
+Can I claim a tuition refund?
+Tutors claim payment after each lesson.
+#prize
+Winners must claim prize money in person.
+Bring your ticket to claim the cash prize.
+He returned to claim his winnings.
+Participants can claim a small cash reward.
+You have one week to claim payment.
+@deliver.bring
+#mail
+Postal workers deliver letters each morning.
+We deliver packages throughout the city.
+Who will deliver this registered letter?
+Couriers deliver mail even in rain.
+They could not deliver my parcel yesterday.
+#food
+Restaurants deliver hot meals to offices.
+Can you deliver pizza before seven?
+Drivers deliver groceries in small vans.
+Local bakeries deliver fresh bread every day.
+Volunteers deliver food to older neighbors.
+#furniture
+The store will deliver our sofa tomorrow.
+When can workers deliver the new desk?
+We deliver beds directly to customers.
+Two men came to deliver a wardrobe.
+Shops often deliver large furniture for free.
+#flowers
+Please deliver these roses by noon.
+Florists deliver bouquets to nearby hotels.
+He asked a friend to deliver flowers.
+Can the shop deliver plants on Sunday?
+We deliver wedding flowers across town.
+#office
+Suppliers deliver paper to our office.
+A courier will deliver the signed documents.
+They hired drivers to deliver equipment.
+We can deliver your order this afternoon.
+Please deliver the files to reception.
+#rural
+Boats deliver supplies to distant islands.
+Trucks deliver grain to mountain villages.
+Pilots deliver books to remote schools.
+How often do they deliver fuel here?
+Farmers deliver milk along country roads.
+#gifts
+Friends helped deliver birthday presents.
+A messenger came to deliver the invitation.
+Volunteers deliver toys to local children.
+Could someone deliver this gift personally?
+We arranged to deliver the cake at midnight.
+#trade
+Factories deliver parts to assembly plants.
+Exporters deliver goods by sea.
+Our supplier can deliver samples within days.
+Small trucks deliver orders to local shops.
+Transport companies deliver heavy machinery across borders.
+@deliver.speak
+#lecture
+Scholars deliver lectures on ancient history.
+She will deliver a talk at college.
+Professors deliver guest lectures each semester.
+Our dean agreed to deliver a lecture on ethics.
+Experts deliver short talks for beginners.
+#graduation
+Our principal will deliver the graduation speech.
+Students chose a classmate to deliver the farewell address.
+Graduates listened to a poet deliver a speech.
+She felt honored to deliver the closing remarks.
+Alumni often deliver speeches at graduation.
+#business
+Managers deliver presentations to potential investors.
+The director will deliver a formal address.
+We invited a banker to deliver the keynote speech.
+Each team must deliver a sales presentation.
+Executives deliver reports before a live audience.
+#conference
+Delegates deliver papers at international conferences.
+Researchers deliver short presentations on their work.
+He plans to deliver a keynote address.
+Speakers will deliver their remarks in English.
+Who should deliver the conference welcome speech?
+#politics
+Candidates deliver campaign speeches in crowded halls.
+The mayor will deliver his annual address.
+Officials deliver public statements after meetings.
+Leaders deliver speeches to audiences nationwide.
+She prepared to deliver a televised address.
+#class
+Pupils deliver brief talks in class.
+We must deliver an oral report tomorrow.
+Each student will deliver a prepared speech.
+Teachers help us deliver presentations confidently.
+I volunteered to deliver the opening remarks.
+#celebration
+Friends deliver wedding speeches after dinner.
+Our host will deliver a toast.
+We asked her to deliver a welcome address.
+The captain stood to deliver a few words of thanks.
+His sister rose to deliver a humorous speech.
+#training
+Coaches deliver talks about teamwork.
+Trainers often deliver presentations without notes.
+She learned to deliver speeches in public.
+Mentors deliver motivational talks to new employees.
+Workshop leaders deliver introductions before large audiences.

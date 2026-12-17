@@ -1,0 +1,96 @@
+@right.correct 判断正误|看后面的名词能不能被验证。|这里强调符合事实或要求
+Q1.1 Choose the right *answer.|选出正确答案。
+Q1.2 Your *calculation is right.|你的计算是对的。
+Q1.3 Is this the right *spelling?|这个拼法对吗？
+Q1.4 I guessed the right *number.|我猜对了数字。
+Q1.5 His *prediction was right.|他的预测准了。
+Q2.1 We finally found the right *solution.|我们终于找到了正确解法。
+Q2.2 Are you sure the *date is right?|你确定日期对吗？
+Q2.3 The receipt showed the right *amount.|小票上金额无误。
+Q2.4 She got every *question right.|她每道题都答对了。
+Q2.5 Use a dictionary to check the right *pronunciation.|用词典核对正确发音。
+Q3.1 The ~left column contains the right *answers.|左栏里是正确答案。
+Q3.2 I took a wrong ~turn despite having the right *address.|虽然地址对了，我却拐错了弯。
+Q3.3 The ~sign points east but is the *distance right?|标牌指向东，但距离对吗？
+Q3.4 The name on the ~door was right but the *number was *wrong.|门上的名字对了，号码却错了。
+Q3.5 At the ~crossroads I realized her *prediction was right.|在十字路口我意识到她的预言是准确的。
+@right.direction 方位辨认|留意是否存在一对左右相对的物品。|这里指与左侧相对的那一侧
+Q1.1 Raise your right *hand.|举起右手。
+Q1.2 My right *knee hurts.|我的右膝疼。
+Q1.3 Close your right *eye.|闭上右眼。
+Q1.4 He lifted his right *foot.|他抬起右脚。
+Q1.5 She wears a ring on her right *thumb.|她右手拇指戴着戒指。
+Q2.1 The arrow points to the upper right *corner.|箭头指向右上角。
+Q2.2 Tie the ribbon around your right *wrist.|把丝带系在右手腕上。
+Q2.3 The bird injured its right *wing.|鸟的右翼受了伤。
+Q2.4 My bag hangs from my right *shoulder.|包挂在我的右肩。
+Q2.5 The right *sleeve is shorter than the left.|右袖比左袖短。
+Q3.1 Write the ~answer in the right column, not the *left.|把答案写在右栏，别写在左栏。
+Q3.2 The ~correct box is in the bottom right *corner.|正确的方框在右下角。
+Q3.3 He marked a ~mistake with his right *index finger.|他用右手食指指出一个错误。
+Q3.4 My ~guess is that his right *ankle is swollen.|我猜他的右脚踝肿了。
+Q3.5 The ~answer sheet has a red tab on its right *edge.|答题纸的右边缘有个红色标签。
+@range.variety 种类选择|注意它后面跟的介词。|这里指多种不同的选择或事物
+Q1.1 We offer a range of *courses.|我们提供多门课程。
+Q1.2 Choose from a wide range of *colors.|有多种颜色可选。
+Q1.3 The shop stocks a range of *tools.|商店备有多种工具。
+Q1.4 She reads a broad range of *books.|她阅读各类书籍。
+Q1.5 A range of *options is available.|有多种选项可供选择。
+Q2.1 This film appeals to a wide range of *ages.|电影吸引了多个年龄段的人。
+Q2.2 The menu includes a surprising range of *soups.|菜单上汤的种类多得惊人。
+Q2.3 Students develop a range of useful *skills.|学生培养多项实用技能。
+Q2.4 Their product range includes *shoes and *bags.|他们的产品系列包括鞋和包。
+Q2.5 We considered a whole range of *causes.|我们考虑了一系列原因。
+Q3.1 The ~radio covers a range of *topics.|电台谈论多个话题。
+Q3.2 We tested a range of ~wireless *devices.|我们测试了多种无线设备。
+Q3.3 This ~signal can indicate a range of *problems.|这个信号能表明多种问题。
+Q3.4 The ~network provides a range of *services.|该网络提供多项服务。
+Q3.5 A range of *factors affects ~reception.|多种因素影响接收效果。
+@range.reach 通信距离|看信息在多远的地方仍能收到。|这里指设备能起作用的距离
+Q1.1 We are out of *radio range.|我们超出了无线电覆盖范围。
+Q1.2 The signal has a range of ten *meters.|信号覆盖十米。
+Q1.3 Stay within range of the *router.|留在路由器的覆盖范围内。
+Q1.4 The phone lost *reception beyond this range.|手机超出这段距离就没了信号。
+Q1.5 The *remote has a short *operating range.|遥控器的有效距离很短。
+Q2.1 A stronger antenna extends the range of the *transmitter.|更强的天线延长发射器的有效距离。
+Q2.2 The village is just beyond the range of this *tower.|村庄刚好在这座信号塔覆盖范围之外。
+Q2.3 At close range the *sensor works well.|近距离时传感器工作正常。
+Q2.4 Our *phones came back into range as we *approached the coast.|靠近海岸时我们的手机重新有了信号。
+Q2.5 Thick walls *reduce the range of a *wireless link.|厚墙会缩短无线连接距离。
+Q3.1 Of all the ~models this *radio has the longest range.|在所有型号中这台收音机接收距离最远。
+Q3.2 We tried ~several locations to stay within *signal range.|我们试了几个位置以保持在信号范围内。
+Q3.3 The ~various devices all went *out of range near the *tunnel.|各种设备靠近隧道时都超出了信号范围。
+Q3.4 Even the cheapest ~option has a range of fifty *meters.|即使最便宜的款式也能覆盖五十米。
+Q3.5 Hills of ~various heights lay beyond the range of our *radio.|群山超出了我们的无线电覆盖范围。
+@sustain.continue 延续状态|看后文描述的是需要延续的事物还是损失。|主语使某种状态或活动持续
+Q1.1 We must sustain economic *growth.|我们必须维持经济增长。
+Q1.2 Food helps sustain *life.|食物帮助维持生命。
+Q1.3 Can we sustain this *pace?|我们能保持这种速度吗？
+Q1.4 Good stories sustain *interest.|好故事能保持读者兴趣。
+Q1.5 Rain helps sustain *crops.|雨水帮助庄稼生长。
+Q2.1 The singer could sustain a *note for seconds.|歌手能把一个音保持数秒。
+Q2.2 Small donations sustain our *work.|小额捐款让我们的工作得以持续。
+Q2.3 Rest helps athletes sustain their *energy.|休息帮助运动员保持体力。
+Q2.4 Few teams sustain such *performance for long.|很少有队伍能长久保持这样的表现。
+Q2.5 We need funding to sustain this *program.|我们需要资金让这个项目持续。
+Q3.1 Despite heavy ~losses we can sustain *production.|尽管损失惨重我们仍能维持生产。
+Q3.2 After the ~injury he struggled to sustain *focus.|受伤后他很难保持专注。
+Q3.3 A ~damaged battery cannot sustain a steady *output.|损坏的电池无法保持稳定输出。
+Q3.4 The ~crisis tested our ability to sustain *services.|危机考验了我们维持服务的能力。
+Q3.5 Even in ~pain she could sustain a *smile.|即使疼痛她也能保持微笑。
+@sustain.suffer 承受损伤|判断动作结果是否对主语不利。|主语受到损害或损失
+Q1.1 Buildings may sustain *damage.|建筑物可能受损。
+Q1.2 Players can sustain serious *injuries.|球员可能严重受伤。
+Q1.3 The firm may sustain *losses.|企业可能蒙受损失。
+Q1.4 Did anyone sustain a *fracture?|有人骨折了吗？
+Q1.5 Workers might sustain *burns.|工人可能遭受烧伤。
+Q2.1 Cars often sustain minor *dents in parking lots.|车在停车场常被碰出小凹痕。
+Q2.2 The orchard could sustain frost *damage.|果园可能遭受冻害。
+Q2.3 Some runners sustain knee *injuries during training.|一些跑者在训练中膝盖受伤。
+Q2.4 The bridge did not sustain any structural *damage.|桥没有遭受结构损伤。
+Q2.5 How much financial *harm did they sustain?|他们遭受了多少经济损害？
+Q3.1 Even during ~growth a company may sustain heavy *losses.|即使在增长期公司也可能蒙受重大损失。
+Q3.2 The ~power plant could sustain storm *damage.|发电厂可能受到风暴破坏。
+Q3.3 Athletes who keep this ~pace may sustain muscle *tears.|保持这种速度的运动员可能肌肉撕裂。
+Q3.4 To ~maintain output staff worked longer and began to sustain *injuries.|为维持产量员工延长了工时，并开始受伤。
+Q3.5 While trying to ~save the crops he did sustain *cuts.|抢救庄稼时他的确被划伤了。

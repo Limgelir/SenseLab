@@ -1,0 +1,294 @@
+@point.idea
+#debate
+Her opening point deserved more discussion.
+I challenged his main point during debate.
+Few speakers defended that point.
+The opposition conceded our final point.
+Both teams argued over a minor point.
+#writing
+State your main point in one sentence.
+Each paragraph develops a separate point.
+A quotation supports the author's point.
+The essay makes an original point about justice.
+Revise this point before submitting your paper.
+#agreement
+I understand the point you made yesterday.
+We agreed with her basic point.
+You have a good point about rent.
+His strongest point convinced the committee.
+I cannot accept that last point.
+#teaching
+The lecturer repeated an important point.
+A student raised a useful point about grammar.
+Our teacher illustrated her point with pictures.
+I misunderstood the central point of today's lecture.
+One further point needs explaining to the class.
+#evidence
+Statistics helped her prove a difficult point.
+The figures support my earlier point.
+New evidence weakens that point considerably.
+He quoted research to reinforce his point.
+Can this example clarify your point?
+#conversation
+Let me finish my point first.
+You made an interesting point about friendship.
+She missed my point entirely.
+His point was that we should listen.
+That is a fair point to raise.
+#policy
+The minister stressed one point about trade.
+Voters rejected his point about taxes.
+My point concerns the cost of reform.
+Both candidates accepted a point made by residents.
+The mayor emphasized a similar point yesterday.
+#places
+Your point about the meeting location makes sense.
+The guide raised a practical point about directions.
+A map illustrates the writer's main point.
+I see her point about moving north.
+Our driver disputed that point about parking.
+@point.location
+#meeting
+Wait at the agreed assembly point.
+Visitors gather at a meeting point outside.
+We chose the fountain as our gathering point.
+The bus stop became our meeting point.
+Police directed everyone toward a safe collection point.
+#mountain
+Snow covered the mountain's highest point.
+We climbed to a point above the clouds.
+The trail ends at a lookout point.
+Hikers reached the lowest point in the valley.
+Our camp occupies a sheltered point below the summit.
+#navigation
+The dot marks our exact point of departure.
+Sailors steered toward a point offshore.
+Enter the point coordinates into the map.
+A red marker identifies the landing point.
+The pilot located a point near the coast.
+#roads
+A junction marks the point where roads divide.
+Turn left at the next crossing point.
+Drivers stopped at a point beyond the tunnel.
+The collision occurred at a blind point on the road.
+Two paths share the same starting point.
+#water
+Fish gather at the deepest point.
+The river bends at this narrow point.
+Swimmers avoided the point below the falls.
+At one point along the shore boats can land.
+We measured depth at a fixed point offshore.
+#geometry
+Label the point where these lines intersect.
+A circle has one central point.
+Draw a line through the marked point.
+Two curves meet at a single point.
+Move the point across the grid.
+#events
+Athletes gather near the starting point.
+A volunteer stood at each water point.
+Runners passed the halfway point beside the school.
+The finish point is outside the stadium.
+Spectators crowded the best viewing point.
+#argument
+The disputed point on the map lies inland.
+They argued at the pickup point outside town.
+We discussed which point along the coast to visit.
+The speaker stood beside a marked point on stage.
+After debate planners selected a crossing point upstream.
+@object.thing
+#shape
+A bright object looked like a star.
+Pick the object with rounded edges.
+The object had a flat base.
+A triangular object stood upright.
+We measured the shape of each object.
+#weight
+Can you carry this heavy object alone?
+The largest object weighed five pounds.
+A light object floated above the floor.
+Students weighed an unknown object in class.
+A crane lifted the metal object.
+#museum
+An ancient object stood behind glass.
+The museum acquired a bronze object.
+Each object carried a numbered label.
+Visitors inspected a stone object from Egypt.
+An unusual object survived the fire intact.
+#vision
+A moving object caught my eye.
+The distant object disappeared behind clouds.
+We photographed a flying object at sunset.
+A dark object cast a shadow.
+The camera tracks one object at a time.
+#touch
+She felt a hard object inside.
+Identify the object by touch alone.
+A smooth object slipped through my fingers.
+The object felt cold against my palm.
+Something sharp scratched the wooden object.
+#motion
+Gravity pulls an object downward.
+The rolling object struck a chair.
+A falling object broke the lamp.
+Friction slowed the sliding object.
+Water pushed the floating object ashore.
+#location
+An object blocked the entrance.
+A strange object lay beneath my seat.
+Nobody noticed the small object in the corner.
+I found a plastic object under the sink.
+One object fell out of his pocket.
+#debate
+The protesters carried a large wooden object.
+The committee examined a mysterious object.
+Witnesses disagreed about the color of the object.
+Residents reported an object blocking the road.
+Officials removed a dangerous object after complaints.
+@object.oppose
+#planning
+Neighbors object to building another hotel.
+Tenants object to the height of that tower.
+Builders object to strict planning rules.
+I object to losing our public garden.
+Why should anyone object to planting trees?
+#prices
+Customers object to higher prices.
+We object to the extra travel fee.
+Parents strongly object to paying for textbooks.
+Consumers object when prices rise without warning.
+Drivers often object to parking charges.
+#policy
+Students object to the uniform policy.
+Critics object to restrictions on speech.
+The union may object to these terms.
+Staff members object to longer shifts.
+Employers object to the proposed law.
+#consent
+Would your parents object if we stayed?
+I would never object to your joining us.
+Does she object to having visitors?
+No member chose to object at the meeting.
+They may object if you publish photographs.
+#ethics
+Animal lovers object to the experiment.
+We object on moral grounds.
+Many writers object to censorship.
+Some voters object to unfair treatment.
+Researchers object to hiding important results.
+#legal
+Lawyers can object to improper questions.
+The defense has grounds to object.
+Both parties object to this evidence.
+Counsel rose to object during the hearing.
+The judge allowed us to object formally.
+#environment
+Farmers object to dumping industrial waste.
+Most residents object to airport noise.
+Environmental groups object to cutting down trees.
+We object to plans that threaten wildlife.
+Visitors may object to smoke near the lake.
+#items
+Teachers object to glass bottles in class.
+I object to placing that statue indoors.
+Several guests object to the metal chairs.
+Tenants object to storing bicycles indoors.
+Would anyone object if I moved the table?
+@establish.found
+#schools
+Families raised money to establish a school.
+Trustees hope to establish an independent college.
+Retired teachers decided to establish their own academy.
+A generous grant helped establish our training institute.
+We need permission to establish a campus.
+#business
+Our partners plan to establish a trading company.
+She borrowed money to establish her business.
+The bank will establish branches overseas.
+Can two graduates establish a successful firm?
+They intend to establish an office downtown.
+#care
+Doctors helped establish a community clinic.
+Donors want to establish a hospital for children.
+Local nurses worked to establish a care center.
+We used donated land to establish our health charity.
+Volunteers will establish a support group for families.
+#research
+Scientists propose to establish a marine laboratory.
+The state will establish a research institute.
+A university plans to establish an observatory.
+Foreign funding helped establish the science center.
+Students want to establish an economics society.
+#arts
+Artists hope to establish a public gallery.
+Their mission is to establish a music school.
+The town may establish its first orchestra.
+Donors helped establish a museum of art.
+Directors voted to establish a theater company.
+#community
+Local families intend to establish a charity.
+Workers met to establish a trade union.
+Young readers hope to establish a book club.
+A city grant helped establish a food bank.
+Residents want to establish a neighborhood association.
+#policy
+The council will establish a transport agency.
+Parliament agreed to establish an ethics committee.
+Leaders intend to establish a national council.
+The government could establish a separate court.
+Officials discussed plans to establish a planning department.
+#inquiry
+To investigate accidents we should establish an independent commission.
+Lawyers urged officials to establish a review board.
+Data experts helped establish a new statistics office.
+The city may establish a unit for identity checks.
+Police plan to establish an evidence laboratory.
+@establish.verify
+#identity
+Fingerprints helped establish the visitor's identity.
+Officials must establish who owns the land.
+The bank requested documents to establish identity.
+Can we establish the name of the driver?
+Records helped establish which worker had called.
+#cause
+Tests might establish why the engine stopped.
+Experts hope to establish what caused the accident.
+The inquiry could not establish a clear cause.
+Engineers examined pipes to establish the source of water.
+A review will establish how the mistake happened.
+#time
+Investigators tried to establish the time of arrival.
+Old photographs helped establish when construction began.
+Can records establish the exact year?
+Researchers used letters to establish a reliable date.
+We need to establish when the trouble started.
+#location
+Police used video to establish where he went.
+Maps helped establish the location of the village.
+Nobody could establish which route she took.
+Tracking data may establish the ship's position.
+Travelers tried to establish how far they had walked.
+#truth
+We interviewed witnesses to establish the truth.
+Investigators need evidence to establish what happened.
+How can you establish whether the claim is true?
+The report fails to establish basic facts.
+Our aim is to establish exactly what was said.
+#ownership
+Receipts may establish ownership of the goods.
+Lawyers must establish whose signature appears here.
+These papers establish that the house belonged to her.
+Archivists hope to establish the original owner.
+The court will establish whether permission was given.
+#science
+Experiments helped establish that heat affects growth.
+Researchers tried to establish whether the treatment worked.
+Dating methods establish how old these rocks are.
+Observations allowed us to establish which animals survived.
+Studies could establish how the disease spreads.
+#institutions
+The committee hopes to establish who leaked the report.
+Officials examined files to establish whether taxes were paid.
+A new laboratory will establish how old the sample is.
+Auditors must establish which office lost the cash.
+The agency will establish what the figures mean.

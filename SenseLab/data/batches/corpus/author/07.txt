@@ -1,0 +1,294 @@
+@field.land
+#wheat
+Wheat covered the entire field.
+Harvesters crossed the golden field.
+The farmer sowed grain across his field.
+Our wheat field borders a stream.
+One field produced enough flour for winter.
+#animals
+Sheep grazed beyond the field gate.
+Horses grazed in a field of clover.
+Fresh grass covered the cattle field.
+The farmer led cows into another field.
+Lambs sheltered beside the field fence.
+#planting
+Workers prepared the field for planting.
+A tractor pulled the plow across our field.
+Seeds sprouted throughout the wet field.
+We planted potatoes in a small field.
+The field needs water before sowing.
+#vegetables
+A field of pumpkins attracted families.
+The children picked beans in our field.
+Cabbage leaves covered half the field.
+We harvested carrots from the lower field.
+We grow sweet potatoes in a neighboring field.
+#rice
+Water covered the rice field.
+Farmers cleared weeds between field rows.
+Buffalo worked in the muddy field.
+A narrow canal feeds each rice field.
+Rain flooded the field before harvest.
+#soil
+Poor soil left the field bare.
+Our field needs more fertilizer.
+The farmer tested soil near the field boundary.
+Sun dried the freshly plowed field.
+Farmers spread compost over the field.
+#wildlife
+Crows searched the harvested field for grain.
+Rabbits dug holes around the field.
+A fox crossed a field planted with corn.
+Bees filled a field of sunflowers.
+Birds nested near our hay field.
+#research
+Scientists mapped crop damage across the field.
+Agriculture students planted a test field.
+The professor showed us a field of barley.
+Research assistants watered the experimental field daily.
+Biology students caught butterflies beside the corn field.
+@field.discipline
+#teaching
+She entered the field of education.
+Few teachers specialize in this academic field.
+His research field includes classroom assessment.
+Language teaching is a rewarding field.
+Scholars in my field study how children learn.
+#medicine
+Cancer research is an expanding field.
+Doctors in this field need advanced training.
+His chosen field was public health.
+New discoveries changed the field of medicine.
+Several nurses moved into the field of research.
+#arts
+She built a career in the field of fine art.
+Music opened a new field of study for me.
+Which field of design interests you?
+Leading artists judge work in their field.
+Film studies became an independent academic field.
+#science
+The field of physics attracts curious minds.
+Her research opened an entirely new field.
+Experts in this field study distant stars.
+Chemistry remains my strongest academic field.
+A discovery united scientists across the field.
+#law
+Lawyers choose a professional field after training.
+This legal field deals with copyright.
+The field of criminal law is changing.
+An expert in the field advised judges.
+She writes about developments in her legal field.
+#technology
+Software design is a competitive field.
+Students entering this field learn programming.
+Our research field combines robotics and vision.
+A career in the technology field appeals to graduates.
+Engineers attend conferences in their own field.
+#business
+Advertising became his professional field.
+Her field of expertise is finance.
+Specialists in this field advise banks.
+Economics is a field with many competing theories.
+A mentor helped me enter the management field.
+#farming
+Crop science is a growing research field.
+Soil chemistry became her specialist field.
+Modern agriculture is a field that requires technical training.
+Experts in this field improve harvest methods.
+He studied farming before entering the field of genetics.
+@present.gift
+#birthdays
+A bicycle was my best birthday present.
+Who sent this present for your birthday?
+Her parents chose a birthday present together.
+The little present contained birthday candles.
+I thanked him for the lovely present.
+#holiday
+Each holiday present had a silver ribbon.
+We exchanged a present on Christmas Eve.
+Santa left a present beside the fireplace.
+A Christmas present arrived by post.
+She hid my holiday present upstairs.
+#wedding
+Friends gave us a wedding present.
+A photograph came with their wedding present.
+We bought a handmade present for the bride.
+The couple opened our present together.
+His wedding present included two tickets.
+#children
+A child unwrapped the present slowly.
+The present inside was a toy train.
+His sister saved coins for a present.
+A small present cheered the little girl.
+Children wondered who bought the mystery present.
+#shopping
+Choose a present from the gift shop.
+My present cost less than the wrapping.
+We picked a useful present for Grandma.
+The sales assistant wrapped my present beautifully.
+A scarf makes a practical winter present.
+#thanks
+I offered the nurse a thank you present.
+Our hosts received a present from each family.
+The handmade present expressed our gratitude.
+He declined an expensive present from a customer.
+She wrote a note to accompany the present.
+#surprise
+A surprise present waited at my door.
+Something rattled inside the wrapped present.
+He guessed the present was a watch.
+I discovered my present behind the curtains.
+Nobody expected a present after dinner.
+#events
+The retiring speaker received a farewell present.
+We handed a present to the guest lecturer.
+Her retirement present was a framed photograph.
+After the ceremony I unwrapped a present.
+The audience bought a present for the conductor.
+@present.show
+#research
+Scientists present research at annual conferences.
+We present our results in a table.
+Authors present new findings on climate change.
+Each speaker will present one research question.
+Students present the experiment through photographs.
+#business
+Managers present quarterly sales figures.
+The director will present a budget plan.
+Can we present our proposal tomorrow?
+Investors asked us to present financial forecasts.
+We present costs in local currency.
+#design
+Architects present models to clients.
+Artists present their designs in public.
+Drawings help us present complex structures.
+The studio will present a new collection.
+Designers present several options at each meeting.
+#class
+I must present my project in class.
+Groups present their work using slides.
+Teachers present examples before giving homework.
+Pairs of students present opposing views.
+Who can present a solution on the board?
+#court
+Lawyers present evidence before the judge.
+Both sides can present legal arguments.
+Witnesses present accounts of the accident.
+Officers must present proof of ownership.
+The defense will present new facts today.
+#news
+Two journalists present the evening news.
+Reporters present facts without personal comments.
+We present both sides of each story.
+Video clips present the history of this town.
+Experts present election results on television.
+#museum
+Museums present local history through objects.
+Guides present a short film before tours.
+These exhibits present different forms of folk art.
+Photographs present village life in winter.
+We plan to present our archive online.
+#gifts
+Children present their gift designs to classmates.
+We present holiday sales in a bar chart.
+A wedding planner will present sample menus.
+Teams present their ideas for toy packaging.
+The shop owner will present a report on Christmas spending.
+@yield.produce
+#crops
+Healthy soil helps plants yield bigger crops.
+These trees yield sweet apples each spring.
+One field can yield several tons of rice.
+Farmers expect the vines to yield more grapes.
+New seeds should yield better harvests.
+#money
+Bonds yield a steady income.
+Savings can yield interest over time.
+Will this investment yield a profit?
+The fund could yield higher returns next year.
+Rental homes sometimes yield little income.
+#research
+Early experiments may yield unexpected results.
+More interviews should yield useful evidence.
+Careful research can yield important discoveries.
+Our tests failed to yield conclusive data.
+A second study might yield different findings.
+#manufacture
+Each barrel will yield several products.
+These minerals yield metal when heated.
+A small panel can yield enough electricity.
+Improved methods yield less waste.
+Fresh beans yield a rich oil.
+#numbers
+Both calculations yield identical results.
+Adding these values should yield a positive number.
+Different formulas sometimes yield similar estimates.
+Accurate measurements yield better predictions.
+Can this method yield the correct answer?
+#search
+A police search may yield evidence.
+Archived letters could yield clues about his family.
+Further questioning might yield fresh information.
+The search failed to yield any useful leads.
+A careful reading can yield surprising insights.
+#talks
+Negotiations may yield an agreement soon.
+A meeting could yield new proposals.
+Joint efforts should yield lasting benefits.
+The talks did not yield a final decision.
+Discussion can yield creative solutions.
+#pressure
+Strong pressure can yield unexpected changes.
+Demands for reform may yield results.
+A compromise might yield savings for both sides.
+Even a dispute can yield useful lessons.
+Political protests sometimes yield important reforms.
+@yield.giveway
+#demands
+Management refused to yield to union demands.
+Will the board yield to angry customers?
+Workers will not yield without better conditions.
+After long talks employers agreed to yield.
+Leaders rarely yield to demands for change.
+#debate
+Neither speaker seemed ready to yield.
+I refused to yield on this point.
+A strong argument persuaded her to yield.
+The debate ended when one side chose to yield.
+Why should we yield to our opponents?
+#public
+Politicians often yield to public criticism.
+The government may yield after repeated protests.
+Officials finally agreed to yield on taxes.
+Voters want the minister to yield.
+Public anger forced the council to yield.
+#family
+My parents seldom yield to complaints.
+He would never yield to his younger brother.
+Children sometimes persuade adults to yield.
+I decided to yield rather than argue at dinner.
+Both sisters promised to yield a little.
+#negotiating
+Buyers expect the seller to yield on price.
+The two negotiators refused to yield first.
+Suppliers may yield if orders increase.
+One party must yield before talks resume.
+We cannot yield on payment terms.
+#principle
+Never yield on a matter of principle.
+She would not yield even under pressure.
+Refusing to yield cost him several friends.
+Some leaders yield when their authority is challenged.
+We shall not yield to unfair threats.
+#work
+Employees felt pressure to yield to management.
+The manager was quick to yield after complaints.
+Supervisors sometimes yield to staff requests.
+My colleagues would rather resign than yield.
+He chose to yield on the scheduling dispute.
+#results
+Poor sales made the owners yield to buyers.
+Despite rising profits the union would not yield.
+Grain producers would not yield despite the threat of strikes.
+Investors refused to yield during the dispute.
+A bad harvest forced landlords to yield to tenants.

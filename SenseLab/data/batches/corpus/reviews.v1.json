@@ -1,0 +1,1209 @@
+{
+  "version": 1,
+  "catalogVersion": 1,
+  "seed": "SenseLab-corpus-v1-20261214",
+  "method": "AI 按词义分主题撰写，逐批核对词性和语境，按全局规则筛查并改写命中项。未进行人工全审。",
+  "started": "2026-12-14T04:24:19Z",
+  "reviewedAt": "2026-12-14T05:13:21Z",
+  "batches": [
+    {
+      "batch": "01",
+      "catalogVersion": 1,
+      "started": "2026-12-14T04:25:44Z",
+      "firstPass": "2026-12-14T04:28:47Z",
+      "sourceSha256": "a9a88a52bcdec17ba4336effc73e125dcdba796bf452e422ecb881199b13c64f",
+      "outputSha256": "7037930974d0717521567dba41b9e31415c8600073ec978999b8f2de32f4fc13",
+      "changes": [
+        {
+          "sentenceId": "C-a3eccac3d3ad75687df4",
+          "reason": "REVIEW",
+          "retired": "A reader questioned our handling of the issue.",
+          "finalSha256": "aeb6d154b7038173e592e9903cee11601f734c37b24c356c805d210d9481d8a0"
+        }
+      ],
+      "pending": [],
+      "decision": "accepted"
+    },
+    {
+      "batch": "02",
+      "catalogVersion": 1,
+      "started": "2026-12-14T04:28:47Z",
+      "firstPass": "2026-12-14T04:30:37Z",
+      "sourceSha256": "1145407ae2dfdb76bfdad3e69b223e13f3ea3478705592c818d825013dbe5998",
+      "outputSha256": "7a90e3868b99e2d7b34a94ed42dad6d3c67cc47f6dab9598de9dec4645f36431",
+      "changes": [],
+      "pending": [],
+      "decision": "accepted"
+    },
+    {
+      "batch": "03",
+      "catalogVersion": 1,
+      "started": "2026-12-14T04:30:37Z",
+      "firstPass": "2026-12-14T04:32:16Z",
+      "sourceSha256": "fd8f5ba2a4820d94f113ee25e19f81dbb2b03e4acb62a1568b8f201381e18388",
+      "outputSha256": "8de3abfa56dceab50e61026726bf744e3c13c02c9d39b28df0f5e3308edcf3d8",
+      "changes": [
+        {
+          "sentenceId": "C-2d73deea25f92f3ecfe8",
+          "reason": "PHRASE",
+          "retired": "The team came to appreciate the extent of the damage.",
+          "finalSha256": "d4cfd9afcd398a71dc920fe23ae94f96ff9b1eefab15c4a79c8e0b51b06c5bee"
+        },
+        {
+          "sentenceId": "C-2e488e740c8364be866f",
+          "reason": "PHRASE",
+          "retired": "The artist did not appreciate that the paint was wet.",
+          "finalSha256": "f7aeba39ee0c8f49f5d487494f3efc482be3e613e97aaea928512b953b175e91"
+        },
+        {
+          "sentenceId": "C-15d4ab5f41bbc93a8967",
+          "reason": "REVIEW",
+          "retired": "The financial district occupies the eastern capital suburbs.",
+          "finalSha256": "8f8151dcc48a3f0538c2267c69d8ca035d6424cb53aeee94aab81a950f2e3126"
+        },
+        {
+          "sentenceId": "C-d104055ce4f655290521",
+          "reason": "REVIEW",
+          "retired": "City residents celebrated the capital anniversary.",
+          "finalSha256": "c03c32c26fc03f9129eb764a84cbfee6bfc08f6f5387ab9d83a25de802d27b9c"
+        },
+        {
+          "sentenceId": "C-4b366189c48794352cce",
+          "reason": "REVIEW",
+          "retired": "Her parents live near the capital zoo.",
+          "finalSha256": "e09a8560df4f83c21ba32443ae8406685cd0994fd2a36bf3fb5e7199740452ea"
+        },
+        {
+          "sentenceId": "C-fbafe177670b40e598d4",
+          "reason": "REVIEW",
+          "retired": "A new airport serves the capital region.",
+          "finalSha256": "1dae33138e2756a9cd958a5736d7fede139397c35b1f1baea5aa2e392e8099cb"
+        }
+      ],
+      "pending": [],
+      "decision": "accepted"
+    },
+    {
+      "batch": "04",
+      "catalogVersion": 1,
+      "started": "2026-12-14T04:32:16Z",
+      "firstPass": "2026-12-14T04:34:27Z",
+      "sourceSha256": "7287ff0d88d47b5d949706a952fc3e369809f78206a378598557c141eeb43ee9",
+      "outputSha256": "1011ddfb2590548d95edeb2db6bc3a8a15796f4f022d67fe747d09532be8f403",
+      "changes": [
+        {
+          "sentenceId": "C-77311db4a48612d64028",
+          "reason": "EDIT",
+          "retired": "Please acknowledge receipt of my resume.",
+          "finalSha256": "98e225bd0bd5571a9883898bcaea4050a22892fcf107915c693630f095e1b891"
+        },
+        {
+          "sentenceId": "C-2071c0d5d3ee72995cfc",
+          "reason": "REVIEW",
+          "retired": "We send applicants a receipt to acknowledge arrival.",
+          "finalSha256": "3eae5683315ced3566cda1b72c92dde5c89623b6e31ccd68b7c7d5348a2f0b90"
+        }
+      ],
+      "pending": [],
+      "decision": "accepted"
+    },
+    {
+      "batch": "05",
+      "catalogVersion": 1,
+      "started": "2026-12-14T04:34:27Z",
+      "firstPass": "2026-12-14T04:36:11Z",
+      "sourceSha256": "12b3d281fb89008d4419ac52459d14dc62289c8d1a311488968256b27d8d8e6c",
+      "outputSha256": "a406f0392b03be31c97859017fc8664d320507f36fe7f321c8e49f56f46f9cf2",
+      "changes": [
+        {
+          "sentenceId": "C-d62fc77a34ba5a39e60e",
+          "reason": "CONTAINS",
+          "retired": "Please observe the rules about returning books.",
+          "finalSha256": "ee7676d6bf5c936347dec5909006ea16f843266fcdb8b12f472183a8d2976999"
+        },
+        {
+          "sentenceId": "C-7315cbe3e5695cbad627",
+          "reason": "PHRASE",
+          "retired": "A survivor gave a moving account of the rescue.",
+          "finalSha256": "dd69c1dca5ed9b92ff3494ddb6006b4db48fba0c948f19b687b1c1e2b9610613"
+        },
+        {
+          "sentenceId": "C-a63776c74ed6f5add135",
+          "reason": "PHRASE",
+          "retired": "This account of the financial crisis reads like fiction.",
+          "finalSha256": "bc1c7e57c8aedd4c3f50a7d22b784bcb149678bb0ea6b7c7aa7797b740164728"
+        },
+        {
+          "sentenceId": "C-ee9adbad3fa61caf1540",
+          "reason": "PHRASE",
+          "retired": "Library users observe a strict ban on food.",
+          "finalSha256": "e770ac624f964738c3140cec3270e2e65f45be32aad7b8cf756f6fb167965067"
+        }
+      ],
+      "pending": [],
+      "decision": "accepted"
+    },
+    {
+      "batch": "06",
+      "catalogVersion": 1,
+      "started": "2026-12-14T04:36:11Z",
+      "firstPass": "2026-12-14T04:37:49Z",
+      "sourceSha256": "4bba3c58d2c116a0d7659ba1137539c9422953839e4a498ab5962e220f636676",
+      "outputSha256": "8eaf74227708a3a0486b4afa2bf49830d7c0724df45b728d0e41744656f55c81",
+      "changes": [
+        {
+          "sentenceId": "C-07438f6077b55339045d",
+          "reason": "EDIT",
+          "retired": "The railway changed the course of national history.",
+          "finalSha256": "2c5897a160d2041029d051a70a911072772f87929a8bd9fa533b259173659c19"
+        },
+        {
+          "sentenceId": "C-e52f0fdabcf1290f8794",
+          "reason": "CONTAINS",
+          "retired": "Shorter days announce the approach of winter.",
+          "finalSha256": "9b13e3f93cc7332a6a9ddb7a574d05830af75b1c0e41d45f5a1e43303474953f"
+        },
+        {
+          "sentenceId": "C-05edf10d5a3e84dce61d",
+          "reason": "EDIT",
+          "retired": "Scouts watched the slow approach of a herd.",
+          "finalSha256": "c2eea11e7c52b6e598afebd7076ca8b944b48a4bfd6f97e3eff85471ab03e807"
+        },
+        {
+          "sentenceId": "C-2d35e53a262814278700",
+          "reason": "PHRASE",
+          "retired": "Colors changed in the course of autumn.",
+          "finalSha256": "a37a1b91f26bb3a2dfc05b1632e08ef9c7ef4f308f9f9232873d01997a45dec5"
+        },
+        {
+          "sentenceId": "C-0c95cc407c0bfea3990f",
+          "reason": "PHRASE",
+          "retired": "Tension rose over the course of the season.",
+          "finalSha256": "232bac48457386f5f9eaeb93d1e9d6096edbc65296ec54009147f3c3e3b22931"
+        },
+        {
+          "sentenceId": "C-301ccefb6287956404e2",
+          "reason": "PHRASE",
+          "retired": "A scholarship changed the course of her academic career.",
+          "finalSha256": "72bc222f63ea3c8a745067d9a0c25e4312c0309e144a6e5412332710aa828a4c"
+        },
+        {
+          "sentenceId": "C-dd7b92fcfacc41ebead4",
+          "reason": "PHRASE",
+          "retired": "Footsteps signaled the approach of a visitor.",
+          "finalSha256": "b85e05dbfb78727f44583a9d909a64a545ad114527a60053fce4fe9fc27a1ad9"
+        },
+        {
+          "sentenceId": "C-1dc69b042329c4951ac3",
+          "reason": "REVIEW",
+          "retired": "Travelers notice rising fares near the approach of Christmas.",
+          "finalSha256": "4a4acc2e61255e14a5caa46283453755d9e0a80f893842891509df4cd97b8ca6"
+        }
+      ],
+      "pending": [],
+      "decision": "accepted"
+    },
+    {
+      "batch": "07",
+      "catalogVersion": 1,
+      "started": "2026-12-14T04:37:49Z",
+      "firstPass": "2026-12-14T04:39:38Z",
+      "sourceSha256": "6cbe78e623321fa3aeeca245fc13d457e322c7b6593f84792b36e85d49dcfdbe",
+      "outputSha256": "7d89d7d53206ee5e4e30e94c4417d1fe19f1748a751e5fd5938a8d297713cf70",
+      "changes": [
+        {
+          "sentenceId": "C-ef40639c78735b5113f7",
+          "reason": "PHRASE",
+          "retired": "The farmers finally agreed to yield on wages.",
+          "finalSha256": "cc163386c1388b4b473e990cd54a0593fd468fb173166c277329a1b590c5fbf6"
+        },
+        {
+          "sentenceId": "C-d0ae348e108b6070c7d9",
+          "reason": "REVIEW",
+          "retired": "Horses raced across the pasture field.",
+          "finalSha256": "8f5b488d58b3cb3732560f232b30e769375919c54a4526deb418349182c8de7e"
+        },
+        {
+          "sentenceId": "C-faed41f97056c023e4d0",
+          "reason": "REVIEW",
+          "retired": "She built a career in the art field.",
+          "finalSha256": "1ea2564e84bfde82c10a9a259ba2327260596b65cb98f2afb79f368404ac0c41"
+        },
+        {
+          "sentenceId": "C-9ed486b6098c4439becc",
+          "reason": "PHRASE",
+          "retired": "A career in the field of agriculture requires training.",
+          "finalSha256": "c00ffb7c495d4d74c002301af4cce9c715a49ad1d60b9b51a5e763914e79740f"
+        }
+      ],
+      "pending": [],
+      "decision": "accepted"
+    },
+    {
+      "batch": "08",
+      "catalogVersion": 1,
+      "started": "2026-12-14T04:39:38Z",
+      "firstPass": "2026-12-14T04:41:18Z",
+      "sourceSha256": "c8fb43b7b0c66242e996fd7a80e5d9c0b1e89611355f1d5349847e5840683c60",
+      "outputSha256": "492f14c967e4081ac9e83cd5387b531209965cc5163c7d555fe1716756a251fe",
+      "changes": [
+        {
+          "sentenceId": "C-f29db34d38eb3e0a0ae1",
+          "reason": "PHRASE",
+          "retired": "Winning the match secured a place in the final.",
+          "finalSha256": "696389cd31ef73dde55b37444ad5c92967196c791ac82a0b0f5e99a6b6a1bb25"
+        },
+        {
+          "sentenceId": "C-89945e9cd2603ec47875",
+          "reason": "PHRASE",
+          "retired": "I used a match to light the stove.",
+          "finalSha256": "f5c226444dc9a4be29d98a395a8d16626fd2a4417c1b30763549ab9fddf875cb"
+        },
+        {
+          "sentenceId": "C-f74a46eabe9e783b8a3f",
+          "reason": "REVIEW",
+          "retired": "Safety violations constitute few of the reported cases.",
+          "finalSha256": "5ce02ea489015bf3bdf9a0d795f890891bb941c363b9d3927b4a1f554cf02d69"
+        },
+        {
+          "sentenceId": "C-05f35df677d95b0a590a",
+          "reason": "REVIEW",
+          "retired": "I could see the key by match light.",
+          "finalSha256": "cf24d4ba02cce230d594b26effc3a3c5be3cb4e0b456beb1e57ff9460a839158"
+        }
+      ],
+      "pending": [],
+      "decision": "accepted"
+    },
+    {
+      "batch": "09",
+      "catalogVersion": 1,
+      "started": "2026-12-14T04:41:18Z",
+      "firstPass": "2026-12-14T04:43:04Z",
+      "sourceSha256": "6e4a42589c9f1621e0433d2e8eda857be7a05c2e78b5e2aed55cffb065252e37",
+      "outputSha256": "e0c4439a0dce7230f6a85dc7ce5b8fbaa0101ff40b380e5aa25e667da0129334",
+      "changes": [
+        {
+          "sentenceId": "C-7e5334f566678dc35e2f",
+          "reason": "PHRASE",
+          "retired": "Many residents object to the proposed tower.",
+          "finalSha256": "8430d57e4e58405ee914159b6f55101ead850c4fd5e26e50ef7237029ebffbfd"
+        },
+        {
+          "sentenceId": "C-3e020bba0715923820e4",
+          "reason": "PHRASE",
+          "retired": "Teachers joined forces to establish a language academy.",
+          "finalSha256": "e9f3bbe8d17151f10a04199c7e993bf4f3f8e6240b9c93453e3525b2d0dbf2b0"
+        },
+        {
+          "sentenceId": "C-3c0022f6c931076e56e5",
+          "reason": "PHRASE",
+          "retired": "We hope to establish a children's hospital.",
+          "finalSha256": "673d8b5ff92398a19b5dbb4f653e7c4aadf666bc37857a3bd9e639e9406c86f4"
+        },
+        {
+          "sentenceId": "C-c66445ea7bdacd36493c",
+          "reason": "PHRASE",
+          "retired": "A donation allowed us to establish a health charity.",
+          "finalSha256": "5042f465a9f6b59910c75e941b115b01d11110f83ec88e308a595d92ceac64fa"
+        },
+        {
+          "sentenceId": "C-7d0a61c806302544086f",
+          "reason": "PHRASE",
+          "retired": "Scientists need to establish the age of these rocks.",
+          "finalSha256": "95331b33fb50118d4eb90c1d6171e9f18c56fce8382259471e7c7c76dfe24df5"
+        },
+        {
+          "sentenceId": "C-f441bd5baa4c4885feb9",
+          "reason": "PHRASE",
+          "retired": "Can you establish whether the company paid taxes?",
+          "finalSha256": "b8a80e6d758f26ed21051d875fbf2f22fc1c35512a902d728226ed8749184842"
+        },
+        {
+          "sentenceId": "C-52bb8e4c761db73f7c04",
+          "reason": "REVIEW",
+          "retired": "A scholarship helped establish our training institute.",
+          "finalSha256": "03c454841b1055c199f1302409cabe8db5da060b392ed30e8a4093138b0ba509"
+        }
+      ],
+      "pending": [],
+      "decision": "accepted"
+    },
+    {
+      "batch": "10",
+      "catalogVersion": 1,
+      "started": "2026-12-14T04:43:04Z",
+      "firstPass": "2026-12-14T04:44:42Z",
+      "sourceSha256": "88dddf2cafb1f67fc10684060e38b9a6a1d6ab2ee22bef0709a4311fac754b9a",
+      "outputSha256": "c6580e1b665dace3ff5aff3d42db282ca9ebccca5c0234850f5d3e3f6b6c8eef",
+      "changes": [
+        {
+          "sentenceId": "C-a59b9427bb50ce2bbd2f",
+          "reason": "REVIEW",
+          "retired": "The broken gate raised safety concern.",
+          "finalSha256": "c19bd0f2e91b3d2a9face518231846475081c3b1e931cd44fa75bc4f621ba943"
+        },
+        {
+          "sentenceId": "C-f92da08981fb0f1d2878",
+          "reason": "REVIEW",
+          "retired": "The news spread concern throughout the village.",
+          "finalSha256": "e877fe45c20f25bcb2dd8ca1829f317f0a45009316c0ab584e57102f8c878e67"
+        },
+        {
+          "sentenceId": "C-19d52b3b267db8870b21",
+          "reason": "REVIEW",
+          "retired": "These warnings concern road closures.",
+          "finalSha256": "cac67155e5660a683f9f0efb6437c21ed751b1e80209c632c4aaf7351fef2f9b"
+        }
+      ],
+      "pending": [],
+      "decision": "accepted"
+    },
+    {
+      "batch": "11",
+      "catalogVersion": 1,
+      "started": "2026-12-14T04:44:42Z",
+      "firstPass": "2026-12-14T04:49:06Z",
+      "sourceSha256": "e88d949f86129520b6efe64e22f30de73c31395d69cdfad93e8ca5938aa06c4b",
+      "outputSha256": "35232c71fb08f106c2340134f242ae30bcc1d6cd6d09804c54fc4a0b1ba096c3",
+      "changes": [
+        {
+          "sentenceId": "C-6b6a2a7fe558f957acd6",
+          "reason": "PHRASE",
+          "retired": "When can we stop for a break?",
+          "finalSha256": "5a4938473d72a3a92b7195c598a7f5bec54d92dd6407575ce72537aac96ba3b5"
+        },
+        {
+          "sentenceId": "C-eb69074a8eafde836ea6",
+          "reason": "PHRASE",
+          "retired": "We rounded the figure to the nearest thousand.",
+          "finalSha256": "2a3ebb2f99c7ffd8b4aa063e31c820c8587a9f0ad33aa20ac587e7dac40bbba5"
+        },
+        {
+          "sentenceId": "C-ae877b93ff88ad64e976",
+          "reason": "PHRASE",
+          "retired": "The director became a public figure reluctantly.",
+          "finalSha256": "918f604722e21a82c32c7169e75b6a263f88536bf346b462644abe4a98c05b91"
+        },
+        {
+          "sentenceId": "C-fd3248d5a8ee744415ee",
+          "reason": "PHRASE",
+          "retired": "Volunteers plan to demonstrate outside the theater.",
+          "finalSha256": "84a7a6d7287aa226fce61d8dd108ec104b98f3cb3bbe727d7dd8902e93c8fe68"
+        },
+        {
+          "sentenceId": "C-f00f75d60fc6ca650042",
+          "reason": "REVIEW",
+          "retired": "One more climb before our next break.",
+          "finalSha256": "a2f8d01171a3cd2c3c4c08f589dd312c4f824e12d5ee9d37ff8a4ba67bb7d037"
+        },
+        {
+          "sentenceId": "C-a1c1e71550cbf49eff44",
+          "reason": "REVIEW",
+          "retired": "This figure represents kilowatts per household.",
+          "finalSha256": "caad19bdc11c705a80f72c67c5c4ba7e499f582ef4219660dbada83fd12a86ba"
+        }
+      ],
+      "pending": [],
+      "decision": "accepted"
+    },
+    {
+      "batch": "12",
+      "catalogVersion": 1,
+      "started": "2026-12-14T04:49:06Z",
+      "firstPass": "2026-12-14T04:50:50Z",
+      "sourceSha256": "9cc4b667ddf40969d846ba25854657d90978cfd1c38beb7d9c6e512f29db14b8",
+      "outputSha256": "413b08f761005952e8f3acd24f36cb05578190c2b115e5f24dda8b707add231f",
+      "changes": [
+        {
+          "sentenceId": "C-341da09822743829fdd1",
+          "reason": "EDIT",
+          "retired": "A warm current flows along the coast.",
+          "finalSha256": "f1e7eca5da9d246cb496866a761467443293dbde1e2075dc5b42f81254e4e42a"
+        },
+        {
+          "sentenceId": "C-edec4df1d753304b133a",
+          "reason": "PHRASE",
+          "retired": "We need more evidence to interpret this finding.",
+          "finalSha256": "902fcdeba3c13fa0af8397669bf257a71817734db215736c05bb7ae98d1cd8ad"
+        },
+        {
+          "sentenceId": "C-e03936823cddf9e6652b",
+          "reason": "PHRASE",
+          "retired": "Can you interpret for the French buyer?",
+          "finalSha256": "f58e6dbdfde0b3112cb024652ecf3552f82ed82422832f859eb534aaca6b1fd7"
+        },
+        {
+          "sentenceId": "C-a2d5f823c1d911d929d0",
+          "reason": "PHRASE",
+          "retired": "They asked me to interpret at the hotel.",
+          "finalSha256": "686a228848fe8fef038986b93d82ae0b8374fedd7bca18550f1a9ec8edab7b08"
+        },
+        {
+          "sentenceId": "C-4b8371a37eafc94598d8",
+          "reason": "PHRASE",
+          "retired": "We need someone to interpret between both speakers.",
+          "finalSha256": "89ef27a619f0ccc56f4257cf2d716c044c612def9cb1e9ae90a74f184d580f37"
+        },
+        {
+          "sentenceId": "C-4399a7f3d8563b6c9fe9",
+          "reason": "REVIEW",
+          "retired": "Spring rain increased the mountain stream's current.",
+          "finalSha256": "2393411345ee939555b21e38cf5860485d44d28367fa3c2f1c658019b778df66"
+        },
+        {
+          "sentenceId": "C-75ab021fe4b7cf89b916",
+          "reason": "REVIEW",
+          "retired": "I had to interpret the sales pitch aloud.",
+          "finalSha256": "2219daa0d0b1dc91870c34f620cc720a8a1774d076ec9a4236226bdf45eaa441"
+        },
+        {
+          "sentenceId": "C-af41188ab32b22dd5fbd",
+          "reason": "REVIEW",
+          "retired": "She had to interpret each answer aloud.",
+          "finalSha256": "afd8154310a0b6e5672fa8c0484c66e6d5932de6a614bb8186aa6b4f421a95d8"
+        },
+        {
+          "sentenceId": "C-94630486c0b535e38356",
+          "reason": "REVIEW",
+          "retired": "Controversial plans often draw strong criticism.",
+          "finalSha256": "dba7485c03a5f584f4f4207b99419c90c39b16b74e26dedfdba4e593ce2ab4a0"
+        },
+        {
+          "sentenceId": "C-bbcf1fac9071c12045ee",
+          "reason": "REVIEW",
+          "retired": "New rules will probably draw complaints.",
+          "finalSha256": "c1ba1463d65c6fb1670448dad2ae4b536299fe0e5bb79970a122b4cc11650e1a"
+        }
+      ],
+      "pending": [],
+      "decision": "accepted"
+    },
+    {
+      "batch": "13",
+      "catalogVersion": 1,
+      "started": "2026-12-14T04:50:50Z",
+      "firstPass": "2026-12-14T04:52:24Z",
+      "sourceSha256": "5592c0de2c4ec2a7380ec94899cc5bea8c798fc07eee22dcaf03892affdcd717",
+      "outputSha256": "be2eb6a159004b2b86ee77560462f48db908aa0511fe78773b12472003a1049b",
+      "changes": [
+        {
+          "sentenceId": "C-b90017ccd2ac9dd620df",
+          "reason": "EDIT",
+          "retired": "Use both hands to hold the mug.",
+          "finalSha256": "3080dbdad1432d61f09b5a53f6098ba8e60752d13af14168bb775db6b2d7a55f"
+        },
+        {
+          "sentenceId": "C-b5aec853058e3b04d0d4",
+          "reason": "CONTAINS",
+          "retired": "Both teams must hold the rope tightly.",
+          "finalSha256": "81e7888710335df19e87dcbeb0ae8123d7d4917777ada48b580bb8c27428693a"
+        },
+        {
+          "sentenceId": "C-7128460bd642278d70cc",
+          "reason": "EDIT",
+          "retired": "Which city will hold the games?",
+          "finalSha256": "a8a1621af5575709508424208cd577388cbcba30a1f717e4f4e99f8238f13ebc"
+        },
+        {
+          "sentenceId": "C-b24e0244ef1c97ccc921",
+          "reason": "PHRASE",
+          "retired": "Users can exercise their right to privacy.",
+          "finalSha256": "37639e184b9f65f78a00dc44c76c86447da7b9d9a3e265834576014fcb42436b"
+        },
+        {
+          "sentenceId": "C-2f149e4ffe549fe337ab",
+          "reason": "REVIEW",
+          "retired": "Elected officials exercise their duties under law.",
+          "finalSha256": "6176558269fe03d804f914f44e18a1282c0132dd0a3937f5bb277bcc766e3377"
+        },
+        {
+          "sentenceId": "C-58697466b31f68f87b0b",
+          "reason": "REVIEW",
+          "retired": "Every member may exercise one vote.",
+          "finalSha256": "1d4045126864cb128b66a2a23ed3dc0db8c755b3bf6c58d7e263f84e7a0b0dc4"
+        },
+        {
+          "sentenceId": "C-62453d0283b41e1318c9",
+          "reason": "REVIEW",
+          "retired": "Officials rarely hold interviews after midnight.",
+          "finalSha256": "1c15d3ea8134b2fd68ecabd938f9cabae890515ee66a99d8ed5637ea9a948d17"
+        },
+        {
+          "sentenceId": "C-a55bb1a19cd040a1a4b3",
+          "reason": "EDIT",
+          "retired": "The lender calculates interest on the unpaid balance.",
+          "finalSha256": "af27639f6f649fe0fd6728051dc9c4df7bfbd637ac0dba3fca2d73476a830162"
+        }
+      ],
+      "pending": [],
+      "decision": "accepted"
+    },
+    {
+      "batch": "14",
+      "catalogVersion": 1,
+      "started": "2026-12-14T04:52:24Z",
+      "firstPass": "2026-12-14T04:53:59Z",
+      "sourceSha256": "d2cb6a3c76535c8b1615b2e4afca6fe14d70e0fdf0419c04351f616e68330c08",
+      "outputSha256": "980374363a47562a01a084289c5773e1546a94351abe25db7cf786a4003618c7",
+      "changes": [
+        {
+          "sentenceId": "C-b7caa583d0bcf533e627",
+          "reason": "TEMPLATE",
+          "retired": "Move within range of the router.",
+          "finalSha256": "cb30538c68bb93f1aa3d62c8aad4a42b37733cad4e821d83ca62eafc8cac6035"
+        },
+        {
+          "sentenceId": "C-385232dd87092a460ba5",
+          "reason": "EDIT",
+          "retired": "He wore a watch on his right wrist.",
+          "finalSha256": "719d9d1512acbf8020cc494e47c698594e6f9a313b9c94f5a0fee6c5e74dd8b6"
+        },
+        {
+          "sentenceId": "C-4be9f6b632e92133f92a",
+          "reason": "PHRASE",
+          "retired": "Cars parked along the right side of the street.",
+          "finalSha256": "f72fbf9c9c67ad504944f2863b6b14fd701a7bd244d7187330f1e9085ec746d5"
+        },
+        {
+          "sentenceId": "C-1e68b03cb867c6f7544d",
+          "reason": "PHRASE",
+          "retired": "Players crowded the right side of the field.",
+          "finalSha256": "fd65b98d550c00b490f68a1f1c53502a1088fbf3edc8dab4c4cb89dfcd1f2879"
+        },
+        {
+          "sentenceId": "C-9000568e2c6b1dae70a0",
+          "reason": "PHRASE",
+          "retired": "Hills limit the range of our radio.",
+          "finalSha256": "9e17216337a455b4458e562ef74771e43cfbaec009e51aa8e21e3a798ee45d52"
+        },
+        {
+          "sentenceId": "C-3e3f1725fc3e69d7637a",
+          "reason": "REVIEW",
+          "retired": "See the picture on the right page opposite the left one.",
+          "finalSha256": "f7f5ef5af3a1c167551f9d3b16eedea79eff3ad7278c08b86146e24071cd460c"
+        },
+        {
+          "sentenceId": "C-1f01ecc5faa41360b314",
+          "reason": "REVIEW",
+          "retired": "How far is the plane's maximum range?",
+          "finalSha256": "a8a3b90275267321213000edda0a9abe9ff9b64ed602f93ec8e448f137169bbb"
+        },
+        {
+          "sentenceId": "C-fd1a39eb9f76d55b93f2",
+          "reason": "REVIEW",
+          "retired": "Travelers can sustain a loss of luggage.",
+          "finalSha256": "c2f3a3731478453709ae47c9d9aa1fc4df3e81288a0681aa028c9b96dff628aa"
+        },
+        {
+          "sentenceId": "C-3f6836fd9759329fa2eb",
+          "reason": "REVIEW",
+          "retired": "Gymnasts can sustain painful falls in training.",
+          "finalSha256": "b25a6d876c456b4f7fa0b4997c7d65e5e81ede133c09e0313bc55d83fce3391c"
+        },
+        {
+          "sentenceId": "C-e91e9570f0f088d4f8f7",
+          "reason": "REVIEW",
+          "retired": "She checked the right train number twice.",
+          "finalSha256": "16784bd83397cf9476dcd87e8fa8e230c37295e5b149bf6893537824b921b4d2"
+        },
+        {
+          "sentenceId": "C-4be9f6b632e92133f92a",
+          "reason": "REVIEW",
+          "retired": "Cars filled the parking spaces on our right.",
+          "finalSha256": "f72fbf9c9c67ad504944f2863b6b14fd701a7bd244d7187330f1e9085ec746d5"
+        },
+        {
+          "sentenceId": "C-549bcb6bb2367486ff22",
+          "reason": "REVIEW",
+          "retired": "A cyclist passed on my right.",
+          "finalSha256": "666a679dc6f9b6d0c7cc03eebd5696b87c8ef3eca68b48629205ed1c1af7447a"
+        },
+        {
+          "sentenceId": "C-15af5928b860ec6531de",
+          "reason": "REVIEW",
+          "retired": "Keep to the right near the bridge.",
+          "finalSha256": "2c699f32f56f1cd1eb9ec278f2c40062766c38c0c35b64998b9b0cca7b92ba46"
+        },
+        {
+          "sentenceId": "C-45ec2c3010ade1b44366",
+          "reason": "REVIEW",
+          "retired": "Click the arrow pointing to the right.",
+          "finalSha256": "2b74262c55533c4a04b2f4c4120e02c5dccda63cd9ac194c637acda1d6e47d96"
+        },
+        {
+          "sentenceId": "C-e0eebf2e1b64af19ede9",
+          "reason": "REVIEW",
+          "retired": "A menu opens on the right.",
+          "finalSha256": "c896f1a699a6ca0628c56c22c92d123c26ff5600995c5930a416c96d78865486"
+        },
+        {
+          "sentenceId": "C-ffbf8f23e51d4f6dbb1a",
+          "reason": "REVIEW",
+          "retired": "Move the image slightly to the right.",
+          "finalSha256": "91fc035cc013a77983e1862c5d58a2f00d22474cab4eb0e437e531832be85abe"
+        },
+        {
+          "sentenceId": "C-971ceb0309829f2f53b3",
+          "reason": "REVIEW",
+          "retired": "Enter through the door on your right.",
+          "finalSha256": "93f79591bcb063d497d68693e1ea44929d4333604a231f7cdc1bf192126dded0"
+        },
+        {
+          "sentenceId": "C-1a07892d65dd29dc3d98",
+          "reason": "REVIEW",
+          "retired": "The elevator is immediately to your right.",
+          "finalSha256": "776cca32fe69d39d77f6f494178e3eae4d0e11c032533645e15c535f7693ac5a"
+        },
+        {
+          "sentenceId": "C-8a0dc1b4b11d61319a92",
+          "reason": "REVIEW",
+          "retired": "She served toward my right.",
+          "finalSha256": "115f3e1cec3493b8be885cdf7927da541e585eb2e33a7e8ba7a317fd147708d2"
+        },
+        {
+          "sentenceId": "C-351f2a136500ff91028b",
+          "reason": "REVIEW",
+          "retired": "A dancer appeared from the right.",
+          "finalSha256": "10183c30053f0fe0f75f09293f7dfab58fec2d78969c7176f4358d3ab177a933"
+        },
+        {
+          "sentenceId": "C-455b44882fcd1ab58f4f",
+          "reason": "REVIEW",
+          "retired": "Place both lamps on the right side.",
+          "finalSha256": "2cfa285ca099af31054bd6520d55506ff75c309f1c7db35c5ba765efd420c115"
+        },
+        {
+          "sentenceId": "C-beb094151b3e2bc211f4",
+          "reason": "REVIEW",
+          "retired": "Our seats face the right speaker.",
+          "finalSha256": "981bdd4bc6dca64dc8878d1eac1ab5b2c934c63ba124af62df528994e802c58a"
+        },
+        {
+          "sentenceId": "C-478e8f1ac7d19d09eedc",
+          "reason": "REVIEW",
+          "retired": "Our seats were near the right wall.",
+          "finalSha256": "c8e7a7e363b5f7b55b8849272a5945bafb26e2279b2f4377478165db13282db6"
+        },
+        {
+          "sentenceId": "C-981905f4d4f50a39bd63",
+          "reason": "EDIT",
+          "retired": "Exports help sustain economic growth.",
+          "finalSha256": "7fb51f13a7500b73c41ff39ac26dc785ca7f3d8f526547bfd9a3a1a796af31e0"
+        }
+      ],
+      "pending": [],
+      "decision": "accepted"
+    },
+    {
+      "batch": "15",
+      "catalogVersion": 1,
+      "started": "2026-12-14T04:53:59Z",
+      "firstPass": "2026-12-14T04:56:11Z",
+      "sourceSha256": "c1507d455b78f6001f57836b7072a75a8a1546f80b5953b917fe632a61785e82",
+      "outputSha256": "2bc8f5300f2b97efdf30f62e3ae5517e6ca879183f8976b67e8b68ca6f7732a8",
+      "changes": [
+        {
+          "sentenceId": "C-0039799560aac685aaba",
+          "reason": "TEMPLATE",
+          "retired": "My change came to five dollars.",
+          "finalSha256": "03dc20bed8408a0040fa7b5d9a4301b640afb6fccbb00653553d02a3e3261861"
+        },
+        {
+          "sentenceId": "C-44b7ea09d4f8c89d0d91",
+          "reason": "EDIT",
+          "retired": "One more goal would secure victory.",
+          "finalSha256": "73ad59aa38c473a026ba988a971b4addeebb2f9bbcd4bb6e80f1b2eec964da43"
+        },
+        {
+          "sentenceId": "C-f6c59bde20b9eab9e191",
+          "reason": "PHRASE",
+          "retired": "Always check your change before leaving.",
+          "finalSha256": "cdd5afe260b3081632ac3339988a3f2719ef9a1151cc667ca7ef67af23cb8de1"
+        },
+        {
+          "sentenceId": "C-58f1822fdc62b96fa009",
+          "reason": "PHRASE",
+          "retired": "The team worked hard to secure financial support.",
+          "finalSha256": "e7fcf247bdcfb34f85300d32cb30cb365ded9bac4709f48b6e64f790c7218529"
+        },
+        {
+          "sentenceId": "C-00ae8f1bed877e464a37",
+          "reason": "PHRASE",
+          "retired": "He could secure a place in the final.",
+          "finalSha256": "d3ae8718e6c4baad6b7c90c10258a28c8e84abac56dd822e7f694b9180f00f16"
+        },
+        {
+          "sentenceId": "C-9ecbffd23a02336aa29e",
+          "reason": "REVIEW",
+          "retired": "The vending machine swallowed my change.",
+          "finalSha256": "8159764b9ced3a15ba5f19a70ba42f334088a29661d45c1f10b154f0f8be9fb5"
+        },
+        {
+          "sentenceId": "C-b1d3d760759ddad25965",
+          "reason": "REVIEW",
+          "retired": "He returned my change after printing the fare.",
+          "finalSha256": "7be8f83d27f3c99008eeb9b557b56cc7e60f0649edee596523c63a493a72339e"
+        }
+      ],
+      "pending": [],
+      "decision": "accepted"
+    },
+    {
+      "batch": "16",
+      "catalogVersion": 1,
+      "started": "2026-12-14T04:56:11Z",
+      "firstPass": "2026-12-14T04:57:59Z",
+      "sourceSha256": "c75f9b14512bdbdddf8d002b4ec9d6112ebcfb6098a3ef79bde99a53c41ac720",
+      "outputSha256": "6fcac19caab6a06128a5792cc25acc91cf4293328c44c945d7d3bbf49b80222d",
+      "changes": [
+        {
+          "sentenceId": "C-89ab8a4cd38ad851f03b",
+          "reason": "EDIT",
+          "retired": "Your watch is five minutes fast.",
+          "finalSha256": "32b74d9df03c3547ac6f38bd514971e1a55614944bd20d683c3af3341bd53745"
+        },
+        {
+          "sentenceId": "C-97ed966678a1ea1f36f9",
+          "reason": "EDIT",
+          "retired": "Can you fix this watch strap?",
+          "finalSha256": "de9503c34efeb03f2ff0fc5657a332c8cc459b321af685f5b1fcebfd28fffe66"
+        },
+        {
+          "sentenceId": "C-036e91e7bb55d25ce3a0",
+          "reason": "CONTAINS",
+          "retired": "The team arrived in a state of confusion.",
+          "finalSha256": "84531c41bf0effb51b3f4eab434dd46908e762932109f671dc6d65168503d528"
+        },
+        {
+          "sentenceId": "C-0e750423fb6efed05a41",
+          "reason": "PHRASE",
+          "retired": "The announcement left everyone in a state of shock.",
+          "finalSha256": "025a554bd7766713886c44a789caf75996c76184f5d3cb84cc9c99564ac6eb95"
+        },
+        {
+          "sentenceId": "C-f5dd735e4cff7a517fc6",
+          "reason": "PHRASE",
+          "retired": "Fans worried about the poor state of the club.",
+          "finalSha256": "4d9b7ce3212b797b1cc7c6529a9896b2d612e4d03a58803317b471f1b66e4b49"
+        },
+        {
+          "sentenceId": "C-31f9c6093e458c4432f4",
+          "reason": "PHRASE",
+          "retired": "Witnesses must state exactly what happened.",
+          "finalSha256": "7d5da49d43b6bd2a5a61ecda35b356c4a944243c95f8d734fe3a2053cd0afa5b"
+        },
+        {
+          "sentenceId": "C-ce90a0b33eb972c20a09",
+          "reason": "OVERLAP",
+          "retired": "Can we afford to engage a pianist?",
+          "finalSha256": "cc6b7b7517502af6055e79279c06ab1f12838ea097f40ed14e4a7c9d044e494a"
+        },
+        {
+          "sentenceId": "C-29b6450ff31d154179ff",
+          "reason": "REVIEW",
+          "retired": "Her graduation gift was a beautiful wrist watch.",
+          "finalSha256": "87ebd25125563d44c146a3509656fa27b64945f015210fdb76eaf9d35fede047"
+        }
+      ],
+      "pending": [],
+      "decision": "accepted"
+    },
+    {
+      "batch": "17",
+      "catalogVersion": 1,
+      "started": "2026-12-14T04:57:59Z",
+      "firstPass": "2026-12-14T04:59:29Z",
+      "sourceSha256": "02c3dddf746303575f64aa2ee668261774b79ea3ca9d4e88f70eaa23ad7578de",
+      "outputSha256": "2f3cb26af03749a9c989d43465f32852328ece3a7fb00b03df9725ac65f19cb0",
+      "changes": [
+        {
+          "sentenceId": "C-f5e588e08afa77dac075",
+          "reason": "EDIT",
+          "retired": "What does the term negligence mean?",
+          "finalSha256": "297bc824e4c3919b551e8e8fdc3c8778d546842ac06878c89c93b3a448c11104"
+        },
+        {
+          "sentenceId": "C-4a8ae39257042f6cf65b",
+          "reason": "PHRASE",
+          "retired": "The board appointed a new chief executive.",
+          "finalSha256": "55766af2230cb2ba2dead28b1796dd74e348e4ef4f5fdc88804d11584afb9698"
+        },
+        {
+          "sentenceId": "C-2fe5ce53ed154388226f",
+          "reason": "PHRASE",
+          "retired": "I went home at the end of term.",
+          "finalSha256": "e778b156fa8ccccae9a3790eefece7311794d5d7c411782ba12b1ee961edfe60"
+        },
+        {
+          "sentenceId": "C-144fa1b941162bf575cb",
+          "reason": "PHRASE",
+          "retired": "Can adults acquire a sense of rhythm?",
+          "finalSha256": "40837bde0474528960dd1ebb97498de831e41813129de33de7cf5dba13fc1a13"
+        },
+        {
+          "sentenceId": "C-c0c5782e00799c25bcc5",
+          "reason": "PHRASE",
+          "retired": "Two groups bid to acquire the online platform.",
+          "finalSha256": "4e5e3d1dce082667dbeb525772fe6780569c74206a8d9d21492597579388e33b"
+        },
+        {
+          "sentenceId": "C-ec5576ff871d1dc15529",
+          "reason": "PHRASE",
+          "retired": "Shareholders voted to acquire a finance company.",
+          "finalSha256": "bd12e3221634150cb1eac449ddf349ca8d3f91e8c9e3c1e68ac8ed7cdab0459f"
+        },
+        {
+          "sentenceId": "C-0ec1164eb8dc9881bf72",
+          "reason": "PHRASE",
+          "retired": "They intend to acquire a controlling stake.",
+          "finalSha256": "126d6f6c142ca5228b581a7354e52532db0d0f0ac2dc36ab4703235ddad32e15"
+        },
+        {
+          "sentenceId": "C-b9c249d48beb7025ecec",
+          "reason": "REVIEW",
+          "retired": "Each garden bed needs a wooden side board.",
+          "finalSha256": "5e7b98341d6fcee4ecce4c04423a3b6593fc90c6bc59d34354b5463e67db4080"
+        },
+        {
+          "sentenceId": "C-e5354db580e5d7b9f445",
+          "reason": "REVIEW",
+          "retired": "A chain store offered to acquire the supermarket.",
+          "finalSha256": "5218866fc59478971a607dc60e9447519a4ddc7324dfc76b85c90d435435f1f7"
+        }
+      ],
+      "pending": [],
+      "decision": "accepted"
+    },
+    {
+      "batch": "18",
+      "catalogVersion": 1,
+      "started": "2026-12-14T04:59:29Z",
+      "firstPass": "2026-12-14T05:01:13Z",
+      "sourceSha256": "bdf48b39bcfc46c08dfa53919e174e87a5d0b559fe203b72db86b616c5c58378",
+      "outputSha256": "3402d4541359d20a9a8e4f7e8cfac37f27f2e35833fe8d1238d414a31c2cb77c",
+      "changes": [
+        {
+          "sentenceId": "C-57c21918404c713d4415",
+          "reason": "TEMPLATE",
+          "retired": "Bring the receipt to claim your money back.",
+          "finalSha256": "448724424d75a463cd1b1345124923f7c88e21b3984ed0db1cc63806e656381b"
+        },
+        {
+          "sentenceId": "C-635a5fc700a87f6ff6d4",
+          "reason": "EDIT",
+          "retired": "Passengers waited for the next train.",
+          "finalSha256": "ce6fafcba79c923e172c850b383c0d1c132e88048ae2118b6399bad39ec9556a"
+        },
+        {
+          "sentenceId": "C-224755435deb630da9c3",
+          "reason": "EDIT",
+          "retired": "Who is entitled to claim this allowance?",
+          "finalSha256": "bb0f768f4e25c92330b989704b203daf4b6966ce4707585971d92e474d24fa69"
+        },
+        {
+          "sentenceId": "C-28421fc5b8be08e0618f",
+          "reason": "EDIT",
+          "retired": "Who will deliver the opening lecture?",
+          "finalSha256": "89dae40e74f9a96b4cbacde52511b1338fb06e00cc32a8cde9dd31af2dc7502b"
+        },
+        {
+          "sentenceId": "C-17e2264a8c298325278b",
+          "reason": "PHRASE",
+          "retired": "Researchers claim to have discovered a new species.",
+          "finalSha256": "ca44a345c9d58090aaeb7fd15124d0b710c396a71e250acd470e4af11dda1d1a"
+        },
+        {
+          "sentenceId": "C-3235c4b0cd83e215009d",
+          "reason": "PHRASE",
+          "retired": "Guests listened as he began to deliver his speech.",
+          "finalSha256": "b5e7ca8e1820cc0dc3b3cf7f5a889f4aaf70a119db96d9df8b4d7aa373b08d20"
+        },
+        {
+          "sentenceId": "C-1f2aff20c729f1d3df92",
+          "reason": "REVIEW",
+          "retired": "Several families claim descent from that poet.",
+          "finalSha256": "f8c2fcb3f4bba6aa428bc1ded7d255db6cbf4a93679aaea835e606ee54ccb8cf"
+        },
+        {
+          "sentenceId": "C-53f051d45ce54e82c012",
+          "reason": "EDIT",
+          "retired": "A whistle announced the train's arrival.",
+          "finalSha256": "010af7a6d2fa24408168be22177bc5d004d58db17b9bd9d607daf318b96d15fc"
+        },
+        {
+          "sentenceId": "C-96b8c189ab500e942af6",
+          "reason": "EDIT",
+          "retired": "Parents claim that homework takes too long.",
+          "finalSha256": "d9ac7dd6536c295d1473873e84394205e21feb8acdbe54f8e4b22528cb0ae814"
+        }
+      ],
+      "pending": [],
+      "decision": "accepted"
+    },
+    {
+      "batch": "19",
+      "catalogVersion": 1,
+      "started": "2026-12-14T05:01:13Z",
+      "firstPass": "2026-12-14T05:02:41Z",
+      "sourceSha256": "b74cbfaf94fd161c7c5fa76010c7a0c8d126f4469b2831f07e67d71ff4a68c63",
+      "outputSha256": "f4676b6084f62ecd50268c6d878f3b6501ab4fcafd7d790426c2f6558cf95ba9",
+      "changes": [
+        {
+          "sentenceId": "C-01ba1b49a602dff11437",
+          "reason": "EXACT",
+          "retired": "Satellites measure changes in sea level.",
+          "finalSha256": "c36fd278ff759115dcb7e490604a7f3cfd2f8e9df93e2945c771e3cb5bcaea28"
+        },
+        {
+          "sentenceId": "C-fcc6fcc0d8b225922790",
+          "reason": "EXACT",
+          "retired": "Banks impose daily withdrawal limits.",
+          "finalSha256": "36294793de96c4cfb7366596ff8606e0f90280f755cce28ec1f593f01977a373"
+        },
+        {
+          "sentenceId": "C-5cd9b96a0933238ac1eb",
+          "reason": "EDIT",
+          "retired": "Closing the bridge was a temporary measure.",
+          "finalSha256": "ce85f9b01e66a1d3ebd6a05b527033ef498d6bbbc81ebb34657a4d307e21832d"
+        },
+        {
+          "sentenceId": "C-f0cda68a68a1d871d3ea",
+          "reason": "EDIT",
+          "retired": "Organizers plan to impose an age limit.",
+          "finalSha256": "1801dd206af731e20010f797908640725070042bc837f6c57e3c23d6751c5b71"
+        },
+        {
+          "sentenceId": "C-69d5ee55bb5b2867a73f",
+          "reason": "EDIT",
+          "retired": "Could I impose on you for a ride?",
+          "finalSha256": "fe5f66e7fd9cba258fa656be2d589ec7d0179087a87227b19f8720ae95342ad5"
+        },
+        {
+          "sentenceId": "C-94f722541910ce194549",
+          "reason": "EDIT",
+          "retired": "May I impose on you for a favor?",
+          "finalSha256": "553648414a445cea3370811494dbdd0b8bb4f5ba9bd906d65de871f29e0c4ffe"
+        },
+        {
+          "sentenceId": "C-b6b9893c1565e8cd46b6",
+          "reason": "CONTAINS",
+          "retired": "We rarely impose on our friends for help.",
+          "finalSha256": "9af68f9b0a60060d1965ea9797bf1e5d91e0bf6adbb313880b854de45291b6fa"
+        },
+        {
+          "sentenceId": "C-5c711543fcb8467d6c33",
+          "reason": "PHRASE",
+          "retired": "I hate to impose on friends by staying overnight.",
+          "finalSha256": "8d42ff3bf1a3399f92e31d7d2143d75258021f88e48aacd554018a39ce78fa04"
+        },
+        {
+          "sentenceId": "C-c466230e3c9c41ca1925",
+          "reason": "PHRASE",
+          "retired": "We left early to avoid having to impose on our hosts.",
+          "finalSha256": "5107f62f171f3190018150df31e43bead7b8025174e4860e190f1c042bb4b172"
+        },
+        {
+          "sentenceId": "C-201ff9456d3434d17f0b",
+          "reason": "PHRASE",
+          "retired": "Can I impose on you for lunch?",
+          "finalSha256": "3bbd2f4cbb5454c7471338d045eaf937582522d7afd5c441db4c94889a589330"
+        },
+        {
+          "sentenceId": "C-c8758376841c73d58bb1",
+          "reason": "PHRASE",
+          "retired": "We found childcare to avoid having to impose on Grandma.",
+          "finalSha256": "56254894a49ac98ae836d7766c54f557fb544664ec6d240c8ecb9b74dad49a9f"
+        },
+        {
+          "sentenceId": "C-735363516ea50673327d",
+          "reason": "EDIT",
+          "retired": "Could I impose on you for another minute?",
+          "finalSha256": "ad29b0ebfd3163029e780ba239f1e550a52ac6c2c7985e2a3cf478e05a03e6e7"
+        },
+        {
+          "sentenceId": "C-d7235e6e28969618bb98",
+          "reason": "PHRASE",
+          "retired": "We ended the call early to avoid having to impose.",
+          "finalSha256": "03d7fec9fb705346846fe820b3767fe8e99fe7e8e5436d10588f70df64b7ec8f"
+        },
+        {
+          "sentenceId": "C-4e101fb302cd7e810387",
+          "reason": "PHRASE",
+          "retired": "They hired movers to avoid having to impose on friends.",
+          "finalSha256": "7bf4c78f93d4fdf278720fada4bfea951ecc450476e8f3226d23290ec175d7e5"
+        },
+        {
+          "sentenceId": "C-e4708af127aa405a823e",
+          "reason": "PHRASE",
+          "retired": "We should not impose on willing neighbors too often.",
+          "finalSha256": "9fdf59b28eeab91f9a86a285096c5ac442c3b0aef6594c60805aa48a6e9ebad8"
+        },
+        {
+          "sentenceId": "C-444aa3f94e3d11dfb512",
+          "reason": "PHRASE",
+          "retired": "We rarely impose on our professor for personal favors.",
+          "finalSha256": "8d09be015aa406ac1355ca2cd01e990eef8266eac94cdd6fabef3ef770e4734f"
+        },
+        {
+          "sentenceId": "C-c466230e3c9c41ca1925",
+          "reason": "PHRASE",
+          "retired": "They left before dinner so as not to impose.",
+          "finalSha256": "5107f62f171f3190018150df31e43bead7b8025174e4860e190f1c042bb4b172"
+        },
+        {
+          "sentenceId": "C-b6b9893c1565e8cd46b6",
+          "reason": "REVIEW",
+          "retired": "Friends assure me I can ask for help without fear that I impose.",
+          "finalSha256": "9af68f9b0a60060d1965ea9797bf1e5d91e0bf6adbb313880b854de45291b6fa"
+        },
+        {
+          "sentenceId": "C-61caf64fdb8ee0d307ff",
+          "reason": "REVIEW",
+          "retired": "We measure indoor heat every hour.",
+          "finalSha256": "4e795a77a656eb7cfc4ad7ebf19798df63d50b5012958b475dd479569b98efed"
+        }
+      ],
+      "pending": [],
+      "decision": "accepted"
+    },
+    {
+      "batch": "20",
+      "catalogVersion": 1,
+      "started": "2026-12-14T05:02:41Z",
+      "firstPass": "2026-12-14T05:04:22Z",
+      "sourceSha256": "b2c6e55bac1ba08f9a3eaf662d8bdbf853041afcd4436cc19e8b4c50ca390f58",
+      "outputSha256": "d3f6570df3178710c415879bf53935eb771db87435bbd5b3ed9c98cd9f9b4b50",
+      "changes": [
+        {
+          "sentenceId": "C-d1bf136135657b60ff37",
+          "reason": "CONTAINS",
+          "retired": "A swimmer set a world record yesterday.",
+          "finalSha256": "4512e95442c8a59eb08ddb65182229f46e23ee0ef5071e70e958bd670a4474b2"
+        },
+        {
+          "sentenceId": "C-227dd7cf500f61c3ea3f",
+          "reason": "EDIT",
+          "retired": "She made a personal reference to my family.",
+          "finalSha256": "b3b1d0eb953326aa790ddd70637745f614e787139f0e516ecbf24bece76ba67b"
+        },
+        {
+          "sentenceId": "C-0a81e9279b6a747b346b",
+          "reason": "EDIT",
+          "retired": "Friends understood his indirect reference to the wedding.",
+          "finalSha256": "896962903c5fdf00c2c67bbc5fe46a50b6d7493d0631c2c859a18b265678e12d"
+        },
+        {
+          "sentenceId": "C-0d2b333c4cd7b15264dc",
+          "reason": "EDIT",
+          "retired": "Some fabrics contract during washing.",
+          "finalSha256": "7c33989b2d1042637cde466913bcc01162148eb334ba58484d75cf09c9c34c41"
+        },
+        {
+          "sentenceId": "C-6e4e57806f2f34fbc526",
+          "reason": "PHRASE",
+          "retired": "Keep a written record of all expenses.",
+          "finalSha256": "46546c2b4a37a8785cce9be7781b6fbf4af689c181a670ee09b9e3e6a82dd024"
+        },
+        {
+          "sentenceId": "C-221eb69080dba4adcd39",
+          "reason": "PHRASE",
+          "retired": "Their discussion included a brief reference to safety.",
+          "finalSha256": "61681a2f8f05f35bff230ed553a330499821e472bcd83540a310fa926992ebf3"
+        },
+        {
+          "sentenceId": "C-321e7abe01f05880f559",
+          "reason": "PHRASE",
+          "retired": "Writers should read every clause in the contract.",
+          "finalSha256": "643779fdb35c60164c16673a9ab1b29afa7721e827f767de398c170133640ef7"
+        },
+        {
+          "sentenceId": "C-784e7d33e6250adad437",
+          "reason": "REVIEW",
+          "retired": "A new record fell during the marathon.",
+          "finalSha256": "b4791a1a3d0c73bbc492f0cf63ac73f1d1cda165ec3aa5e1bd00069f58c839f0"
+        },
+        {
+          "sentenceId": "C-ad9748cd93c3ed7829e3",
+          "reason": "REVIEW",
+          "retired": "Cold air can contract inside a balloon.",
+          "finalSha256": "8feb75d094e3807701cda6225df6334f4855fc117f012a3a5d4096a839180551"
+        },
+        {
+          "sentenceId": "C-3b4aa609682dfeb52d74",
+          "reason": "REVIEW",
+          "retired": "Their balloon climbed to a record altitude.",
+          "finalSha256": "7b702c5446b4fcfccfa76fa301260a3ae98f0c000e897405fa4d834387681bc3"
+        },
+        {
+          "sentenceId": "C-ed6836c4d814adf36fa4",
+          "reason": "REVIEW",
+          "retired": "Customer numbers rose to a record high.",
+          "finalSha256": "baf8625d5ee137ba030ea74d97e9f78af87fae2d12093aa6851f9114835bd69b"
+        },
+        {
+          "sentenceId": "C-c84674b338850d9f7de1",
+          "reason": "REVIEW",
+          "retired": "Summer temperatures reached a record high.",
+          "finalSha256": "da00afeb6984b0b34d4a48861e2d4fa35bea403508880d433b8aafc8757ee645"
+        }
+      ],
+      "pending": [],
+      "decision": "accepted"
+    }
+  ],
+  "openReview": {
+    "previousManifestSha256": "20cbbe02242b7f059cd06b0620d058f066ed4d79c628428b3068e262dc83ce3b",
+    "previousGroupsSha256": "acd12b3caccfeba8dca229837a297f204ff60f738eba6a1003a49af260369949",
+    "previousTestSha256": "cc6c46235d05bd1e4f0afcb1b6c8e0b1a6b2b70b4c1c3211d6e65560886eb2ef",
+    "initialCheck": "2026-12-14T05:05:11Z",
+    "completed": "2026-12-14T05:13:21Z",
+    "coverage": {
+      "train": 120,
+      "validation": 120,
+      "test": 0
+    },
+    "edits": [
+      {
+        "batch": "01",
+        "sentenceId": "C-a3eccac3d3ad75687df4"
+      },
+      {
+        "batch": "03",
+        "sentenceId": "C-fbafe177670b40e598d4"
+      },
+      {
+        "batch": "12",
+        "sentenceId": "C-75ab021fe4b7cf89b916"
+      },
+      {
+        "batch": "12",
+        "sentenceId": "C-af41188ab32b22dd5fbd"
+      },
+      {
+        "batch": "12",
+        "sentenceId": "C-94630486c0b535e38356"
+      },
+      {
+        "batch": "12",
+        "sentenceId": "C-bbcf1fac9071c12045ee"
+      },
+      {
+        "batch": "19",
+        "sentenceId": "C-61caf64fdb8ee0d307ff"
+      },
+      {
+        "batch": "20",
+        "sentenceId": "C-3b4aa609682dfeb52d74"
+      },
+      {
+        "batch": "20",
+        "sentenceId": "C-ed6836c4d814adf36fa4"
+      },
+      {
+        "batch": "20",
+        "sentenceId": "C-c84674b338850d9f7de1"
+      }
+    ]
+  }
+}

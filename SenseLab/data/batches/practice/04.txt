@@ -1,0 +1,96 @@
+@paper.material 日常材料|看它能被怎样加工或使用。|这里强调可折叠或书写的材料
+Q1.1 *Fold the paper in half.|把纸对折。
+Q1.2 I need a *sheet of paper.|我需要一张纸。
+Q1.3 The *printer ran out of paper.|打印机缺纸了。
+Q1.4 This *bag is *made of paper.|这个袋子是纸做的。
+Q1.5 Cut the paper with *scissors.|用剪刀剪纸。
+Q2.1 We wrapped the vase in brown *packing paper.|我们用棕色包装纸包住花瓶。
+Q2.2 The ink *soaked through the paper.|墨水渗透了纸张。
+Q2.3 She made a paper *crane for me.|她为我折了只纸鹤。
+Q2.4 Try drawing on *thicker paper.|试试在更厚的纸上作画。
+Q2.5 The factory recycles *waste paper.|工厂回收废纸。
+Q3.1 The ~researcher folded a paper *plane.|研究员折了架纸飞机。
+Q3.2 A ~journal cover needs strong *glossy paper.|期刊封面需要结实的光面纸。
+Q3.3 We printed the ~study on *recycled paper.|我们用再生纸打印了研究报告。
+Q3.4 The ~author bought a *roll of paper.|作者买了一卷纸。
+Q3.5 Our ~professor prefers paper *cups.|教授更喜欢纸杯。
+@paper.article 学术研究|判断上下文强调内容还是载体。|这里谈的是有学术内容的文章
+Q1.1 She published a *research paper.|她发表了一篇研究论文。
+Q1.2 I *cited his paper on *genetics.|我引用了他的遗传学论文。
+Q1.3 The *journal *accepted our paper.|期刊录用了我们的论文。
+Q1.4 He presented a paper at the *conference.|他在学术会议上宣读了论文。
+Q1.5 This paper *examines *migration.|这篇论文研究人口迁移。
+Q2.1 Three *reviewers recommended rejecting the paper.|三位审稿人建议退稿。
+Q2.2 The paper challenges an earlier *theory.|这篇论文质疑了早先的理论。
+Q2.3 Her paper has over fifty *citations.|她的论文被引用了五十多次。
+Q2.4 A flaw in the *method weakened the paper.|方法上的缺陷削弱了论文的说服力。
+Q2.5 I revised the paper after checking the *data.|核对数据后我修改了论文。
+Q3.1 His paper on ~printing won a *research prize.|他研究印刷术的论文获得科研奖。
+Q3.2 The ~ink had faded but I could read the *abstract of her paper.|墨迹淡了，但我还能读到她的论文摘要。
+Q3.3 One paper *analyzes the strength of ~cardboard.|一篇论文分析了硬纸板的强度。
+Q3.4 Before ~printing the paper we corrected the *references.|打印论文前我们更正了参考文献。
+Q3.5 Her ~handwritten paper passed peer *review.|她手写的论文通过了同行评审。
+@conduct.research 组织调查|先确定主语，再看它后面带什么。|主语组织并实施一项活动
+Q1.1 We will conduct a *survey.|我们将开展调查。
+Q1.2 Police conduct an *investigation.|警方展开调查。
+Q1.3 Students conduct simple *experiments.|学生开展简单实验。
+Q1.4 They conduct *interviews online.|他们在线进行访谈。
+Q1.5 Who will conduct the *test?|谁来进行测试？
+Q2.1 A small grant let us conduct field *research.|一笔小额资助让我们能开展实地研究。
+Q2.2 Inspectors may conduct surprise *checks.|检查员可能进行突击检查。
+Q2.3 The hospital plans to conduct clinical *trials.|医院计划开展临床试验。
+Q2.4 We chose a quiet room to conduct the *assessment.|我们选了一间安静的屋子开展评估。
+Q2.5 An outside firm will conduct the annual *audit.|外部公司将开展年度审计。
+Q3.1 We conduct *tests on ~copper wires.|我们对铜线进行测试。
+Q3.2 ~Electricity suppliers conduct regular safety *inspections.|供电商定期开展安全检查。
+Q3.3 The lab will conduct a *study of ~heat loss.|实验室将研究热量流失。
+Q3.4 ~Metal workers conduct a yearly *poll.|金属工人每年开展一次民调。
+Q3.5 Engineers conduct *experiments with ~current.|工程师用电流做实验。
+@conduct.transmit 材料物理|想想对象是否会穿过某种介质。|热量或电流通过某种材料传播
+Q1.1 Metals conduct *heat.|金属能导热。
+Q1.2 Can rubber conduct *electricity?|橡胶能导电吗？
+Q1.3 Copper wires conduct *current.|铜线传导电流。
+Q1.4 Wet hands conduct *electricity easily.|湿手容易导电。
+Q1.5 Glass can conduct *heat slowly.|玻璃传热较慢。
+Q2.1 Some plastics hardly conduct *heat at all.|一些塑料几乎不导热。
+Q2.2 Adding salt helps water conduct *electricity.|加盐有助于水导电。
+Q2.3 Silver can conduct *current with little resistance.|银传导电流时电阻很小。
+Q2.4 The base must conduct *heat evenly.|锅底必须均匀导热。
+Q2.5 A broken wire cannot conduct *current across the gap.|断线无法让电流通过缺口。
+Q3.1 ~Experiments show that graphite can conduct *electricity.|实验表明石墨能导电。
+Q3.2 In our ~test both rods conduct *heat equally well.|测试中两根棒的导热效果相同。
+Q3.3 The ~research team found that these films conduct *current.|研究小组发现这些薄膜能传导电流。
+Q3.4 During the ~trial the tiles failed to conduct enough *heat.|试验中瓷砖传导的热量不足。
+Q3.5 A ~survey found few pupils knew that pencil leads can conduct *electricity.|调查发现很少有学生知道铅笔芯能导电。
+@acknowledge.admit 承认事实|留意动作的对象和说话者的态度。|说话者认可一个事实或自身过失
+Q1.1 I acknowledge my *mistake.|我承认错误。
+Q1.2 They refuse to acknowledge *defeat.|他们拒绝认输。
+Q1.3 We acknowledge the *problem.|我们承认问题存在。
+Q1.4 You must acknowledge your *limits.|你得承认自己的局限。
+Q1.5 Both sides acknowledge the *risk.|双方都承认有风险。
+Q2.1 It took courage to acknowledge his *failure.|承认失败需要勇气。
+Q2.2 Critics now acknowledge that the plan *worked.|批评者如今承认计划奏效了。
+Q2.3 Few managers acknowledge their own *bias.|很少有经理承认自己的偏见。
+Q2.4 The report does acknowledge a *gap in funding.|报告确实承认存在资金缺口。
+Q2.5 We should acknowledge how little we *know.|我们应当承认自己所知甚少。
+Q3.1 In a ~letter they acknowledge the *error.|他们在信中承认了错误。
+Q3.2 The ~email forced him to acknowledge his *guilt.|那封电邮迫使他认罪。
+Q3.3 We acknowledge that the ~parcel arrived *late.|我们承认包裹迟到了。
+Q3.4 After reading the ~message I must acknowledge my *fault.|看完消息我必须承认自己的过错。
+Q3.5 They acknowledge *responsibility for the lost ~documents.|他们承认对文件遗失负有责任。
+@acknowledge.confirm 通信回执|检查后面有没有表明收件过程的词。|收件方需要告知对方东西已经送达
+Q1.1 Please acknowledge *receipt of my letter.|请确认收到我的信。
+Q1.2 We acknowledge *delivery of the goods.|我们确认货物已送达。
+Q1.3 Kindly acknowledge *receipt by email.|请用电邮确认收件。
+Q1.4 The office will acknowledge each *application by *return *mail.|办公室会逐一回信确认收到申请。
+Q1.5 Please acknowledge this *message on *arrival.|收到此消息请回复确认。
+Q2.1 Allow two days for us to acknowledge *receipt.|请给我们两天时间确认收件。
+Q2.2 A clerk must acknowledge every *shipment in *writing.|职员必须书面确认每批货物已收到。
+Q2.3 The portal will acknowledge your *submission *automatically.|网站会自动确认收到提交的材料。
+Q2.4 We cannot acknowledge *receipt until the files arrive.|文件到达后我们才能确认收件。
+Q2.5 A quick reply will acknowledge *delivery of the forms.|简短回复即可确认表格已送达。
+Q3.1 Please acknowledge *receipt of our ~apology.|请确认收到我们的道歉信。
+Q3.2 The editor will acknowledge the ~correction by sending a *receipt.|编辑会发送回执确认收到更正稿。
+Q3.3 Even if you spot an ~error, acknowledge *delivery first.|即使发现错误，也请先确认收货。
+Q3.4 Click to acknowledge *receipt of the ~complaint.|点击确认收到投诉。
+Q3.5 The team will acknowledge each ~fault report with an *automated *reply.|团队将自动回复，确认收到每份故障报告。

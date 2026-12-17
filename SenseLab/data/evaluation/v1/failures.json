@@ -1,0 +1,2248 @@
+[
+  {
+    "wordId": "position",
+    "predicted": null,
+    "gold": "position.place",
+    "first": "position.place",
+    "sentenceId": "C-020dfe2ac85266c3fdd1",
+    "reason": "low-margin",
+    "gap": 0.86843176436,
+    "cues": [],
+    "sentence": "Estimate the sun's position at noon."
+  },
+  {
+    "wordId": "plant",
+    "predicted": null,
+    "gold": "plant.factory",
+    "first": "plant.living",
+    "sentenceId": "C-0344a5c41e6788154754",
+    "reason": "low-margin",
+    "gap": 0.806162248578,
+    "cues": [],
+    "sentence": "A solar plant opened beyond the hills."
+  },
+  {
+    "wordId": "account",
+    "predicted": "account.report",
+    "gold": "account.banking",
+    "first": "account.banking",
+    "sentenceId": "C-0ac22d569e9b11876e34",
+    "reason": null,
+    "gap": -1.589182975041,
+    "cues": [
+      {
+        "word": "an",
+        "index": 6,
+        "delta": -2.311180477704
+      },
+      {
+        "word": "investigators",
+        "index": 1,
+        "delta": -0.606284094518
+      }
+    ],
+    "sentence": "Fraud investigators traced the money to an overseas account."
+  },
+  {
+    "wordId": "establish",
+    "predicted": null,
+    "gold": "establish.verify",
+    "first": "establish.found",
+    "sentenceId": "C-0d04bd7219c3ded16dbf",
+    "reason": "low-margin",
+    "gap": 0.269220475727,
+    "cues": [],
+    "sentence": "Old photographs helped establish when construction began."
+  },
+  {
+    "wordId": "right",
+    "predicted": null,
+    "gold": "right.correct",
+    "first": "right.correct",
+    "sentenceId": "C-0fec32f944fefddaca4e",
+    "reason": "no-match",
+    "gap": 0,
+    "cues": [],
+    "sentence": "What makes you think she is right?"
+  },
+  {
+    "wordId": "constitute",
+    "predicted": null,
+    "gold": "constitute.form",
+    "first": "constitute.form",
+    "sentenceId": "C-11bd468dba8af71ba640",
+    "reason": "low-margin",
+    "gap": -0.234587781647,
+    "cues": [],
+    "sentence": "Young graduates constitute a third of recruits."
+  },
+  {
+    "wordId": "acquire",
+    "predicted": "acquire.purchase",
+    "gold": "acquire.learn",
+    "first": "acquire.learn",
+    "sentenceId": "C-144fa1b941162bf575cb",
+    "reason": null,
+    "gap": -2.046053411828,
+    "cues": [
+      {
+        "word": "a",
+        "index": 4,
+        "delta": -3.638581014342
+      }
+    ],
+    "sentence": "Drumming helped us acquire a steady rhythm."
+  },
+  {
+    "wordId": "capital",
+    "predicted": null,
+    "gold": "capital.funds",
+    "first": "capital.city",
+    "sentenceId": "C-15574da285fe032068da",
+    "reason": "low-margin",
+    "gap": -0.05715841384,
+    "cues": [],
+    "sentence": "Investors put fresh capital into the business."
+  },
+  {
+    "wordId": "break",
+    "predicted": null,
+    "gold": "break.rest",
+    "first": "break.damage",
+    "sentenceId": "C-157bc9c754ea515ffa74",
+    "reason": "low-margin",
+    "gap": 0.27229612149,
+    "cues": [],
+    "sentence": "Questions can wait until the break ends."
+  },
+  {
+    "wordId": "reflect",
+    "predicted": "reflect.show",
+    "gold": "reflect.return",
+    "first": "reflect.return",
+    "sentenceId": "C-15ccb1f9507c037827c8",
+    "reason": null,
+    "gap": -0.704708002961,
+    "cues": [
+      {
+        "word": "music",
+        "index": 2,
+        "delta": -0.704708002961
+      }
+    ],
+    "sentence": "Ceilings reflect music back toward listeners."
+  },
+  {
+    "wordId": "draw",
+    "predicted": "draw.sketch",
+    "gold": "draw.attract",
+    "first": "draw.sketch",
+    "sentenceId": "C-17100bc9be4382ad2189",
+    "reason": null,
+    "gap": 3.197743095032,
+    "cues": [
+      {
+        "word": "a",
+        "index": 4,
+        "delta": 2.954273560307
+      },
+      {
+        "word": "can",
+        "index": 2,
+        "delta": 1.296045483704
+      }
+    ],
+    "sentence": "Exclusive interviews can draw a wider audience."
+  },
+  {
+    "wordId": "measure",
+    "predicted": "measure.action",
+    "gold": "measure.quantify",
+    "first": "measure.quantify",
+    "sentenceId": "C-17842b65b6b61b07abfd",
+    "reason": null,
+    "gap": -1.423623420333,
+    "cues": [
+      {
+        "word": "a",
+        "index": 5,
+        "delta": -1.423623420333
+      }
+    ],
+    "sentence": "Surveys measure student satisfaction on a numerical scale."
+  },
+  {
+    "wordId": "deliver",
+    "predicted": null,
+    "gold": "deliver.bring",
+    "first": "deliver.bring",
+    "sentenceId": "C-181c91c5b0dc07ef32b3",
+    "reason": "low-margin",
+    "gap": 0.803950751839,
+    "cues": [],
+    "sentence": "Suppliers deliver paper to our office."
+  },
+  {
+    "wordId": "appreciate",
+    "predicted": null,
+    "gold": "appreciate.value",
+    "first": "appreciate.value",
+    "sentenceId": "C-194fbbc6883ef4b1d5d9",
+    "reason": "low-margin",
+    "gap": -0.37575693682,
+    "cues": [],
+    "sentence": "Sunrise is easier to appreciate from the hill."
+  },
+  {
+    "wordId": "acknowledge",
+    "predicted": "acknowledge.confirm",
+    "gold": "acknowledge.admit",
+    "first": "acknowledge.admit",
+    "sentenceId": "C-1986ace7f24d6cdf1e3d",
+    "reason": null,
+    "gap": -0.829180164988,
+    "cues": [
+      {
+        "word": "Editors",
+        "index": 0,
+        "delta": -2.145104363996
+      },
+      {
+        "word": "letter",
+        "index": 4,
+        "delta": -0.66708707389
+      }
+    ],
+    "sentence": "Editors acknowledge that the letter was misleading."
+  },
+  {
+    "wordId": "exercise",
+    "predicted": null,
+    "gold": "exercise.use",
+    "first": "exercise.activity",
+    "sentenceId": "C-1f4e2791a4adab8cf7ce",
+    "reason": "low-margin",
+    "gap": -0.078294786645,
+    "cues": [],
+    "sentence": "Managers exercise authority over daily operations."
+  },
+  {
+    "wordId": "charge",
+    "predicted": null,
+    "gold": "charge.fee",
+    "first": "charge.fee",
+    "sentenceId": "C-21d3aee9d63a8a332587",
+    "reason": "low-margin",
+    "gap": 0.192006071706,
+    "cues": [],
+    "sentence": "Organizers charge admission at the gate."
+  },
+  {
+    "wordId": "maintain",
+    "predicted": null,
+    "gold": "maintain.assert",
+    "first": "maintain.keep",
+    "sentenceId": "C-22a7fb7c4d8065ac7a48",
+    "reason": "low-margin",
+    "gap": -0.689486685373,
+    "cues": [],
+    "sentence": "Executives maintain they followed the rules."
+  },
+  {
+    "wordId": "interpret",
+    "predicted": null,
+    "gold": "interpret.explain",
+    "first": "interpret.explain",
+    "sentenceId": "C-2439f13bb27d4d5d6dbc",
+    "reason": "no-match",
+    "gap": 0,
+    "cues": [],
+    "sentence": "Survey teams interpret responses using clear criteria."
+  },
+  {
+    "wordId": "position",
+    "predicted": null,
+    "gold": "position.stance",
+    "first": "position.place",
+    "sentenceId": "C-2c222c55bdb99fadb967",
+    "reason": "low-margin",
+    "gap": -0.494364625494,
+    "cues": [],
+    "sentence": "She expressed her position during class discussions."
+  },
+  {
+    "wordId": "subject",
+    "predicted": null,
+    "gold": "subject.discipline",
+    "first": "subject.discipline",
+    "sentenceId": "C-2f92c78d5cf5cdfb2165",
+    "reason": "low-margin",
+    "gap": 0.235756285043,
+    "cues": [],
+    "sentence": "Students may select one additional subject."
+  },
+  {
+    "wordId": "observe",
+    "predicted": null,
+    "gold": "observe.watch",
+    "first": "observe.watch",
+    "sentenceId": "C-2fa70608c1711a840711",
+    "reason": "low-margin",
+    "gap": -0.252047651328,
+    "cues": [],
+    "sentence": "Clouds made it difficult to observe Mars."
+  },
+  {
+    "wordId": "claim",
+    "predicted": "claim.request",
+    "gold": "claim.assert",
+    "first": "claim.assert",
+    "sentenceId": "C-30791178b26e568c7527",
+    "reason": null,
+    "gap": -1.744239027122,
+    "cues": [
+      {
+        "word": "a",
+        "index": 3,
+        "delta": -1.744239027122
+      }
+    ],
+    "sentence": "Local guides claim a king lived here."
+  },
+  {
+    "wordId": "field",
+    "predicted": null,
+    "gold": "field.land",
+    "first": "field.land",
+    "sentenceId": "C-32061eaef31b9f8b7773",
+    "reason": "low-margin",
+    "gap": 0.42853622901,
+    "cues": [],
+    "sentence": "One field produced enough flour for winter."
+  },
+  {
+    "wordId": "plant",
+    "predicted": null,
+    "gold": "plant.living",
+    "first": "plant.living",
+    "sentenceId": "C-3474ea2ff2b591c193ad",
+    "reason": "low-margin",
+    "gap": 0.355339990785,
+    "cues": [],
+    "sentence": "Our tomato plant has tiny yellow flowers."
+  },
+  {
+    "wordId": "cover",
+    "predicted": null,
+    "gold": "cover.place",
+    "first": "cover.place",
+    "sentenceId": "C-377f785108ba6120e5ec",
+    "reason": "low-margin",
+    "gap": -0.625124429744,
+    "cues": [],
+    "sentence": "Leaves will soon cover that fence."
+  },
+  {
+    "wordId": "figure",
+    "predicted": null,
+    "gold": "figure.number",
+    "first": "figure.number",
+    "sentenceId": "C-37a151a6bc006ab440b1",
+    "reason": "low-margin",
+    "gap": -0.893169087072,
+    "cues": [],
+    "sentence": "What does that fee figure include?"
+  },
+  {
+    "wordId": "engage",
+    "predicted": null,
+    "gold": "engage.involve",
+    "first": "engage.involve",
+    "sentenceId": "C-3ccc2955e4290f1552af",
+    "reason": "low-margin",
+    "gap": -0.190046288902,
+    "cues": [],
+    "sentence": "Actors engage the audience through direct questions."
+  },
+  {
+    "wordId": "balance",
+    "predicted": null,
+    "gold": "balance.steady",
+    "first": "balance.steady",
+    "sentenceId": "C-43f6cfc0e770052a4b83",
+    "reason": "low-margin",
+    "gap": 0.17972474908,
+    "cues": [],
+    "sentence": "Can you maintain your balance while turning?"
+  },
+  {
+    "wordId": "account",
+    "predicted": "account.report",
+    "gold": "account.banking",
+    "first": "account.banking",
+    "sentenceId": "C-4437d0168bf33c7f6585",
+    "reason": null,
+    "gap": -1.156625052606,
+    "cues": [
+      {
+        "word": "disputed",
+        "index": 3,
+        "delta": -1.011749202626
+      },
+      {
+        "word": "a",
+        "index": 4,
+        "delta": -0.200818986409
+      }
+    ],
+    "sentence": "The account owner disputed a card transaction."
+  },
+  {
+    "wordId": "plant",
+    "predicted": null,
+    "gold": "plant.factory",
+    "first": "plant.living",
+    "sentenceId": "C-44d0d94b30cdb02ee04c",
+    "reason": "low-margin",
+    "gap": -0.277182567959,
+    "cues": [],
+    "sentence": "The old plant burned coal for electricity."
+  },
+  {
+    "wordId": "appreciate",
+    "predicted": "appreciate.value",
+    "gold": "appreciate.realize",
+    "first": "appreciate.value",
+    "sentenceId": "C-453d1c882c4746922a87",
+    "reason": null,
+    "gap": 1.778792077346,
+    "cues": [
+      {
+        "word": "the",
+        "index": 2,
+        "delta": 0.851642262419
+      },
+      {
+        "word": "of",
+        "index": 4,
+        "delta": 0.660988262415
+      }
+    ],
+    "sentence": "Engineers appreciate the limits of the design."
+  },
+  {
+    "wordId": "observe",
+    "predicted": null,
+    "gold": "observe.watch",
+    "first": "observe.watch",
+    "sentenceId": "C-4567ecba08cd5bbd184b",
+    "reason": "low-margin",
+    "gap": 0.070205036962,
+    "cues": [],
+    "sentence": "Students observe the moon each evening."
+  },
+  {
+    "wordId": "capital",
+    "predicted": null,
+    "gold": "capital.funds",
+    "first": "capital.city",
+    "sentenceId": "C-45916c7633497771ce85",
+    "reason": "low-margin",
+    "gap": 0.348306694268,
+    "cues": [],
+    "sentence": "The company raised equity capital abroad."
+  },
+  {
+    "wordId": "plant",
+    "predicted": null,
+    "gold": "plant.living",
+    "first": "plant.living",
+    "sentenceId": "C-46431abad1764e04cdee",
+    "reason": "no-match",
+    "gap": 0,
+    "cues": [],
+    "sentence": "This herb plant smells like lemon."
+  },
+  {
+    "wordId": "cover",
+    "predicted": null,
+    "gold": "cover.place",
+    "first": "cover.place",
+    "sentenceId": "C-4692f5c55070f5571053",
+    "reason": "low-margin",
+    "gap": 0.512708572079,
+    "cues": [],
+    "sentence": "Roots spread to cover bare ground."
+  },
+  {
+    "wordId": "yield",
+    "predicted": null,
+    "gold": "yield.produce",
+    "first": "yield.produce",
+    "sentenceId": "C-46c05fe1e3a1333fecfd",
+    "reason": "low-margin",
+    "gap": 0.045838522872,
+    "cues": [],
+    "sentence": "Negotiations may yield an agreement soon."
+  },
+  {
+    "wordId": "bank",
+    "predicted": "bank.shore",
+    "gold": "bank.finance",
+    "first": "bank.finance",
+    "sentenceId": "C-49a6bc89d1f22ae95e60",
+    "reason": null,
+    "gap": -1.44672759339,
+    "cues": [
+      {
+        "word": "the",
+        "index": 6,
+        "delta": -0.717152536696
+      },
+      {
+        "word": "with",
+        "index": 5,
+        "delta": -0.652469600799
+      }
+    ],
+    "sentence": "We opened a business account with the bank."
+  },
+  {
+    "wordId": "measure",
+    "predicted": null,
+    "gold": "measure.quantify",
+    "first": "measure.quantify",
+    "sentenceId": "C-4bfd7aca840e1925cf6d",
+    "reason": "no-match",
+    "gap": 0,
+    "cues": [],
+    "sentence": "Analysts measure productivity by counting completed tasks."
+  },
+  {
+    "wordId": "maintain",
+    "predicted": null,
+    "gold": "maintain.keep",
+    "first": "maintain.keep",
+    "sentenceId": "C-4dd29de2c30c30b4abd6",
+    "reason": "no-match",
+    "gap": 0,
+    "cues": [],
+    "sentence": "Visits maintain strong links between communities."
+  },
+  {
+    "wordId": "match",
+    "predicted": null,
+    "gold": "match.game",
+    "first": "match.game",
+    "sentenceId": "C-4e39193d86aa9ced40ea",
+    "reason": "low-margin",
+    "gap": 0.855663068519,
+    "cues": [],
+    "sentence": "Commentators discussed the match at halftime."
+  },
+  {
+    "wordId": "course",
+    "predicted": null,
+    "gold": "course.class",
+    "first": "course.class",
+    "sentenceId": "C-4e7b03ea5496e72f3a8f",
+    "reason": "low-margin",
+    "gap": 0.181683179584,
+    "cues": [],
+    "sentence": "Students follow the course from home."
+  },
+  {
+    "wordId": "course",
+    "predicted": "course.progress",
+    "gold": "course.class",
+    "first": "course.class",
+    "sentenceId": "C-4e9e45366dbbb728d33b",
+    "reason": null,
+    "gap": -1.265325606235,
+    "cues": [
+      {
+        "word": "the",
+        "index": 5,
+        "delta": -1.731683421739
+      },
+      {
+        "word": "questions",
+        "index": 3,
+        "delta": -0.571540048465
+      }
+    ],
+    "sentence": "A tutor answers questions throughout the course."
+  },
+  {
+    "wordId": "account",
+    "predicted": null,
+    "gold": "account.banking",
+    "first": "account.banking",
+    "sentenceId": "C-50ce030a6d767dc9e3bc",
+    "reason": "low-margin",
+    "gap": -0.058012763939,
+    "cues": [],
+    "sentence": "Nobody could explain the missing account funds."
+  },
+  {
+    "wordId": "approach",
+    "predicted": null,
+    "gold": "approach.method",
+    "first": "approach.method",
+    "sentenceId": "C-51456d274bcc9d737d4f",
+    "reason": "no-match",
+    "gap": 0,
+    "cues": [],
+    "sentence": "Which marketing approach works best?"
+  },
+  {
+    "wordId": "hold",
+    "predicted": "hold.grip",
+    "gold": "hold.organize",
+    "first": "hold.grip",
+    "sentenceId": "C-537485c3f6836b42aba3",
+    "reason": null,
+    "gap": 2.415577338476,
+    "cues": [
+      {
+        "word": "often",
+        "index": 1,
+        "delta": 2.306400957906
+      },
+      {
+        "word": "in",
+        "index": 4,
+        "delta": 0.10917638057
+      }
+    ],
+    "sentence": "Schools often hold races in April."
+  },
+  {
+    "wordId": "charge",
+    "predicted": "charge.battery",
+    "gold": "charge.fee",
+    "first": "charge.fee",
+    "sentenceId": "C-5525aacb9251566e15f6",
+    "reason": null,
+    "gap": -3.592183562214,
+    "cues": [
+      {
+        "word": "to",
+        "index": 3,
+        "delta": -2.38527680884
+      },
+      {
+        "word": "garden",
+        "index": 6,
+        "delta": -0.680528716601
+      }
+    ],
+    "sentence": "They charge visitors to enter the garden."
+  },
+  {
+    "wordId": "paper",
+    "predicted": null,
+    "gold": "paper.article",
+    "first": "paper.material",
+    "sentenceId": "C-5676bc6c23b1e477a0a1",
+    "reason": "low-margin",
+    "gap": -0.539513612927,
+    "cues": [],
+    "sentence": "An earlier paper lists two coauthors."
+  },
+  {
+    "wordId": "right",
+    "predicted": null,
+    "gold": "right.correct",
+    "first": "right.correct",
+    "sentenceId": "C-59a17c0e889c801b6368",
+    "reason": "no-match",
+    "gap": 0,
+    "cues": [],
+    "sentence": "Both speakers believed they were right."
+  },
+  {
+    "wordId": "balance",
+    "predicted": null,
+    "gold": "balance.steady",
+    "first": "balance.steady",
+    "sentenceId": "C-5a4712d7991135afe9d3",
+    "reason": "no-match",
+    "gap": 0,
+    "cues": [],
+    "sentence": "Slow cycling requires excellent balance."
+  },
+  {
+    "wordId": "interest",
+    "predicted": null,
+    "gold": "interest.money",
+    "first": "interest.hobby",
+    "sentenceId": "C-5f5e55618de8509850b9",
+    "reason": "low-margin",
+    "gap": 0.856476939779,
+    "cues": [],
+    "sentence": "Owners negotiated a reduction in loan interest."
+  },
+  {
+    "wordId": "assume",
+    "predicted": null,
+    "gold": "assume.suppose",
+    "first": "assume.suppose",
+    "sentenceId": "C-5fe84ed050abf72a4f86",
+    "reason": "low-margin",
+    "gap": -0.031934869889,
+    "cues": [],
+    "sentence": "Lawyers assume the signature is genuine."
+  },
+  {
+    "wordId": "plant",
+    "predicted": "plant.factory",
+    "gold": "plant.living",
+    "first": "plant.living",
+    "sentenceId": "C-60911d93b11b0c19b53b",
+    "reason": null,
+    "gap": -1.46273678676,
+    "cues": [
+      {
+        "word": "that",
+        "index": 1,
+        "delta": -0.73136839338
+      },
+      {
+        "word": "before",
+        "index": 4,
+        "delta": -0.73136839338
+      }
+    ],
+    "sentence": "Bring that plant indoors before frost."
+  },
+  {
+    "wordId": "concern",
+    "predicted": "concern.worry",
+    "gold": "concern.involve",
+    "first": "concern.worry",
+    "sentenceId": "C-62fda25473114db4bf68",
+    "reason": null,
+    "gap": 2.064403664315,
+    "cues": [
+      {
+        "word": "a",
+        "index": 4,
+        "delta": 2.064403664315
+      }
+    ],
+    "sentence": "Those anxious messages concern a train delay."
+  },
+  {
+    "wordId": "draw",
+    "predicted": null,
+    "gold": "draw.attract",
+    "first": "draw.sketch",
+    "sentenceId": "C-635c47ae6470a0522dad",
+    "reason": "no-match",
+    "gap": 0,
+    "cues": [],
+    "sentence": "Podcasts draw listeners through personal stories."
+  },
+  {
+    "wordId": "record",
+    "predicted": "record.entry",
+    "gold": "record.best",
+    "first": "record.entry",
+    "sentenceId": "C-63bc977bf755e63142df",
+    "reason": null,
+    "gap": 1.939734528451,
+    "cues": [
+      {
+        "word": "a",
+        "index": 2,
+        "delta": 1.546605519968
+      },
+      {
+        "word": "Attendance",
+        "index": 0,
+        "delta": 0.661730984327
+      }
+    ],
+    "sentence": "Attendance reached a record at the stadium."
+  },
+  {
+    "wordId": "sustain",
+    "predicted": "sustain.suffer",
+    "gold": "sustain.continue",
+    "first": "sustain.continue",
+    "sentenceId": "C-64a6a16593e40155b25a",
+    "reason": null,
+    "gap": -1.163397755241,
+    "cues": [
+      {
+        "word": "dry",
+        "index": 4,
+        "delta": -0.658109323819
+      },
+      {
+        "word": "in",
+        "index": 3,
+        "delta": -0.505288431422
+      }
+    ],
+    "sentence": "Rivers sustain life in dry regions."
+  },
+  {
+    "wordId": "field",
+    "predicted": null,
+    "gold": "field.discipline",
+    "first": "field.land",
+    "sentenceId": "C-67854a32e968c5abcdb3",
+    "reason": "low-margin",
+    "gap": -0.183772949063,
+    "cues": [],
+    "sentence": "She entered the field of education."
+  },
+  {
+    "wordId": "sustain",
+    "predicted": "sustain.suffer",
+    "gold": "sustain.continue",
+    "first": "sustain.continue",
+    "sentenceId": "C-69e11c35d424d4ee267a",
+    "reason": null,
+    "gap": -0.958460861704,
+    "cues": [
+      {
+        "word": "large",
+        "index": 3,
+        "delta": -1.316218647638
+      }
+    ],
+    "sentence": "Wetlands sustain a large bird population."
+  },
+  {
+    "wordId": "balance",
+    "predicted": "balance.steady",
+    "gold": "balance.funds",
+    "first": "balance.steady",
+    "sentenceId": "C-6d1c77fa250fcf18e22a",
+    "reason": null,
+    "gap": 1.394168853274,
+    "cues": [
+      {
+        "word": "her",
+        "index": 6,
+        "delta": 2.16930391622
+      },
+      {
+        "word": "after",
+        "index": 4,
+        "delta": 0.04493118727
+      }
+    ],
+    "sentence": "She refreshed the page after checking her balance."
+  },
+  {
+    "wordId": "record",
+    "predicted": null,
+    "gold": "record.entry",
+    "first": "record.entry",
+    "sentenceId": "C-6e4e57806f2f34fbc526",
+    "reason": "low-margin",
+    "gap": 0.248384126943,
+    "cues": [],
+    "sentence": "A detailed expense record helps during tax season."
+  },
+  {
+    "wordId": "right",
+    "predicted": null,
+    "gold": "right.direction",
+    "first": "right.correct",
+    "sentenceId": "C-70ebd2484ae58d072f94",
+    "reason": "low-margin",
+    "gap": -0.801211581116,
+    "cues": [],
+    "sentence": "Write your name in the right margin."
+  },
+  {
+    "wordId": "course",
+    "predicted": null,
+    "gold": "course.class",
+    "first": "course.class",
+    "sentenceId": "C-7286e1e2f05ccb86958c",
+    "reason": "low-margin",
+    "gap": 0.243214264188,
+    "cues": [],
+    "sentence": "We upload course materials every Monday."
+  },
+  {
+    "wordId": "train",
+    "predicted": null,
+    "gold": "train.rail",
+    "first": "train.rail",
+    "sentenceId": "C-76c9a07acf9c78f710c4",
+    "reason": "low-margin",
+    "gap": -0.663949581717,
+    "cues": [],
+    "sentence": "Bad weather delayed our morning train."
+  },
+  {
+    "wordId": "issue",
+    "predicted": null,
+    "gold": "issue.topic",
+    "first": "issue.topic",
+    "sentenceId": "C-77180b225d575f8fa950",
+    "reason": "low-margin",
+    "gap": -0.151747976765,
+    "cues": [],
+    "sentence": "Candidates differed sharply on this health issue."
+  },
+  {
+    "wordId": "observe",
+    "predicted": null,
+    "gold": "observe.obey",
+    "first": "observe.watch",
+    "sentenceId": "C-78a03d4a07ba5b42ef12",
+    "reason": "low-margin",
+    "gap": 0.083603316638,
+    "cues": [],
+    "sentence": "We ask visitors to observe borrowing limits."
+  },
+  {
+    "wordId": "break",
+    "predicted": null,
+    "gold": "break.rest",
+    "first": "break.damage",
+    "sentenceId": "C-78b3119a31c2547f71b1",
+    "reason": "low-margin",
+    "gap": 0.328808331753,
+    "cues": [],
+    "sentence": "Students welcomed the unexpected break from grammar."
+  },
+  {
+    "wordId": "issue",
+    "predicted": null,
+    "gold": "issue.edition",
+    "first": "issue.topic",
+    "sentenceId": "C-7ab884448651f5ef872d",
+    "reason": "low-margin",
+    "gap": 0.031560948881,
+    "cues": [],
+    "sentence": "I bought the latest issue at a kiosk."
+  },
+  {
+    "wordId": "term",
+    "predicted": null,
+    "gold": "term.semester",
+    "first": "term.semester",
+    "sentenceId": "C-7b4b4402297ffc4e1291",
+    "reason": "low-margin",
+    "gap": 0.026546771134,
+    "cues": [],
+    "sentence": "Students receive a calendar each term."
+  },
+  {
+    "wordId": "course",
+    "predicted": null,
+    "gold": "course.progress",
+    "first": "course.class",
+    "sentenceId": "C-7c6737b135d463c8c65f",
+    "reason": "low-margin",
+    "gap": 0.275119434712,
+    "cues": [],
+    "sentence": "The match took an unexpected course."
+  },
+  {
+    "wordId": "draw",
+    "predicted": null,
+    "gold": "draw.attract",
+    "first": "draw.sketch",
+    "sentenceId": "C-7e1d8f95922acd50a898",
+    "reason": "low-margin",
+    "gap": -0.280643925321,
+    "cues": [],
+    "sentence": "Interesting pictures draw viewers to our channel."
+  },
+  {
+    "wordId": "subject",
+    "predicted": "subject.discipline",
+    "gold": "subject.participant",
+    "first": "subject.discipline",
+    "sentenceId": "C-7f85f7fc6f1d35685856",
+    "reason": null,
+    "gap": 1.182956755808,
+    "cues": [
+      {
+        "word": "as",
+        "index": 4,
+        "delta": 0.744259626769
+      },
+      {
+        "word": "a",
+        "index": 2,
+        "delta": 0.38758468283
+      }
+    ],
+    "sentence": "We recruited a volunteer as our first subject."
+  },
+  {
+    "wordId": "conduct",
+    "predicted": null,
+    "gold": "conduct.research",
+    "first": "conduct.research",
+    "sentenceId": "C-80a1610d0a66bb98a58e",
+    "reason": "no-match",
+    "gap": 0,
+    "cues": [],
+    "sentence": "Schools conduct regular language assessments."
+  },
+  {
+    "wordId": "reflect",
+    "predicted": "reflect.return",
+    "gold": "reflect.show",
+    "first": "reflect.return",
+    "sentenceId": "C-80b4b3ca84b8083fc51a",
+    "reason": null,
+    "gap": 2.96104980635,
+    "cues": [
+      {
+        "word": "the",
+        "index": 3,
+        "delta": 1.873998340083
+      },
+      {
+        "word": "of",
+        "index": 5,
+        "delta": 1.087051466267
+      }
+    ],
+    "sentence": "Local wages reflect the cost of living."
+  },
+  {
+    "wordId": "term",
+    "predicted": null,
+    "gold": "term.semester",
+    "first": "term.semester",
+    "sentenceId": "C-811d02663ea1d954f41d",
+    "reason": "no-match",
+    "gap": 0,
+    "cues": [],
+    "sentence": "How many weeks remain this term?"
+  },
+  {
+    "wordId": "plant",
+    "predicted": "plant.factory",
+    "gold": "plant.living",
+    "first": "plant.living",
+    "sentenceId": "C-8486e81aa841108c4301",
+    "reason": null,
+    "gap": -1.217589906474,
+    "cues": [
+      {
+        "word": "to",
+        "index": 3,
+        "delta": -1.647659125255
+      },
+      {
+        "word": "the",
+        "index": 5,
+        "delta": -1.027418715504
+      }
+    ],
+    "sentence": "Pinch the leaves to keep the plant bushy."
+  },
+  {
+    "wordId": "change",
+    "predicted": null,
+    "gold": "change.shift",
+    "first": "change.shift",
+    "sentenceId": "C-86c9d1a8a125cfbfdcfd",
+    "reason": "low-margin",
+    "gap": 0.173678717915,
+    "cues": [],
+    "sentence": "The new bridge brought lasting change."
+  },
+  {
+    "wordId": "range",
+    "predicted": null,
+    "gold": "range.reach",
+    "first": "range.variety",
+    "sentenceId": "C-872ea47555a5503cf5f7",
+    "reason": "low-margin",
+    "gap": 0.324483502871,
+    "cues": [],
+    "sentence": "Two antennas increased our broadcast range."
+  },
+  {
+    "wordId": "range",
+    "predicted": null,
+    "gold": "range.reach",
+    "first": "range.variety",
+    "sentenceId": "C-879284937614cbb14a8c",
+    "reason": "low-margin",
+    "gap": -0.138736351206,
+    "cues": [],
+    "sentence": "Signals faded near the edge of transmission range."
+  },
+  {
+    "wordId": "paper",
+    "predicted": null,
+    "gold": "paper.article",
+    "first": "paper.material",
+    "sentenceId": "C-8858e4123fba1c28a625",
+    "reason": "low-margin",
+    "gap": -0.542451750163,
+    "cues": [],
+    "sentence": "His name appears last on our paper."
+  },
+  {
+    "wordId": "bank",
+    "predicted": null,
+    "gold": "bank.shore",
+    "first": "bank.finance",
+    "sentenceId": "C-89935e3501e21379f59b",
+    "reason": "low-margin",
+    "gap": -0.631487441584,
+    "cues": [],
+    "sentence": "An otter slipped from the bank into water."
+  },
+  {
+    "wordId": "maintain",
+    "predicted": null,
+    "gold": "maintain.keep",
+    "first": "maintain.keep",
+    "sentenceId": "C-8cb45a0e9c078b7b5253",
+    "reason": "low-margin",
+    "gap": -0.038899119231,
+    "cues": [],
+    "sentence": "Graduates maintain contact with former teachers."
+  },
+  {
+    "wordId": "record",
+    "predicted": "record.entry",
+    "gold": "record.best",
+    "first": "record.entry",
+    "sentenceId": "C-8d2ecdd7c4c6e4b1a189",
+    "reason": null,
+    "gap": 4.273735817678,
+    "cues": [
+      {
+        "word": "of",
+        "index": 6,
+        "delta": 2.676634004869
+      },
+      {
+        "word": "a",
+        "index": 3,
+        "delta": 1.546605519968
+      }
+    ],
+    "sentence": "The museum welcomed a record number of visitors."
+  },
+  {
+    "wordId": "cover",
+    "predicted": null,
+    "gold": "cover.place",
+    "first": "cover.place",
+    "sentenceId": "C-8d5ea31f3edf16b95ec0",
+    "reason": "low-margin",
+    "gap": 0.549390176044,
+    "cues": [],
+    "sentence": "Cover the seeds lightly with soil."
+  },
+  {
+    "wordId": "hold",
+    "predicted": "hold.organize",
+    "gold": "hold.grip",
+    "first": "hold.grip",
+    "sentenceId": "C-90ccb77fbd90c1ef2a15",
+    "reason": null,
+    "gap": -1.188560887184,
+    "cues": [
+      {
+        "word": "a",
+        "index": 3,
+        "delta": -2.684031628874
+      }
+    ],
+    "sentence": "Some children hold a pen too tightly."
+  },
+  {
+    "wordId": "yield",
+    "predicted": "yield.giveway",
+    "gold": "yield.produce",
+    "first": "yield.produce",
+    "sentenceId": "C-91406b0fd3904ef11cd9",
+    "reason": null,
+    "gap": -2.897437418092,
+    "cues": [
+      {
+        "word": "not",
+        "index": 3,
+        "delta": -2.726750199368
+      },
+      {
+        "word": "The",
+        "index": 0,
+        "delta": -1.155735734906
+      }
+    ],
+    "sentence": "The talks did not yield a final decision."
+  },
+  {
+    "wordId": "address",
+    "predicted": null,
+    "gold": "address.tackle",
+    "first": "address.location",
+    "sentenceId": "C-92fffc6397219d12374d",
+    "reason": "low-margin",
+    "gap": 0.718502752182,
+    "cues": [],
+    "sentence": "Engineers address faults before launch."
+  },
+  {
+    "wordId": "charge",
+    "predicted": null,
+    "gold": "charge.battery",
+    "first": "charge.fee",
+    "sentenceId": "C-94d05bcf51909e611640",
+    "reason": "low-margin",
+    "gap": 0.179387607746,
+    "cues": [],
+    "sentence": "The rescue team must charge every flashlight."
+  },
+  {
+    "wordId": "secure",
+    "predicted": "secure.get",
+    "gold": "secure.safe",
+    "first": "secure.safe",
+    "sentenceId": "C-95fdeb2da5f9e6437709",
+    "reason": null,
+    "gap": -2.189220289135,
+    "cues": [
+      {
+        "word": "from",
+        "index": 5,
+        "delta": -2.102867456786
+      },
+      {
+        "word": "The",
+        "index": 0,
+        "delta": -0.086352832349
+      }
+    ],
+    "sentence": "The cave provided secure shelter from rain."
+  },
+  {
+    "wordId": "watch",
+    "predicted": null,
+    "gold": "watch.look",
+    "first": "watch.clock",
+    "sentenceId": "C-9604da2ae32e2d31d7c1",
+    "reason": "no-match",
+    "gap": 0,
+    "cues": [],
+    "sentence": "We often watch movies after dinner."
+  },
+  {
+    "wordId": "record",
+    "predicted": null,
+    "gold": "record.entry",
+    "first": "record.entry",
+    "sentenceId": "C-97bfc8b1626e39302322",
+    "reason": "low-margin",
+    "gap": 0.227764839741,
+    "cues": [],
+    "sentence": "Check your payment record for errors."
+  },
+  {
+    "wordId": "engage",
+    "predicted": null,
+    "gold": "engage.involve",
+    "first": "engage.involve",
+    "sentenceId": "C-99b25e72c36c64493f71",
+    "reason": "low-margin",
+    "gap": 0.231167176175,
+    "cues": [],
+    "sentence": "Speakers use humor to engage listeners."
+  },
+  {
+    "wordId": "paper",
+    "predicted": null,
+    "gold": "paper.material",
+    "first": "paper.material",
+    "sentenceId": "C-9a0e9049ec70b367491e",
+    "reason": "low-margin",
+    "gap": -0.102939490617,
+    "cues": [],
+    "sentence": "The scientist ordered waterproof paper labels."
+  },
+  {
+    "wordId": "conduct",
+    "predicted": null,
+    "gold": "conduct.research",
+    "first": "conduct.research",
+    "sentenceId": "C-9a7a0d83fab67fe8d4e4",
+    "reason": "no-match",
+    "gap": 0,
+    "cues": [],
+    "sentence": "Tutors conduct workshops for new writers."
+  },
+  {
+    "wordId": "deliver",
+    "predicted": null,
+    "gold": "deliver.bring",
+    "first": "deliver.bring",
+    "sentenceId": "C-9aec9d976d47862b8645",
+    "reason": "low-margin",
+    "gap": 0.244334963904,
+    "cues": [],
+    "sentence": "They hired drivers to deliver equipment."
+  },
+  {
+    "wordId": "cover",
+    "predicted": null,
+    "gold": "cover.place",
+    "first": "cover.place",
+    "sentenceId": "C-9b1540b90c8a885c796d",
+    "reason": "low-margin",
+    "gap": -0.583233488033,
+    "cues": [],
+    "sentence": "Vines cover the wooden gate."
+  },
+  {
+    "wordId": "point",
+    "predicted": null,
+    "gold": "point.idea",
+    "first": "point.idea",
+    "sentenceId": "C-9b4d20a6c49992af2564",
+    "reason": "low-margin",
+    "gap": 0.526288503446,
+    "cues": [],
+    "sentence": "The figures support my earlier point."
+  },
+  {
+    "wordId": "demonstrate",
+    "predicted": null,
+    "gold": "demonstrate.prove",
+    "first": "demonstrate.prove",
+    "sentenceId": "C-9baee4b3b2e51069e039",
+    "reason": "no-match",
+    "gap": 0,
+    "cues": [],
+    "sentence": "Your portfolio can demonstrate artistic ability."
+  },
+  {
+    "wordId": "sustain",
+    "predicted": null,
+    "gold": "sustain.continue",
+    "first": "sustain.continue",
+    "sentenceId": "C-9d08e5722bef51c936dd",
+    "reason": "low-margin",
+    "gap": -0.335389394626,
+    "cues": [],
+    "sentence": "Healthy soil can sustain diverse plant communities."
+  },
+  {
+    "wordId": "maintain",
+    "predicted": "maintain.assert",
+    "gold": "maintain.keep",
+    "first": "maintain.keep",
+    "sentenceId": "C-a1141069fffe3902a4ea",
+    "reason": null,
+    "gap": -0.44436422734,
+    "cues": [
+      {
+        "word": "abroad",
+        "index": 5,
+        "delta": -1.118061848284
+      }
+    ],
+    "sentence": "Our clubs maintain friendly relations abroad."
+  },
+  {
+    "wordId": "paper",
+    "predicted": null,
+    "gold": "paper.material",
+    "first": "paper.material",
+    "sentenceId": "C-a3e45216c863747badb8",
+    "reason": "low-margin",
+    "gap": -0.408403245344,
+    "cues": [],
+    "sentence": "We covered our textbooks in paper."
+  },
+  {
+    "wordId": "contract",
+    "predicted": null,
+    "gold": "contract.shrink",
+    "first": "contract.agreement",
+    "sentenceId": "C-a55a91bfd77ea45127a4",
+    "reason": "low-margin",
+    "gap": -0.263624287466,
+    "cues": [],
+    "sentence": "Watch the muscle contract as she bends her arm."
+  },
+  {
+    "wordId": "reflect",
+    "predicted": "reflect.show",
+    "gold": "reflect.return",
+    "first": "reflect.return",
+    "sentenceId": "C-a785c5f7daa611285a56",
+    "reason": null,
+    "gap": -1.133294755872,
+    "cues": [
+      {
+        "word": "every",
+        "index": 5,
+        "delta": -1.409416005922
+      }
+    ],
+    "sentence": "Across the lake cliffs reflect every shout."
+  },
+  {
+    "wordId": "draw",
+    "predicted": null,
+    "gold": "draw.attract",
+    "first": "draw.sketch",
+    "sentenceId": "C-a88dea6b4f7f72f81b7f",
+    "reason": "no-match",
+    "gap": 0,
+    "cues": [],
+    "sentence": "Short videos draw considerable public interest."
+  },
+  {
+    "wordId": "match",
+    "predicted": null,
+    "gold": "match.game",
+    "first": "match.game",
+    "sentenceId": "C-a9972cfbd0618a112489",
+    "reason": "low-margin",
+    "gap": 0.855663068519,
+    "cues": [],
+    "sentence": "Radio stations broadcast the match live."
+  },
+  {
+    "wordId": "appreciate",
+    "predicted": "appreciate.realize",
+    "gold": "appreciate.value",
+    "first": "appreciate.value",
+    "sentenceId": "C-a9a4b0f2bacbbf75d84f",
+    "reason": null,
+    "gap": -1.043759829823,
+    "cues": [
+      {
+        "word": "Few",
+        "index": 0,
+        "delta": -1.043759829823
+      }
+    ],
+    "sentence": "Few sights make me appreciate nature more."
+  },
+  {
+    "wordId": "demonstrate",
+    "predicted": null,
+    "gold": "demonstrate.protest",
+    "first": "demonstrate.prove",
+    "sentenceId": "C-a9a8ed1de4da002004d6",
+    "reason": "low-margin",
+    "gap": 0.774872664452,
+    "cues": [],
+    "sentence": "Nurses may demonstrate during their lunch hour."
+  },
+  {
+    "wordId": "paper",
+    "predicted": null,
+    "gold": "paper.material",
+    "first": "paper.material",
+    "sentenceId": "C-a9fba5b4efdad0ccd4b6",
+    "reason": "no-match",
+    "gap": 0,
+    "cues": [],
+    "sentence": "Laboratory paper filters trapped dust."
+  },
+  {
+    "wordId": "match",
+    "predicted": "match.stick",
+    "gold": "match.game",
+    "first": "match.game",
+    "sentenceId": "C-aeca3f81523b5127b21a",
+    "reason": null,
+    "gap": -1.041749426774,
+    "cues": [
+      {
+        "word": "last",
+        "index": 2,
+        "delta": -1.041749426774
+      }
+    ],
+    "sentence": "I recorded last night's match."
+  },
+  {
+    "wordId": "position",
+    "predicted": "position.place",
+    "gold": "position.stance",
+    "first": "position.place",
+    "sentenceId": "C-aecb47a87ee89e585753",
+    "reason": null,
+    "gap": 1.306818869012,
+    "cues": [
+      {
+        "word": "a",
+        "index": 3,
+        "delta": 1.11507328694
+      },
+      {
+        "word": "The",
+        "index": 0,
+        "delta": 0.86843176436
+      }
+    ],
+    "sentence": "The school maintains a neutral position in this dispute."
+  },
+  {
+    "wordId": "establish",
+    "predicted": "establish.verify",
+    "gold": "establish.found",
+    "first": "establish.found",
+    "sentenceId": "C-b092100d8abc67f10a3f",
+    "reason": null,
+    "gap": -2.215686174061,
+    "cues": [
+      {
+        "word": "The",
+        "index": 0,
+        "delta": -1.392448226695
+      },
+      {
+        "word": "may",
+        "index": 2,
+        "delta": -0.823237947366
+      }
+    ],
+    "sentence": "The town may establish its first orchestra."
+  },
+  {
+    "wordId": "deliver",
+    "predicted": "deliver.speak",
+    "gold": "deliver.bring",
+    "first": "deliver.bring",
+    "sentenceId": "C-b2f2c996ebac4ac18956",
+    "reason": null,
+    "gap": -3.138426790801,
+    "cues": [
+      {
+        "word": "will",
+        "index": 2,
+        "delta": -1.585067549956
+      },
+      {
+        "word": "A",
+        "index": 0,
+        "delta": -1.123890910932
+      }
+    ],
+    "sentence": "A courier will deliver the signed documents."
+  },
+  {
+    "wordId": "secure",
+    "predicted": null,
+    "gold": "secure.safe",
+    "first": "secure.safe",
+    "sentenceId": "C-b4f1163691a5874e6084",
+    "reason": "no-match",
+    "gap": 0,
+    "cues": [],
+    "sentence": "Birds need secure nesting sites."
+  },
+  {
+    "wordId": "establish",
+    "predicted": "establish.found",
+    "gold": "establish.verify",
+    "first": "establish.found",
+    "sentenceId": "C-b51bd9a0935d6d0fb3af",
+    "reason": null,
+    "gap": 4.106211532943,
+    "cues": [
+      {
+        "word": "a",
+        "index": 5,
+        "delta": 4.130826995242
+      },
+      {
+        "word": "to",
+        "index": 3,
+        "delta": 0.680839449411
+      }
+    ],
+    "sentence": "Researchers used letters to establish a reliable date."
+  },
+  {
+    "wordId": "interpret",
+    "predicted": "interpret.explain",
+    "gold": "interpret.translate",
+    "first": "interpret.explain",
+    "sentenceId": "C-b71fe5aa11ba8180cf99",
+    "reason": null,
+    "gap": 2.391197699026,
+    "cues": [
+      {
+        "word": "his",
+        "index": 3,
+        "delta": 2.274813826012
+      },
+      {
+        "word": "Could",
+        "index": 0,
+        "delta": 1.869348717904
+      }
+    ],
+    "sentence": "Could you interpret his questions into Korean?"
+  },
+  {
+    "wordId": "train",
+    "predicted": null,
+    "gold": "train.rail",
+    "first": "train.rail",
+    "sentenceId": "C-b79d97699f990a599a49",
+    "reason": "no-match",
+    "gap": 0,
+    "cues": [],
+    "sentence": "Commuters complained about frequent train delays."
+  },
+  {
+    "wordId": "appreciate",
+    "predicted": null,
+    "gold": "appreciate.realize",
+    "first": "appreciate.value",
+    "sentenceId": "C-b7af358c33e4ccbb9e39",
+    "reason": "low-margin",
+    "gap": -0.373718489783,
+    "cues": [],
+    "sentence": "Some researchers fail to appreciate the uncertainty involved."
+  },
+  {
+    "wordId": "draw",
+    "predicted": null,
+    "gold": "draw.sketch",
+    "first": "draw.sketch",
+    "sentenceId": "C-b98304290f0d44825a1f",
+    "reason": "no-match",
+    "gap": 0,
+    "cues": [],
+    "sentence": "We must draw two equal angles."
+  },
+  {
+    "wordId": "subject",
+    "predicted": "subject.discipline",
+    "gold": "subject.participant",
+    "first": "subject.discipline",
+    "sentenceId": "C-ba6b155a5fec5dd1aef1",
+    "reason": null,
+    "gap": 0.946387129565,
+    "cues": [
+      {
+        "word": "A",
+        "index": 0,
+        "delta": 0.844162237147
+      },
+      {
+        "word": "study",
+        "index": 5,
+        "delta": 0.744259626769
+      }
+    ],
+    "sentence": "A subject may leave the study freely."
+  },
+  {
+    "wordId": "change",
+    "predicted": "change.money",
+    "gold": "change.shift",
+    "first": "change.shift",
+    "sentenceId": "C-bc2080736c081b542ce3",
+    "reason": null,
+    "gap": -1.136613406847,
+    "cues": [
+      {
+        "word": "The",
+        "index": 0,
+        "delta": -1.136613406847
+      }
+    ],
+    "sentence": "The village has seen enormous change."
+  },
+  {
+    "wordId": "interest",
+    "predicted": "interest.money",
+    "gold": "interest.hobby",
+    "first": "interest.hobby",
+    "sentenceId": "C-bc41b94fd5bba9d54ee8",
+    "reason": null,
+    "gap": -1.494898317384,
+    "cues": [
+      {
+        "word": "for",
+        "index": 4,
+        "delta": -1.440596339252
+      },
+      {
+        "word": "little",
+        "index": 2,
+        "delta": -0.054301978132
+      }
+    ],
+    "sentence": "Watercolors hold little interest for Leo."
+  },
+  {
+    "wordId": "address",
+    "predicted": null,
+    "gold": "address.tackle",
+    "first": "address.location",
+    "sentenceId": "C-bc512f44f7d0ff70b7bd",
+    "reason": "low-margin",
+    "gap": 0.81992503867,
+    "cues": [],
+    "sentence": "The patch will address a problem with printing."
+  },
+  {
+    "wordId": "acknowledge",
+    "predicted": "acknowledge.confirm",
+    "gold": "acknowledge.admit",
+    "first": "acknowledge.admit",
+    "sentenceId": "C-be9a20f426388f7c4c25",
+    "reason": null,
+    "gap": -2.633357942014,
+    "cues": [
+      {
+        "word": "reply",
+        "index": 2,
+        "delta": -2.02732132834
+      },
+      {
+        "word": "please",
+        "index": 3,
+        "delta": -1.739639255888
+      }
+    ],
+    "sentence": "In your reply please acknowledge the original mistake."
+  },
+  {
+    "wordId": "cover",
+    "predicted": null,
+    "gold": "cover.report",
+    "first": "cover.place",
+    "sentenceId": "C-c0453656a493d4ceb8ec",
+    "reason": "low-margin",
+    "gap": 0.041734822164,
+    "cues": [],
+    "sentence": "A reporter arrived to cover flood recovery."
+  },
+  {
+    "wordId": "figure",
+    "predicted": null,
+    "gold": "figure.person",
+    "first": "figure.number",
+    "sentenceId": "C-c26140077394b48b2158",
+    "reason": "low-margin",
+    "gap": -0.614545479422,
+    "cues": [],
+    "sentence": "The senator was once a controversial figure."
+  },
+  {
+    "wordId": "right",
+    "predicted": null,
+    "gold": "right.correct",
+    "first": "right.correct",
+    "sentenceId": "C-c508dc4498b06940f61d",
+    "reason": "low-margin",
+    "gap": 0.419761734843,
+    "cues": [],
+    "sentence": "Evidence suggests your argument is right."
+  },
+  {
+    "wordId": "capital",
+    "predicted": "capital.city",
+    "gold": "capital.funds",
+    "first": "capital.city",
+    "sentenceId": "C-c8cb37eabeba8a9d9217",
+    "reason": null,
+    "gap": 2.833213344056,
+    "cues": [
+      {
+        "word": "the",
+        "index": 3,
+        "delta": 2.833213344056
+      }
+    ],
+    "sentence": "Shareholders contributed half the necessary capital."
+  },
+  {
+    "wordId": "field",
+    "predicted": null,
+    "gold": "field.land",
+    "first": "field.land",
+    "sentenceId": "C-ca3b91e9921c407374f9",
+    "reason": "low-margin",
+    "gap": 0.98550409458,
+    "cues": [],
+    "sentence": "Our wheat field borders a stream."
+  },
+  {
+    "wordId": "observe",
+    "predicted": null,
+    "gold": "observe.watch",
+    "first": "observe.watch",
+    "sentenceId": "C-cc241aaa29b06580d27e",
+    "reason": "low-margin",
+    "gap": 0.379570201902,
+    "cues": [],
+    "sentence": "We stayed awake to observe a comet."
+  },
+  {
+    "wordId": "reflect",
+    "predicted": null,
+    "gold": "reflect.show",
+    "first": "reflect.return",
+    "sentenceId": "C-ccb58bd406458cf711d9",
+    "reason": "low-margin",
+    "gap": -0.716268825362,
+    "cues": [],
+    "sentence": "Rent increases reflect a housing shortage."
+  },
+  {
+    "wordId": "point",
+    "predicted": null,
+    "gold": "point.location",
+    "first": "point.idea",
+    "sentenceId": "C-cce2747374b2ac4121d3",
+    "reason": "low-margin",
+    "gap": -0.536547612057,
+    "cues": [],
+    "sentence": "We chose the fountain as our gathering point."
+  },
+  {
+    "wordId": "point",
+    "predicted": null,
+    "gold": "point.location",
+    "first": "point.idea",
+    "sentenceId": "C-cfc4193c5442b00df4ff",
+    "reason": "low-margin",
+    "gap": 0.192375741668,
+    "cues": [],
+    "sentence": "The bus stop became our meeting point."
+  },
+  {
+    "wordId": "bank",
+    "predicted": null,
+    "gold": "bank.finance",
+    "first": "bank.finance",
+    "sentenceId": "C-d1651c320ae7ac323fd7",
+    "reason": "low-margin",
+    "gap": -0.757830116457,
+    "cues": [],
+    "sentence": "Bank managers discussed the merger."
+  },
+  {
+    "wordId": "subject",
+    "predicted": null,
+    "gold": "subject.participant",
+    "first": "subject.discipline",
+    "sentenceId": "C-d39fdbf05119657994d8",
+    "reason": "low-margin",
+    "gap": -0.590922288142,
+    "cues": [],
+    "sentence": "The oldest subject was eighty years old."
+  },
+  {
+    "wordId": "board",
+    "predicted": "board.committee",
+    "gold": "board.panel",
+    "first": "board.panel",
+    "sentenceId": "C-d78478ddb1c42c9c8818",
+    "reason": null,
+    "gap": -1.903669597574,
+    "cues": [
+      {
+        "word": "the",
+        "index": 2,
+        "delta": -1.903669597574
+      }
+    ],
+    "sentence": "We sanded the board until smooth."
+  },
+  {
+    "wordId": "right",
+    "predicted": null,
+    "gold": "right.correct",
+    "first": "right.correct",
+    "sentenceId": "C-d895d8db9c963de99238",
+    "reason": "low-margin",
+    "gap": 0.264159324783,
+    "cues": [],
+    "sentence": "His prediction turned out to be right."
+  },
+  {
+    "wordId": "issue",
+    "predicted": null,
+    "gold": "issue.topic",
+    "first": "issue.topic",
+    "sentenceId": "C-d94802a5526d5dc77061",
+    "reason": "low-margin",
+    "gap": 0.109937324227,
+    "cues": [],
+    "sentence": "A public forum addressed the nursing shortage issue."
+  },
+  {
+    "wordId": "balance",
+    "predicted": null,
+    "gold": "balance.steady",
+    "first": "balance.steady",
+    "sentenceId": "C-da24c4106d4b736cbd9e",
+    "reason": "low-margin",
+    "gap": 0.87287192964,
+    "cues": [],
+    "sentence": "She regained her balance before falling."
+  },
+  {
+    "wordId": "maintain",
+    "predicted": null,
+    "gold": "maintain.assert",
+    "first": "maintain.keep",
+    "sentenceId": "C-de9a590cb9b5b328474c",
+    "reason": "low-margin",
+    "gap": -0.444364227341,
+    "cues": [],
+    "sentence": "Workers maintain their wages are unfair."
+  },
+  {
+    "wordId": "book",
+    "predicted": null,
+    "gold": "book.volume",
+    "first": "book.volume",
+    "sentenceId": "C-e435327a4352387e5cda",
+    "reason": "low-margin",
+    "gap": -0.162736274908,
+    "cues": [],
+    "sentence": "I packed one paperback book for vacation."
+  },
+  {
+    "wordId": "change",
+    "predicted": "change.money",
+    "gold": "change.shift",
+    "first": "change.shift",
+    "sentenceId": "C-e4921763e76ec8767527",
+    "reason": null,
+    "gap": -2.273226813694,
+    "cues": [
+      {
+        "word": "the",
+        "index": 4,
+        "delta": -2.273226813694
+      }
+    ],
+    "sentence": "One obvious change is the larger market."
+  },
+  {
+    "wordId": "balance",
+    "predicted": null,
+    "gold": "balance.funds",
+    "first": "balance.steady",
+    "sentenceId": "C-e5f1acb88bdba0b9951e",
+    "reason": "low-margin",
+    "gap": -0.462129137092,
+    "cues": [],
+    "sentence": "Open the app to view your balance."
+  },
+  {
+    "wordId": "assume",
+    "predicted": null,
+    "gold": "assume.accept",
+    "first": "assume.suppose",
+    "sentenceId": "C-e68cc4fd55ac90e887f6",
+    "reason": "low-margin",
+    "gap": -0.224012601629,
+    "cues": [],
+    "sentence": "Captains assume leadership on the field."
+  },
+  {
+    "wordId": "approach",
+    "predicted": null,
+    "gold": "approach.nearness",
+    "first": "approach.method",
+    "sentenceId": "C-e7167bd080207fd47d9f",
+    "reason": "low-margin",
+    "gap": 0.384163801477,
+    "cues": [],
+    "sentence": "A whistle announced the train's approach."
+  },
+  {
+    "wordId": "interest",
+    "predicted": null,
+    "gold": "interest.money",
+    "first": "interest.hobby",
+    "sentenceId": "C-e76257ad64a921e476a5",
+    "reason": "low-margin",
+    "gap": -0.720298169626,
+    "cues": [],
+    "sentence": "High interest made borrowing expensive for farmers."
+  },
+  {
+    "wordId": "cover",
+    "predicted": null,
+    "gold": "cover.place",
+    "first": "cover.place",
+    "sentenceId": "C-e87140a6fe76d307f751",
+    "reason": "no-match",
+    "gap": 0,
+    "cues": [],
+    "sentence": "Farmers cover young plants during cold nights."
+  },
+  {
+    "wordId": "issue",
+    "predicted": null,
+    "gold": "issue.edition",
+    "first": "issue.topic",
+    "sentenceId": "C-e91278baf83f707f2002",
+    "reason": "low-margin",
+    "gap": -0.347841863658,
+    "cues": [],
+    "sentence": "Models posed for the December issue."
+  },
+  {
+    "wordId": "record",
+    "predicted": "record.best",
+    "gold": "record.entry",
+    "first": "record.entry",
+    "sentenceId": "C-ecea354c5eac56b23d89",
+    "reason": null,
+    "gap": -0.781235290238,
+    "cues": [
+      {
+        "word": "can",
+        "index": 1,
+        "delta": -0.724563376793
+      },
+      {
+        "word": "online",
+        "index": 6,
+        "delta": -0.724563376793
+      }
+    ],
+    "sentence": "Customers can download a transaction record online."
+  },
+  {
+    "wordId": "interpret",
+    "predicted": "interpret.translate",
+    "gold": "interpret.explain",
+    "first": "interpret.explain",
+    "sentenceId": "C-ed25044bf4e1a5b90320",
+    "reason": null,
+    "gap": -1.595758977356,
+    "cues": [
+      {
+        "word": "to",
+        "index": 3,
+        "delta": -1.673348226032
+      },
+      {
+        "word": "need",
+        "index": 1,
+        "delta": -0.654352556222
+      }
+    ],
+    "sentence": "You need context to interpret this figure."
+  },
+  {
+    "wordId": "deliver",
+    "predicted": null,
+    "gold": "deliver.speak",
+    "first": "deliver.bring",
+    "sentenceId": "C-ee15bb8ce854ff59d915",
+    "reason": "low-margin",
+    "gap": 0.32858451246,
+    "cues": [],
+    "sentence": "Workshop leaders deliver introductions before large audiences."
+  },
+  {
+    "wordId": "figure",
+    "predicted": "figure.number",
+    "gold": "figure.person",
+    "first": "figure.number",
+    "sentenceId": "C-eef5652865ce05eb76df",
+    "reason": null,
+    "gap": 1.683852079005,
+    "cues": [
+      {
+        "word": "No",
+        "index": 0,
+        "delta": 1.409416005922
+      },
+      {
+        "word": "the",
+        "index": 4,
+        "delta": 0.274436073083
+      }
+    ],
+    "sentence": "No political figure attended the dinner."
+  },
+  {
+    "wordId": "yield",
+    "predicted": null,
+    "gold": "yield.giveway",
+    "first": "yield.produce",
+    "sentenceId": "C-f24883227ae7ce879280",
+    "reason": "low-margin",
+    "gap": 0.045838522872,
+    "cues": [],
+    "sentence": "Some leaders yield when their authority is challenged."
+  },
+  {
+    "wordId": "point",
+    "predicted": null,
+    "gold": "point.idea",
+    "first": "point.idea",
+    "sentenceId": "C-f28947c2843318cec7c2",
+    "reason": "low-margin",
+    "gap": 0.985398038549,
+    "cues": [],
+    "sentence": "Statistics helped her prove a difficult point."
+  },
+  {
+    "wordId": "issue",
+    "predicted": "issue.edition",
+    "gold": "issue.topic",
+    "first": "issue.topic",
+    "sentenceId": "C-f64d39b1f56d92786bfe",
+    "reason": null,
+    "gap": -0.753306971766,
+    "cues": [
+      {
+        "word": "needs",
+        "index": 3,
+        "delta": -0.662573600531
+      },
+      {
+        "word": "The",
+        "index": 0,
+        "delta": -0.090733371235
+      }
+    ],
+    "sentence": "The insurance issue needs public discussion."
+  },
+  {
+    "wordId": "right",
+    "predicted": null,
+    "gold": "right.direction",
+    "first": "right.correct",
+    "sentenceId": "C-f78d44edba311a92dc37",
+    "reason": "low-margin",
+    "gap": -0.806282086919,
+    "cues": [],
+    "sentence": "The right column lists prices."
+  },
+  {
+    "wordId": "interest",
+    "predicted": null,
+    "gold": "interest.hobby",
+    "first": "interest.hobby",
+    "sentenceId": "C-f83386e5d5976a76b838",
+    "reason": "outside-senses",
+    "gap": null,
+    "cues": [],
+    "sentence": "A sketch revived public interest in portraits."
+  },
+  {
+    "wordId": "sustain",
+    "predicted": null,
+    "gold": "sustain.continue",
+    "first": "sustain.continue",
+    "sentenceId": "C-f8c61aaaf272318e42d5",
+    "reason": "no-match",
+    "gap": 0,
+    "cues": [],
+    "sentence": "These resources sustain countless living species."
+  },
+  {
+    "wordId": "field",
+    "predicted": null,
+    "gold": "field.discipline",
+    "first": "field.land",
+    "sentenceId": "C-f8cee0b377d70f5ed380",
+    "reason": "low-margin",
+    "gap": -0.241539830648,
+    "cues": [],
+    "sentence": "Language teaching is a rewarding field."
+  },
+  {
+    "wordId": "watch",
+    "predicted": null,
+    "gold": "watch.look",
+    "first": "watch.clock",
+    "sentenceId": "C-fb26cc588c3c866b788f",
+    "reason": "no-match",
+    "gap": 0,
+    "cues": [],
+    "sentence": "Which film should we watch tonight?"
+  },
+  {
+    "wordId": "bank",
+    "predicted": null,
+    "gold": "bank.finance",
+    "first": "bank.finance",
+    "sentenceId": "C-fbe57182024bc47914f0",
+    "reason": "low-margin",
+    "gap": -0.635797377174,
+    "cues": [],
+    "sentence": "The company owes its bank millions."
+  },
+  {
+    "wordId": "present",
+    "predicted": "present.gift",
+    "gold": "present.show",
+    "first": "present.gift",
+    "sentenceId": "C-fbf57656c55fff4681ee",
+    "reason": null,
+    "gap": 1.571433703484,
+    "cues": [
+      {
+        "word": "the",
+        "index": 3,
+        "delta": 0.871641980205
+      },
+      {
+        "word": "Two",
+        "index": 0,
+        "delta": 0.699791723279
+      }
+    ],
+    "sentence": "Two journalists present the evening news."
+  },
+  {
+    "wordId": "account",
+    "predicted": null,
+    "gold": "account.banking",
+    "first": "account.banking",
+    "sentenceId": "C-fc8ba944ee5169e44a54",
+    "reason": "low-margin",
+    "gap": 0.282913823032,
+    "cues": [],
+    "sentence": "The bank froze a suspicious account."
+  },
+  {
+    "wordId": "assume",
+    "predicted": "assume.accept",
+    "gold": "assume.suppose",
+    "first": "assume.suppose",
+    "sentenceId": "C-fef9435143562b025771",
+    "reason": null,
+    "gap": -1.04469899279,
+    "cues": [
+      {
+        "word": "Some",
+        "index": 0,
+        "delta": -0.597542839848
+      },
+      {
+        "word": "the",
+        "index": 6,
+        "delta": -0.415221283053
+      }
+    ],
+    "sentence": "Some jurors assume the driver knew the rules."
+  }
+]

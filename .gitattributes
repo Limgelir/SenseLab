@@ -1,0 +1,11 @@
+# Preserve LF for byte-verified Swift resources, generated files and macOS scripts.
+* text=auto eol=lf
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.zip binary
+*.pdf binary
+*.mov binary
+*.mp4 binary
+*.m4a binary
+*.xcresult/** -text

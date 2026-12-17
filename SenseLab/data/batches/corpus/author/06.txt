@@ -1,0 +1,294 @@
+@course.class
+#enrollment
+Applications for the course close tomorrow.
+Students can register for this course early.
+The course fee includes all textbooks.
+Her adviser recommended an advanced course.
+Entry to the course requires an interview.
+#online
+The online course includes recorded lectures.
+I joined a free programming course.
+Students follow the course from home.
+We upload course materials every Monday.
+A tutor answers questions throughout the course.
+#language
+Our language course emphasizes speaking.
+Enroll in a course on English grammar.
+The evening course helped my pronunciation.
+Teachers use songs in this French course.
+Writing practice forms part of the course.
+#science
+Students conduct experiments during the chemistry course.
+The course begins with basic physics.
+Our laboratory course requires protective glasses.
+An astronomy course changed my career plans.
+Each week the course covers new research.
+#grading
+Essays count toward your course grade.
+I passed the course with excellent marks.
+Attendance is required for course credit.
+A final project completes this course.
+Few students failed the foundation course.
+#training
+The company offers a safety course.
+Mechanics attended a practical training course.
+You receive a certificate after the course.
+Our first aid course attracts volunteers.
+A nurse leads the weekend course.
+#arts
+The photography course filled quickly.
+I signed up for a painting course.
+Her course teaches students to draw portraits.
+A music course runs every winter.
+The theater offers an acting course for teenagers.
+#history
+The history course examines social change.
+This course explores the development of cities.
+Students debate past events in our course.
+I teach a course on ancient empires.
+The professor designed a course about political reform.
+@course.progress
+#disease
+Doctors cannot predict the course of every infection.
+The disease followed an unusual course.
+Age affects the natural course of illness.
+The fever ran its course without complications.
+Records reveal the course of his recovery.
+#history
+Railways helped shape the course of industrial growth.
+Few leaders altered the course of civilization so dramatically.
+Trade shaped the course of European development.
+One discovery influenced the course of modern science.
+Decisions today affect the future course of history.
+#meeting
+Opinions shifted in the course of negotiations.
+An objection changed the course of our debate.
+Costs rose over the course of talks.
+Several questions arose during the course of discussion.
+One remark altered the course of proceedings.
+#season
+Over the course of a winter the lake froze.
+Leaves turned red over the course of October.
+Rainfall doubled over the course of spring.
+The coast changes over the course of time.
+Trees grew rapidly in the course of that summer.
+#life
+His injury changed the course of his career.
+Marriage shaped the course of their lives.
+A chance encounter altered the course of events.
+Nobody foresaw the course her life would take.
+Moving abroad influenced the course of my childhood.
+#research
+New evidence redirected the course of research.
+We found errors in the course of testing.
+Unexpected results altered the course of our investigation.
+The design evolved over the course of several trials.
+Important details emerged in the course of interviews.
+#sports
+An injury suddenly changed the course of play.
+The match took an unexpected course.
+Players grew tense in the course of extra time.
+The referee influenced the course of events on Sunday.
+Fatigue increased in the course of competition.
+#school
+Winning a scholarship transformed the course of my education.
+We became friends over the course of one semester.
+Several errors surfaced in the course of marking exams.
+The student movement affected the course of educational reform.
+Progress varied in the course of language development.
+@approach.method
+#learning
+Games offer a playful approach to learning.
+Our teachers favor a practical approach to grammar.
+This approach keeps students interested.
+We tested a new classroom approach.
+An interactive approach improved reading skills.
+#health
+Doctors adopted a cautious approach to treatment.
+The hospital tried a different approach to care.
+This approach requires careful monitoring.
+A preventive approach saves resources.
+Nurses developed a flexible approach to patient education.
+#planning
+The team needs a systematic approach to planning.
+Our approach combines interviews with observation.
+Engineers proposed a simpler design approach.
+A common approach reduces confusion.
+Their approach works well for small projects.
+#science
+A scientific approach demands reliable evidence.
+We chose an experimental approach to the problem.
+This research approach uses existing records.
+A broader approach revealed hidden patterns.
+Researchers favor an approach based on data.
+#conflict
+A calm approach prevented another argument.
+Her gentle approach won the trust of both sides.
+Negotiators tried a more direct approach.
+This approach helped resolve the dispute.
+Diplomats rejected an aggressive approach to talks.
+#sales
+The firm changed its approach to advertising.
+Our sales approach puts customers first.
+A personal approach attracts repeat buyers.
+Which marketing approach works best?
+We need a cheaper approach to distribution.
+#art
+His approach to painting involves natural light.
+Each artist developed a distinctive approach.
+The film takes an unusual approach to storytelling.
+A creative approach transformed the studio.
+We borrowed this approach from theater.
+#seasons
+Before winter we revised our approach to heating.
+A storm exposed flaws in our planning approach.
+Farmers use a different approach to planting each spring.
+The deadline forced us to rethink our approach.
+As night fell we tried a safer approach to navigation.
+@approach.nearness
+#winter
+The first frost marked the approach of colder weather.
+Hunters prepared for the steady approach of wintertime.
+Farmers sense the rapid approach of snow.
+The approach of freezing nights worried gardeners.
+Birds fly south with the approach of cold weather.
+#holiday
+Shops grow busy with the approach of holidays.
+Children welcome the approach of summer vacation.
+The approach of festival season fills hotels.
+The approach of Christmas brings higher travel costs.
+Lights announce the approach of the new year.
+#weather
+Animals reacted to the approach of thunder.
+Radio reports warned of a storm's approach.
+We saw clouds darken with the approach of rain.
+A sudden chill signaled the approach of fog.
+The approach of a cyclone closed schools.
+#transport
+A whistle announced the train's approach.
+We watched the slow approach of a ferry.
+Lights revealed the approach of another car.
+I heard the approach of heavy traffic.
+Passengers welcomed the approach of the bus.
+#time
+With the approach of evening families gathered outside.
+The approach of sunrise woke the birds.
+Bells marked the approach of noon.
+Street lamps come on at the approach of darkness.
+Stars faded with the approach of daylight.
+#people
+Dogs barked at our approach.
+A familiar cough warned us of his approach.
+The deer fled at the approach of people.
+Students fell silent as they heard the teacher's approach.
+We noticed his quiet approach from behind.
+#deadline
+Anxiety grew with the approach of finals.
+The approach of voting day changed the mood.
+Her workload increased with the approach of graduation.
+Staff sensed the approach of another deadline.
+The approach of retirement made him thoughtful.
+#nature
+Instruments detected the approach of a comet.
+Whales dive at the approach of ships.
+The approach of wild horses shook the ground.
+Maps showed the approach of floodwater.
+Fishermen prepare nets with the approach of high tide.
+@undertake.perform
+#survey
+We plan to undertake a household survey.
+Students undertake interviews during fieldwork.
+A team will undertake a census of birds.
+Researchers lack staff to undertake further surveys.
+Local volunteers undertake most data collection.
+#building
+Contractors undertake the construction work in stages.
+Our firm can undertake major repairs.
+Engineers will undertake a bridge inspection tomorrow.
+Builders need permits to undertake renovations.
+Few companies undertake projects of this size.
+#study
+The grant enables us to undertake independent research.
+Graduates undertake a year of fieldwork.
+Students must undertake a comparative study.
+I hope to undertake research on language.
+The institute will undertake a review of existing studies.
+#finance
+Auditors undertake detailed checks of company accounts.
+Who should undertake the financial review?
+Banks regularly undertake risk assessments.
+Accountants can undertake an independent investigation.
+The board voted to undertake an audit.
+#community
+Youth groups undertake local service projects.
+We joined forces to undertake river cleanup work.
+Volunteers undertake several tasks each month.
+A charity helped us undertake the restoration project.
+Neighbors agreed to undertake work in the garden.
+#journey
+Climbers undertake long journeys for research.
+Few people undertake the difficult crossing alone.
+The class will undertake a field trip.
+Scientists undertake expeditions to remote islands.
+Explorers prepared to undertake a winter journey.
+#training
+Apprentices undertake practical training at local firms.
+New staff must undertake a safety course.
+Teachers undertake professional development every year.
+Our group will undertake a series of workshops.
+Students can undertake extra laboratory work.
+#agreement
+A formal agreement allows students to undertake research.
+The contract authorizes us to undertake surveys.
+Partners promised funds so we could undertake the project.
+Sign here before you undertake the assessment.
+We have permission to undertake further tests.
+@undertake.promise
+#money
+Borrowers undertake to make regular payments.
+We undertake to return your deposit promptly.
+Each member must undertake to pay annual fees.
+The seller will undertake to refund the difference.
+I personally undertake to meet all costs.
+#privacy
+All reviewers undertake to protect personal information.
+Employees undertake not to share customer data.
+Can you undertake to keep these records confidential?
+Readers must undertake not to copy private letters.
+We undertake to respect your privacy online.
+#dates
+Suppliers undertake to deliver within a week.
+The tenants undertake to leave by Friday.
+Editors cannot undertake to reply immediately.
+I undertake to finish before the deadline.
+Members undertake to attend every monthly meeting.
+#terms
+Signers undertake to honor this agreement.
+We formally undertake to obey local regulations.
+Contractors undertake to comply with safety standards.
+Guests must undertake to respect house rules.
+Both companies undertake not to break the contract.
+#support
+I gladly undertake to help your family.
+Sponsors undertake to support students throughout college.
+We cannot undertake to find everyone a job.
+Parents undertake to provide meals for visitors.
+Will you undertake to assist the new staff?
+#property
+Tenants undertake to return all keys.
+Owners must undertake to maintain the garden.
+Residents undertake not to damage shared equipment.
+Buyers undertake to complete the sale in June.
+We undertake to replace any faulty parts.
+#reports
+Authors undertake to report errors promptly.
+Witnesses undertake to tell the truth.
+The partners undertake to provide accurate accounts.
+Officials undertake to publish annual figures.
+I undertake to inform you of any delay.
+#research
+Scientists undertake to publish negative results too.
+Participants undertake to follow the study instructions.
+During training we undertake to meet ethical standards.
+Researchers undertake not to reveal individual names.
+The project leaders undertake to answer public questions.

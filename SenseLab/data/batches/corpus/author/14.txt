@@ -1,0 +1,294 @@
+@right.correct
+#quiz
+Only one answer is right.
+Who picked the right option?
+Check whether your guess was right.
+I finally got the spelling right.
+The teacher marked my response right.
+#math
+Your calculation looks right to me.
+Did we choose the right formula?
+The first two sums are right.
+I checked the total and found it right.
+Which value is right for this equation?
+#decision
+She was right about the cost.
+We made the right decision yesterday.
+Perhaps your original judgment was right.
+History proved the committee right.
+Did I choose the right course?
+#repairs
+Is this the right tool for screws?
+Our mechanic identified the right part immediately.
+The replacement fits the right model.
+Check that the battery size is right.
+I bought the right cable this time.
+#travel
+Have we boarded the right bus?
+Is that the right number for our train?
+Are you sure this address is right?
+The driver found the right hotel eventually.
+Luckily our platform information was right.
+#language
+The pronunciation sounds right now.
+Can you find the right English word?
+Only one translation seems right here.
+Is my grammar right in this paragraph?
+She chose exactly the right expression.
+#records
+Enter the right password to continue.
+This date cannot be right.
+Please confirm we have the right name.
+The phone number was right after all.
+Do these details look right to you?
+#debate
+Evidence suggests your argument is right.
+Both speakers believed they were right.
+Your conclusion might be right for different reasons.
+His prediction turned out to be right.
+What makes you think she is right?
+@right.direction
+#body
+Her right shoulder touched the wall.
+Lift your right knee slowly.
+Two silver bracelets circled his right wrist.
+My right ear felt cold.
+She held the coin in her right hand.
+#page
+Write your name in the right margin.
+The diagram spans the right half of each page.
+The right column lists prices.
+Put a star in the upper right corner.
+Draw a line along the right edge.
+#road
+Cars filled the right lane near town.
+Take the right fork at the junction.
+The right lane leads downtown.
+A cyclist rode along the right shoulder of the highway.
+Follow the right bank of the river.
+#clothes
+My right shoe needs a new lace.
+The jacket has a torn right sleeve.
+His keys were in the right pocket.
+I lost my right glove outside.
+One button fell off the right cuff.
+#screen
+Click the right arrow beside the date.
+A menu fills the right sidebar.
+The right panel displays your messages.
+Drag the image toward the right border.
+Use the right mouse button here.
+#building
+The right doorway opens into a courtyard.
+The right wing contains two galleries.
+Seats line the left wall and windows line the right wall.
+Light entered through the right window.
+The right elevator serves the top floor.
+#sport
+The ball struck the right goalpost.
+Our right winger crossed the ball.
+Players crowded around the right corner flag.
+She aimed at the right corner of the court.
+His right foot barely touched the line.
+#stage
+Musicians occupied the right half of the stage.
+A dancer appeared behind the right curtain.
+Place both lamps near the right exit.
+The left speaker sounds louder than the right speaker.
+The right curtain rose first.
+@range.variety
+#foods
+Our cafe serves a wide range of soups.
+Markets sell an impressive range of fruit.
+The menu features a range of local dishes.
+Try our full range of summer drinks.
+Bakers offer a delicious range of breads.
+#courses
+Students choose from a broad range of subjects.
+We teach a range of languages here.
+The college offers an extensive range of courses.
+Tutors cover a diverse range of skills.
+This program includes a useful range of workshops.
+#products
+Compare our new range of cameras.
+Shops display a colorful range of scarves.
+Customers can explore the entire product range.
+This store stocks a large range of shoes.
+Our spring range includes lightweight coats.
+#services
+Residents enjoy a range of public services.
+The center provides a full range of activities.
+Libraries now offer a wider range of resources.
+Clients requested a greater range of payment options.
+Our service range covers cleaning and repairs.
+#debate
+Speakers discussed a range of environmental issues.
+The meeting revealed a broad range of opinions.
+Readers expressed a surprising range of views.
+We heard a range of possible solutions.
+Delegates raised a wide range of questions.
+#travel
+Tours include a range of cultural experiences.
+Visitors can choose from a range of hotels.
+The island offers a varied range of attractions.
+Guides suggest a range of walking routes.
+Travelers use a growing range of transport options.
+#arts
+The gallery presents a remarkable range of styles.
+Her work explores a range of emotions.
+Audiences heard a rich range of musical traditions.
+Actors played an unusual range of roles.
+This collection shows the full range of his talent.
+#research
+Our study uses a range of methods.
+Researchers examined a wide range of samples.
+The report draws on a range of sources.
+A diverse range of experts contributed.
+Experiments involved a large range of materials.
+@range.reach
+#radio
+The radio signal has limited range in valleys.
+The boat sailed beyond radio range.
+Two antennas increased our broadcast range.
+Is the station within listening range?
+Signals faded near the edge of transmission range.
+#wireless
+Walls can reduce wireless range.
+The router has poor range upstairs.
+Our new network has a longer range.
+The sensor went out of range downstairs.
+Signal strength falls as we approach maximum range.
+#vehicle
+This electric car has limited range in winter.
+A larger battery extends driving range.
+What is the vehicle's range per charge?
+Our van can cover twice that range.
+Speed affects the maximum range of scooters.
+#camera
+The camera has a night vision range of ten meters.
+Subjects beyond flash range appear dark.
+This lens works best at close range.
+Sunlight improves the effective range of our camera.
+Objects outside the sensor's range disappear.
+#hearing
+His voice carried beyond normal hearing range.
+The bell sounded within hearing range.
+Keep the children within range of my voice.
+Noise reduces the useful range of microphones.
+We walked out of earshot beyond the speaker's range.
+#flight
+Extra fuel increased the aircraft's range.
+What is the maximum range of this plane?
+The island lies within helicopter range.
+Strong winds reduced our flying range.
+This airport is beyond the range of small planes.
+#light
+Fog limits the range of headlights.
+The lighthouse beam has an impressive range.
+Nothing was visible beyond flashlight range.
+New lamps doubled the range of illumination.
+Bring your map within range of the light.
+#remote
+Check the operating range of this remote.
+The controller works at short range only.
+A wall cut its effective range in half.
+My toy car stopped outside control range.
+Replacing the batteries improved the remote's range.
+@sustain.continue
+#growth
+A stronger export market could sustain industrial growth.
+Will demand sustain this recovery?
+New investment could sustain local development.
+Factories need workers to sustain production.
+Trade may sustain growth for years.
+#learning
+Regular feedback helps sustain student interest.
+How can teachers sustain attention in class?
+Small goals sustain motivation throughout the course.
+We used stories to sustain curiosity.
+Group work may sustain enthusiasm for reading.
+#environment
+Rivers sustain life in dry regions.
+Healthy soil can sustain diverse plant communities.
+Rainfall helps sustain the forest through summer.
+Wetlands sustain a large bird population.
+These resources sustain countless living species.
+#business
+Can sales sustain our small business?
+Membership fees sustain daily operations.
+We need steady income to sustain expansion.
+Loyal customers help sustain demand.
+Current funds will sustain the project until May.
+#culture
+Festivals sustain local traditions.
+Families help sustain their native language abroad.
+Volunteers sustain interest in village history.
+Schools can sustain a culture of reading.
+Regular performances sustain the community's musical heritage.
+#sport
+Runners struggle to sustain a fast pace.
+Team spirit can sustain effort through difficult games.
+Rest helped her sustain that level of performance.
+Can they sustain their energy until halftime?
+Training enables swimmers to sustain high speeds.
+#conversation
+Shared interests sustain long conversations.
+Questions help sustain discussion among strangers.
+We tried to sustain a lively debate.
+Regular letters sustain friendships across great distances.
+Humor can sustain audience interest for hours.
+#energy
+Solar power could sustain electricity supplies.
+Stored water helps sustain river flow.
+Fresh air will sustain the fire.
+Our batteries can sustain continuous operation overnight.
+Extra fuel may sustain heating through winter.
+@sustain.suffer
+#storm
+Roofs may sustain damage during storms.
+Coastal homes often sustain heavy losses.
+Trees can sustain severe wind damage.
+Did the school sustain any damage overnight?
+Farmers expect to sustain crop losses after hail.
+#sport
+Players sometimes sustain injuries during practice.
+Runners may sustain ankle injuries on uneven ground.
+Did either team sustain serious injuries?
+Even experienced cyclists sustain minor cuts.
+Gymnasts can sustain wrist injuries in training.
+#business
+Small firms could sustain financial losses.
+Investors sometimes sustain losses despite careful planning.
+The company may sustain a large quarterly loss.
+Local shops expect to sustain further losses.
+Banks can sustain losses on unpaid loans.
+#shipping
+Packages sometimes sustain damage in transit.
+Glassware may sustain scratches during delivery.
+How did the furniture sustain these marks?
+Fragile goods often sustain minor shipping damage.
+Crates can sustain dents during loading.
+#road
+Drivers may sustain injuries in collisions.
+Cars often sustain damage on rough roads.
+Passengers could sustain bruises during sudden stops.
+Did the truck sustain a broken axle?
+Both bicycles appeared to sustain frame damage.
+#heritage
+Ancient paintings can sustain permanent damage from sunlight.
+Museums fear sculptures may sustain cracks in transit.
+Old manuscripts sometimes sustain water damage.
+Historic buildings sustain considerable damage during floods.
+Wooden frames may sustain further harm from insects.
+#travel
+Hikers can sustain injuries on rocky trails.
+Tents may sustain damage in high winds.
+Climbers sometimes sustain cuts from sharp stones.
+Suitcases sometimes sustain damage during flights.
+Canoes often sustain scratches in shallow water.
+#crops
+Young plants may sustain frost damage.
+Orchards sometimes sustain losses during dry summers.
+Wheat fields can sustain extensive damage from insects.
+Farm buildings could sustain structural damage.
+Fruit may sustain bruises during harvest.

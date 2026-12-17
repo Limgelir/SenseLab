@@ -1,0 +1,96 @@
+@course.class 学校学习|看周围有没有人在主动安排活动。|这里指供学生学习的一组课
+Q1.1 I took a course in *biology.|我修了一门生物课。
+Q1.2 This course has ten *lessons.|这门课有十节。
+Q1.3 She *teaches a writing course.|她教授写作课。
+Q1.4 Our course ends with an *exam.|这门课以考试结束。
+Q1.5 You can *enroll in the course online.|你可以在线报名这门课。
+Q2.1 Only twelve *students completed the course.|只有十二名学生修完了课程。
+Q2.2 The course counts for three *credits.|这门课算三个学分。
+Q2.3 We designed a course for *beginners.|我们为初学者设计了课程。
+Q2.4 His course includes weekly *assignments.|他的课每周有作业。
+Q2.5 The *tuition covers the whole course.|学费包含整门课程。
+Q3.1 Her course on the ~history of medicine attracts many *students.|她的医学史课吸引了很多学生。
+Q3.2 Despite his ~illness he passed the course *exam.|尽管生病他还是通过了课程考试。
+Q3.3 The ~war interrupted our language course after two *lessons.|战争使我们的语言课上了两节就中断了。
+Q3.4 I *enrolled in a course on child ~development.|我报名学了儿童发展课程。
+Q3.5 During ~treatment she *taught an online course in *design.|治疗期间她在线教设计课。
+@course.progress 事态发展|留意时间变化和前后发生的事件。|这里指事情随时间发展的过程
+Q1.1 The news changed the course of *history.|这条消息改变了历史进程。
+Q1.2 Doctors tracked the course of the *illness.|医生跟踪病程。
+Q1.3 A storm altered the course of the *war.|一场风暴改变了战局。
+Q1.4 We studied the course of *events.|我们研究了事态的发展。
+Q1.5 Let *nature *take its course.|顺其自然吧。
+Q2.1 Little changed in the course of the *year.|这一年间变化很小。
+Q2.2 A late *goal reversed the course of the *game.|一次终场前进球扭转了比赛进程。
+Q2.3 The *infection *ran its course within days.|感染几天内就自然好转了。
+Q2.4 One vote shaped the course of the *debate.|一票影响了辩论的进程。
+Q2.5 The course of *recovery varies widely.|康复进程因人而异。
+Q3.1 In the course of the *meeting the ~teacher resigned.|会议期间那位老师辞职了。
+Q3.2 The ~exam result changed the course of her *life.|考试结果改变了她的人生轨迹。
+Q3.3 Our ~textbook describes the course of the *revolution.|课本描述了革命进程。
+Q3.4 The ~class discussed the course of the *epidemic.|全班讨论了疫情发展。
+Q3.5 Over the course of three *years the ~school expanded.|三年间学校扩大了规模。
+@approach.method 解决方法|注意跟在目标词后面的介词。|这里指做事或解决问题的办法
+Q1.1 We need a new approach to *teaching.|我们需要新的教学方法。
+Q1.2 Try a different approach to *solving it.|换个办法解决它。
+Q1.3 Her *practical approach works.|她务实的做法很管用。
+Q1.4 They adopted a *scientific approach.|他们采用了科学方法。
+Q1.5 This approach *saves time.|这个方法节省时间。
+Q2.1 The team favors a more flexible approach to *planning.|团队倾向于用更灵活的方法做规划。
+Q2.2 Our *usual approach *failed this time.|我们惯用的办法这次失效了。
+Q2.3 She explained her approach to *design.|她解释了自己的设计思路。
+Q2.4 A gentle approach *encourages participation.|温和的方式能鼓励参与。
+Q2.5 No single approach *suits every learner.|没有一种方法适合所有学习者。
+Q3.1 As ~winter nears we need a better approach to *heating.|冬天将至，我们需要更好的供暖方法。
+Q3.2 An early ~deadline forced a change in our approach to *editing.|截稿日提前迫使我们改变编辑方法。
+Q3.3 The ~arrival of tablets transformed our approach to *reading.|平板电脑的出现改变了我们的阅读方式。
+Q3.4 With exams ~near his approach to *revision changed.|临近考试，他的复习方法变了。
+Q3.5 A ~storm tested our approach to flood *control.|一场暴风雨考验了我们的防洪方法。
+@approach.nearness 时间与距离|检查后面的事物有没有越来越近。|时间或物体正向某个时点或地点靠近
+Q1.1 Birds sensed the approach of *winter.|鸟儿感到冬天将近。
+Q1.2 We heard the approach of a *train.|我们听到火车驶近的声音。
+Q1.3 Dark clouds signaled the approach of a *storm.|乌云预示风暴临近。
+Q1.4 The approach of *dawn brought light.|拂晓将至，天亮了起来。
+Q1.5 Prices rise with the approach of *Christmas.|圣诞节将近，物价上涨。
+Q2.1 The dog barked at the approach of a *stranger.|陌生人走近时狗叫了。
+Q2.2 Fresh buds mark the approach of *spring.|新芽标志着春天临近。
+Q2.3 His *footsteps *announced his approach.|脚步声表明他走近了。
+Q2.4 With the approach of *midnight the streets emptied.|临近午夜，街道空了。
+Q2.5 The pilot warned us of the approach of thick *fog.|飞行员提醒我们浓雾将至。
+Q3.1 Our ~plan changed with the approach of the *deadline.|随着期限临近，我们改变了计划。
+Q3.2 A new ~method can detect the approach of a *hurricane.|新方法能探测到飓风逼近。
+Q3.3 The ~teacher grew anxious at the approach of *exams.|考试将近，老师焦虑起来。
+Q3.4 Better ~technology revealed the approach of an *asteroid.|更好的技术发现了一颗小行星正在接近。
+Q3.5 Despite careful ~planning the approach of *night worried us.|虽然计划周密，夜幕将至仍让我们担心。
+@undertake.perform 开展工作|找出动词的直接宾语。|主语着手执行一项具体工作
+Q1.1 We undertake *research for hospitals.|我们为医院开展研究。
+Q1.2 They will undertake a *survey.|他们将开展调查。
+Q1.3 Engineers undertake bridge *repairs.|工程师着手修桥。
+Q1.4 Who can undertake this *task?|谁能承担这项任务？
+Q1.5 The team will undertake a new *project.|团队将开展新项目。
+Q2.1 Few firms can undertake such complex *work.|很少有公司能承担这么复杂的工作。
+Q2.2 We lack funds to undertake a full *review.|我们缺钱开展全面审查。
+Q2.3 Students undertake field *studies each summer.|学生每年暑假开展实地研究。
+Q2.4 The lab is ready to undertake further *tests.|实验室已准备开展更多测试。
+Q2.5 Specialists usually undertake these *inspections.|专家通常负责这些检查。
+Q3.1 The ~contract allows us to undertake *repairs.|合同允许我们开展维修。
+Q3.2 We ~promised to undertake a safety *audit.|我们答应开展安全审计。
+Q3.3 After signing the ~agreement they will undertake a *study.|签约后他们将开展研究。
+Q3.4 A written ~guarantee is needed before we undertake the *work.|我们开工前需要书面保证。
+Q3.5 The ~pledge inspired volunteers to undertake a river *cleanup.|这份誓言激励志愿者开展河道清理。
+@undertake.promise 作出保证|判断后面接名词还是不定式。|主语保证将来会履行某个行为
+Q1.1 I undertake *to *repay you.|我承诺还你钱。
+Q1.2 We undertake *to *deliver on time.|我们承诺按时交货。
+Q1.3 They undertake *to keep it *secret.|他们保证保密。
+Q1.4 Do you undertake *to *pay the fee?|你承诺支付费用吗？
+Q1.5 I *hereby undertake to *comply.|本人特此承诺遵照执行。
+Q2.1 Tenants must undertake in *writing to pay rent.|租户须书面保证付租金。
+Q2.2 We can only undertake to *try our best.|我们只能保证尽力。
+Q2.3 Both parties undertake never to *disclose these terms.|双方保证永不泄露这些条款。
+Q2.4 The buyer refused to undertake to *cover all costs.|买家拒绝承诺承担全部费用。
+Q2.5 Applicants undertake to *notify us of any change.|申请人承诺如有变动会通知我们。
+Q3.1 Before the ~survey we undertake to *protect your privacy.|调查前我们承诺保护你的隐私。
+Q3.2 For this ~project suppliers undertake to *meet every deadline.|对此项目供应商承诺按期完成各环节。
+Q3.3 The ~research partners undertake to *share the results.|研究伙伴承诺共享成果。
+Q3.4 After ~repairs we undertake to *refund any excess payment.|维修后我们承诺退还多付款项。
+Q3.5 Those doing the ~work must undertake to *follow these rules.|工作者必须承诺遵循这些规定。

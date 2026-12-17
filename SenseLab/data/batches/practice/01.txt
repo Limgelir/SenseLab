@@ -1,0 +1,96 @@
+@interest.hobby 个人爱好|先看是谁在做什么，再看介词后接的是哪类事物。|人主动投入时间、想了解某件事，表达的是关注和喜爱
+Q1.1 Her interest in *music grew after the *concert.|音乐会后，她对音乐的兴趣更浓了。
+Q1.2 Our school *club *sparked my interest in astronomy.|学校社团激起了我对天文学的兴趣。
+Q1.3 Few pupils showed interest in the *game.|很少有学生对这个游戏感兴趣。
+Q1.4 His interest in *cooking began at home.|他对烹饪的兴趣始于家中。
+Q1.5 I share her interest in *poetry.|我和她都喜欢诗歌。
+Q2.1 After one *lesson I *lost interest in the piano.|上了一节课我就对钢琴失去了兴趣。
+Q2.2 The *museum attracted public interest with its new *exhibition.|博物馆的新展览引起了公众的兴趣。
+Q2.3 The empty seats suggested little interest in the *lecture.|空座位多，说明大家对讲座不太感兴趣。
+Q2.4 A field *trip turned passing interest into a lifelong *passion.|一次实地考察让一时的兴趣变成了终身的热爱。
+Q2.5 What first caught your interest in this *exhibit?|这件展品最初是什么地方吸引了你？
+Q3.1 The ~bank *showed *little interest in financing our project.|这家银行对资助我们的项目兴趣不大。
+Q3.2 She studies ~loans out of *personal interest in *economics.|她研究贷款源于对经济学的个人兴趣。
+Q3.3 The ~accountant took a lively interest in my *sketches.|那位会计对我的素描很感兴趣。
+Q3.4 Despite the prize ~money, he lost interest in *competing.|尽管有奖金，他还是对参赛失去了兴趣。
+Q3.5 A talk on ~savings awakened her interest in *teaching.|一场储蓄讲座唤起了她对教学的兴趣。
+@interest.money 借贷与储蓄|找出搭配的动词，想想它作用于什么对象。|金额随存款或借款期限而变，指的是资金的使用成本或收益
+Q1.1 The *bank charges interest on student *loans.|银行对学生贷款收取利息。
+Q1.2 Early repayment cuts the interest you *owe.|提前还款能减少你应付的利息。
+Q1.3 The *lender reduced the interest on our *mortgage.|放贷机构降低了我们的房贷利息。
+Q1.4 Does this *account *pay interest?|这个账户支付利息吗？
+Q1.5 We earn more interest at the higher *rate.|利率更高，我们赚到的利息就更多。
+Q2.1 *Borrowers *pay interest on the money they *borrow.|借款人要为借来的钱支付利息。
+Q2.2 We paid twice the original *debt in interest alone.|光是利息我们就付了原债务的两倍。
+Q2.3 Your *savings *earn interest every month.|你的存款每个月都会产生利息。
+Q2.4 Leave the *deposit untouched and interest will accumulate.|存款不动就会不断产生利息。
+Q2.5 Each payment covers both *principal and interest.|每笔还款都包含本金和利息。
+Q3.1 Her ~hobby is funded by interest from government *bonds.|她用国债利息支付爱好方面的开销。
+Q3.2 Music ~lovers pay less interest on *loans to buy violins.|音乐爱好者购买小提琴的贷款利息较低。
+Q3.3 Our ~art club earns interest on its cash *reserves.|我们的艺术社团靠现金储备赚取利息。
+Q3.4 The ~museum spent its admission fees paying interest on a *loan.|博物馆把门票收入用来支付贷款利息。
+Q3.5 Even avid ~readers must pay interest on overdue *credit card bills.|再爱读书的人也得为逾期信用卡账单付利息。
+@issue.topic 社会讨论|试着找出句中可供讨论或拿在手里的东西。|需要讨论、表决或解决的对象是一个问题
+Q1.1 *Housing is a major issue for *voters.|住房是选民关心的重大议题。
+Q1.2 The council will *debate the issue tonight.|市议会今晚将辩论这个问题。
+Q1.3 Clean water became an *urgent issue after the *flood.|洪水过后，饮水安全成了紧迫问题。
+Q1.4 She *raised the issue of unequal *pay.|她提出了薪酬不平等的问题。
+Q1.5 We must *resolve this issue today.|我们今天必须解决这个问题。
+Q2.1 The two parties remain *divided over one issue.|两党仍在一个问题上意见不一。
+Q2.2 At issue is whether the plan is *fair.|争议的焦点是这个计划是否公平。
+Q2.3 Behind the delay lies a *safety issue.|延误的背后存在安全问题。
+Q2.4 No one dared to *bring up the issue at the *hearing.|听证会上没人敢提出这个问题。
+Q2.5 Their *disagreement turned a local issue into a national one.|他们的分歧使一个地方性问题变成了全国性议题。
+Q3.1 The ~magazine invited readers to *debate the issue of privacy.|杂志邀请读者讨论隐私问题。
+Q3.2 Our ~editor believes the real issue is rising *costs.|我们的编辑认为真正的问题是成本上涨。
+Q3.3 A ~newspaper survey revealed strong *opinions on the issue.|一项报纸调查显示大家对这个问题看法强烈。
+Q3.4 The ~journal devoted six pages to a single *ethical issue.|该期刊用了六页讨论一个伦理问题。
+Q3.5 Before going to ~print, we must *settle the issue of consent.|付印前我们必须解决授权同意的问题。
+@issue.edition 期刊出版|看看修饰目标词的成分，以及它和动词的关系。|能被印刷、订阅或按日期查找的是一册刊物
+Q1.1 The May issue of the *magazine is out.|杂志五月刊上市了。
+Q1.2 This issue has a red *cover.|这期刊物的封面是红色的。
+Q1.3 Each issue of the *journal contains six articles.|这本期刊每期有六篇文章。
+Q1.4 I missed an issue of my weekly *comic.|我的周刊漫画有一期没买到。
+Q1.5 The next issue will be *printed tomorrow.|下一期明天印刷。
+Q2.1 I bought one issue before taking out a *subscription.|我先买了一期才开始订阅。
+Q2.2 Her first story appeared in our winter issue on *page six.|她的第一篇小说刊登在冬季刊第六页。
+Q2.3 The library keeps one *copy of every issue.|图书馆每期都留存一本。
+Q2.4 We found the missing issue between two *volumes.|我们在两卷书之间找到了缺失的那期刊物。
+Q2.5 The entire issue sold out at the *newsstand.|那一期在报摊上全部售罄。
+Q3.1 The latest issue of our *magazine features a ~debate about water shortages.|我们最新一期杂志刊登了一场关于水资源短缺的辩论。
+Q3.2 Despite the ~controversy, every *copy of the issue sold.|尽管有争议，这期刊物还是全部卖完了。
+Q3.3 The issue with the ~election *cover arrived late.|封面报道选举的那期刊物到得晚了。
+Q3.4 A ~dispute over printing delayed the *release of our anniversary issue.|印刷纠纷推迟了周年特刊的发行。
+Q3.5 The ~policy review fills half the *pages in this issue.|政策评论占了这期刊物一半的篇幅。
+@assume.suppose 推断与假设|看后面是未经证实的判断，还是一个需要接手的任务。|说话者先把某个判断当成成立的前提
+Q1.1 Let us assume *that the road is *clear.|我们先假定道路畅通。
+Q1.2 Do not assume everyone *agrees.|别想当然地认为人人都同意。
+Q1.3 We assume the data are *accurate.|我们假定数据准确。
+Q1.4 Why assume she is *wrong?|为什么认定她错了？
+Q1.5 I assume you already *know the answer.|我想你已经知道答案了。
+Q2.1 For this *calculation assume a constant speed.|做这道计算题时假定速度不变。
+Q2.2 With no *evidence, we can only assume the worst.|没有证据，我们只能作最坏的推测。
+Q2.3 The models assume *equal access to education.|这些模型假定人人都能平等接受教育。
+Q2.4 It would be unwise to assume the *trend will *last.|认定这个趋势会持续下去并不明智。
+Q2.5 Most visitors assume the building is much *older.|大多数游客以为这栋楼的年代更久远。
+Q3.1 We assume ~responsibility *lies with the owner.|我们推定责任在业主一方。
+Q3.2 Do you assume every ~leader *wants more power?|你是不是以为每个领导都想要更多权力？
+Q3.3 Analysts assume the new ~director will *resign.|分析人士推测新任主管将辞职。
+Q3.4 It is tempting to assume the ~role is *easy.|人们很容易以为这个角色很轻松。
+Q3.5 Never assume that ~control of a company *guarantees profits.|切勿以为掌控公司就一定能盈利。
+@assume.accept 职责交接|往后读完，检查名词后面是否还跟着一个谓语。|某个人或机构接手原有的责任、职权或任务
+Q1.1 I will assume *responsibility for the budget.|我将承担预算管理责任。
+Q1.2 The deputy will assume *command tomorrow.|副手明天将接掌指挥权。
+Q1.3 New members assume their *duties in June.|新成员六月开始履职。
+Q1.4 Who will assume *control of the team?|谁将接管团队？
+Q1.5 She will assume *office on Monday.|她将在周一就职。
+Q2.1 When the manager leaves, I assume her *role.|经理离开时由我接替她的角色。
+Q2.2 The buyer must assume all outstanding *debts.|买方必须承担全部未清偿债务。
+Q2.3 Small firms cannot assume the entire *risk.|小公司无法承担全部风险。
+Q2.4 On graduation they assume full *care of the animals.|毕业后他们全面接手动物照护工作。
+Q2.5 Under the agreement we assume *ownership of the site.|按协议我们取得该场地的所有权。
+Q3.1 Despite doubts about the ~forecast, she agreed to assume *leadership.|尽管不相信预测，她仍同意接任领导。
+Q3.2 The ~theory does not explain why parents assume this *burden.|该理论没有解释父母为何承担这种负担。
+Q3.3 Few ~expected the city to assume *control of the port.|很少有人料到市政府会接管港口。
+Q3.4 Even without ~proof of fault, we will assume *liability.|即使没有过错证据，我们也将承担责任。
+Q3.5 If the ~prediction holds, volunteers will assume new *duties.|如果预测成真，志愿者将承担新职责。

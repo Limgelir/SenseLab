@@ -1,0 +1,96 @@
+@watch.clock 计时用品|看它是否能被佩戴或修理。|这里指戴在腕上查看时间的物品
+Q1.1 My watch shows the *time.|我的手表显示时间。
+Q1.2 He wears a watch on his *wrist.|他手腕上戴着手表。
+Q1.3 This watch needs a new *battery.|这块手表需要新电池。
+Q1.4 Her watch is five *minutes *fast.|她的表快五分钟。
+Q1.5 I *bought a *silver watch.|我买了一块银表。
+Q2.1 The watch stopped *ticking at midnight.|午夜时手表停止走动。
+Q2.2 Can you fix my watch *strap?|能修修我的表带吗？
+Q2.3 She *glanced at her watch before leaving.|她离开前看了一眼手表。
+Q2.4 I set my watch by the station *clock.|我照车站的钟对了表。
+Q2.5 Water got under the watch *face.|水进到了表盘下面。
+Q3.1 During the ~film my watch *alarm rang.|看电影时我的手表闹铃响了。
+Q3.2 At the ~match I checked my watch for the *time.|比赛时我看表确认时间。
+Q3.3 The ~viewer *lost a *gold watch.|观众丢了金表。
+Q3.4 His ~television ad features a watch with a leather *band.|他的电视广告展示了一块皮带手表。
+Q3.5 This watch counts *steps while I ~see the sights.|游览景点时这块表记录步数。
+@watch.look 观看活动|判断谁在看什么。|这里指把目光投向正在发生的事情
+Q1.1 We watch *movies together.|我们一起看电影。
+Q1.2 I watch *TV at night.|我晚上看电视。
+Q1.3 Come watch the *game.|来看比赛吧。
+Q1.4 They watch the *sunset.|他们看日落。
+Q1.5 Can I watch the *show?|我能看演出吗？
+Q2.1 Tourists gather to watch whales *jump.|游客聚集起来看鲸鱼跃出水面。
+Q2.2 We stayed up to watch the *final.|我们熬夜看决赛。
+Q2.3 She likes to watch people *dance.|她喜欢看人跳舞。
+Q2.4 Every morning I watch the *news.|每天早上我看新闻。
+Q2.5 You can watch the lesson *online.|你可以在线看课。
+Q3.1 At ~noon we watch the *parade.|中午我们看游行。
+Q3.2 I have ten ~minutes to watch the *highlights.|我有十分钟看精彩片段。
+Q3.3 When the ~alarm rings watch the *screen.|铃响时看屏幕。
+Q3.4 We watch a ~clock maker *assemble tiny parts.|我们观看钟表匠组装小零件。
+Q3.5 Do you have ~time to watch the *replay?|你有时间看回放吗？
+@state.condition 身心状况|留意前面有没有限定词。|这里指人或事物当时的情形
+Q1.1 He was in a state of *shock.|他处于震惊状态。
+Q1.2 The house is in a *poor state of *repair.|这座房子年久失修。
+Q1.3 Her *mental state *improved.|她的精神状态好转了。
+Q1.4 Ice is water in a *solid state.|冰是固态的水。
+Q1.5 The news left us in a state of *confusion.|消息让我们陷入困惑。
+Q2.1 The machine returned to its *normal state.|机器恢复了正常状态。
+Q2.2 Sleep affects your *emotional state.|睡眠影响情绪状态。
+Q2.3 We found the room in a state of *chaos.|我们发现房间一片混乱。
+Q2.4 The garden was in a *neglected state.|花园处于荒废状态。
+Q2.5 I was in no state to *drive.|我当时的状态不适合开车。
+Q3.1 The ~report described the state of her *health.|报告描述了她的健康状况。
+Q3.2 He could barely ~speak in his *anxious state.|他焦虑得几乎说不出话来。
+Q3.3 A ~statement about the state of the *economy caused debate.|一份有关经济状况的声明引起争论。
+Q3.4 The ~form asks about your *mental state.|表格询问你的精神状况。
+Q3.5 She ~explained how heat changes the state of *matter.|她解释了热如何改变物质状态。
+@state.say 说明信息|看它是否直接带着要说的内容。|这里指明确说出或写出信息
+Q1.1 Please state your *name.|请说出姓名。
+Q1.2 State your *reasons clearly.|请清楚说明理由。
+Q1.3 The rules state the *deadline.|规则写明了期限。
+Q1.4 Can you state the main *idea?|你能陈述主旨吗？
+Q1.5 Both signs state that smoking is *forbidden.|两块牌子都写着禁止吸烟。
+Q2.1 Applicants should state which course they *prefer.|申请人应说明偏好哪门课。
+Q2.2 The instructions fail to state the correct *dose.|说明书没写明正确用量。
+Q2.3 I wish to state my *opinion.|我想陈述看法。
+Q2.4 Witnesses must state exactly *what they *saw.|证人必须确切陈述所见。
+Q2.5 The minutes state when the vote *occurred.|会议记录写明了投票时间。
+Q3.1 Even in ~shock she could state her *address.|即便受到惊吓她也能说出地址。
+Q3.2 Please state your current ~health *concerns.|请说明目前担心的健康问题。
+Q3.3 The ~emotional speaker tried to state the *facts.|激动的发言人试图陈述事实。
+Q3.4 Can the ~patient state his date of *birth?|病人能说出出生日期吗？
+Q3.5 Reports on the ~economy state that prices have *fallen.|经济报告指出物价已经下跌。
+@engage.involve 参与活动|看后面有没有具体的互动活动。|这里指让他人投入某项活动
+Q1.1 Teachers engage students in *discussion.|老师让学生参与讨论。
+Q1.2 We engage children in *games.|我们让孩子们参与游戏。
+Q1.3 Stories engage readers in *solving mysteries.|故事让读者参与解谜。
+Q1.4 The event will engage families in *sports.|活动会让家庭参与运动。
+Q1.5 Try to engage everyone in the *debate.|尽量让大家加入辩论。
+Q2.1 A puzzle can engage a quiet class in *learning.|谜题能让安静的班级投入学习。
+Q2.2 How do we engage residents in *planning?|如何让居民参与规划？
+Q2.3 We use songs to engage children in *reading.|我们用歌曲让孩子投入阅读。
+Q2.4 The campaign aims to engage voters in *dialogue.|活动旨在让选民参与对话。
+Q2.5 The coach found ways to engage shy players in *practice.|教练想办法让害羞的球员投入训练。
+Q3.1 The ~lawyer used questions to engage us in *discussion.|律师用提问让我们参与讨论。
+Q3.2 We engage ~employees in *choosing a logo.|我们让员工参与选择标志。
+Q3.3 A ~consultant helped engage parents in *learning.|一位顾问帮助家长参与学习。
+Q3.4 The ~director used a *quiz to engage the *audience.|导演用问答让观众参与。
+Q3.5 A ~paid host will engage guests in a *contest.|受雇的主持人会让宾客参与竞赛。
+@engage.hire 委托服务|检查有没有委托、酬劳或专业服务的迹象。|这里指请专业人员提供服务
+Q1.1 We must engage a *lawyer.|我们得聘请律师。
+Q1.2 They will engage a private *tutor.|他们要雇私人教师。
+Q1.3 Our firm plans to engage an *auditor.|公司计划聘用审计师。
+Q1.4 We can afford to engage a *chef.|我们雇得起厨师。
+Q1.5 Please engage a professional *translator.|请聘请专业译员。
+Q2.1 The family decided to engage a *nurse for the night.|家人决定雇一名夜班护士。
+Q2.2 Can we engage an architect for a fixed *fee?|能按固定费用聘请建筑师吗？
+Q2.3 Funds were set aside to engage two *consultants.|预留了资金聘请两名顾问。
+Q2.4 She wants to engage a *photographer for her *wedding.|她想聘请婚礼摄影师。
+Q2.5 The hotel will engage extra *staff for the *season.|酒店将在旺季增聘员工。
+Q3.1 For the ~debate we will engage a *paid moderator.|我们将为辩论付费聘请主持人。
+Q3.2 The ~students pooled money to engage a *coach.|学生们凑钱聘请教练。
+Q3.3 Our ~game club voted to engage a lawyer on *retainer.|游戏社投票决定聘请常年律师。
+Q3.4 To lead the ~discussion we plan to engage an *outside *facilitator.|我们计划聘请外部引导员主持讨论。
+Q3.5 The ~reading group can engage a tutor at an *hourly rate.|读书小组可按小时付费聘请老师。

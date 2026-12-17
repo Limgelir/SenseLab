@@ -1,0 +1,294 @@
+@break.damage
+#kitchen
+Dropping the bowl could break it.
+Frozen butter can break a thin knife.
+Please do not break my favorite cup.
+Another fall would break the handle.
+Metal spoons sometimes break delicate china.
+#window
+Hail could break both upstairs windows.
+Did the stone break any glass?
+Heavy branches might break the skylight.
+They had to break a window to escape.
+A flying ball can break this pane.
+#campus
+Never bend the ruler or it will break.
+Those heavy books could break the shelf.
+Will the desk legs break under pressure?
+Someone managed to break the wooden bench.
+Rough use may break these classroom chairs.
+#moving
+Wrap the vase so it will not break.
+Careless movers often break fragile plates.
+A sudden stop could break our mirror.
+Did you break anything during the move?
+Thin ornaments break easily in transit.
+#sports
+A hard kick could break his glasses.
+Weak sticks often break during practice.
+Try not to break another racket.
+Even gentle swings can break a worn bat.
+These plastic goals break in cold weather.
+#ice
+Your weight might break the frozen surface.
+Workers use picks to break thick ice.
+Will those floating sheets break apart?
+Stones break the crust around the pond.
+Fishing boats can break a layer of ice.
+#repair
+Pliers could break this tiny screw.
+Do not break the plastic cover.
+Rust makes old pipes break easily.
+Both wooden pegs may break under strain.
+Too much force can break a hinge.
+#craft
+Use a hammer to break the tiles.
+Can we break this clay pot safely?
+Let the dry shell break into pieces.
+Hard blows sometimes break the carving.
+Small beads break when pressed too firmly.
+@break.rest
+#office
+Everyone needs a break after typing.
+Office staff share a morning break.
+Our next break begins at eleven.
+Take a break before writing more emails.
+I spent my break stretching outside.
+#library
+She closed her book for a break.
+A quiet break helped me focus again.
+We need a study break soon.
+During my break I walked between shelves.
+Shall we have a break from reading?
+#match
+Players returned refreshed after the break.
+The coach called for a water break.
+Our team rested during a brief break.
+A break between games saved his energy.
+We discussed tactics over the break.
+#journey
+Plan a break halfway through the drive.
+Drivers deserve a proper lunch break.
+We stopped near a lake for a break.
+How long was your last driving break?
+A roadside break relieved my sore back.
+#rehearsal
+Dancers asked for an early break.
+The choir took a ten minute break.
+Rest your voice during this break.
+Our director announced a break before rehearsal resumed.
+Musicians stretched their fingers at the break.
+#factory
+Workers get a paid afternoon break.
+No machines run during the meal break.
+Her shift includes one long break.
+I sat with colleagues on my break.
+Is it time for our tea break?
+#lecture
+We had a break between lectures.
+Class continued after a short coffee break.
+Our teacher offered us a quick break.
+Students welcomed the unexpected break from grammar.
+Questions can wait until the break ends.
+#hike
+We enjoyed a welcome break uphill.
+This bench offers hikers a comfortable break.
+One more climb remains before our next break.
+Everyone drank water throughout the break.
+My feet needed a longer break.
+@figure.number
+#sales
+Last quarter's sales figure surprised our accountant.
+We revised the monthly figure downward.
+Is that revenue figure in dollars?
+Orders reached a record figure in August.
+The final figure excludes online purchases.
+#population
+Census officials released a lower figure.
+That population figure includes temporary workers.
+A rounded figure makes population comparisons easier.
+No reliable figure exists for earlier residents.
+Migration may explain the rising figure.
+#budget
+The budget figure covers all three buildings.
+Enter a separate figure for equipment.
+That figure exceeds our spending limit.
+Please confirm this year's total figure.
+She added a zero to the figure.
+#survey
+Researchers questioned the published figure for unemployment.
+The correct figure is twelve percent.
+Which survey produced this figure?
+A single figure cannot capture every response.
+Their estimate nearly doubled our original figure.
+#stadium
+Police gave a different attendance figure.
+The crowd figure fell below expectations.
+Officials checked the figure against ticket counts.
+An exact figure for spectators remains unavailable.
+Reporters quoted yesterday's figure in error.
+#energy
+Compare this figure with winter electricity use.
+Their daily consumption figure looks unusually high.
+A meter supplied the missing figure.
+Can you calculate a yearly figure?
+This figure represents average power use per household.
+#tuition
+Parents requested a precise figure for tuition.
+What does that fee figure include?
+The school published a revised figure yesterday.
+Scholarships bring the average figure down.
+His estimate matched the official figure exactly.
+#accounts
+Copy each figure into the appropriate column.
+A negative figure indicates a loss.
+One incorrect figure spoiled the total.
+Check the figure beside transport costs.
+Our auditor circled a suspicious figure.
+@figure.person
+#politics
+She became a major figure in local politics.
+Voters trusted this familiar public figure.
+The senator was once a controversial figure.
+He emerged as a prominent opposition figure.
+No political figure attended the dinner.
+#arts
+Critics praised an influential figure in painting.
+That sculptor remains a celebrated figure abroad.
+Meet a leading figure in modern dance.
+She became a central figure among designers.
+Every artist admired this legendary figure.
+#sport
+Fans greeted a popular figure in baseball.
+The captain became a national figure overnight.
+A respected sporting figure opened our stadium.
+Her coach is a father figure to many.
+He remains a beloved figure among runners.
+#history
+Our class studied a famous historical figure.
+The queen was a powerful figure then.
+Which figure led the early reforms?
+That general became a heroic figure.
+Historians disagree about this mysterious figure.
+#campus
+Our dean is a familiar figure here.
+Students honored a key figure in chemistry.
+The librarian became a trusted figure on campus.
+He was an important figure in education.
+We interviewed a senior figure at college.
+#music
+Jazz lost an outstanding figure last week.
+The composer was a remarkable figure.
+Each singer remembered that inspiring figure differently.
+Her teacher became a leading figure in opera.
+This figure in rock music rarely toured.
+#industry
+A prominent business figure addressed the conference.
+His father was a major banking figure.
+Employees admired that powerful figure in finance.
+She remains an influential figure among investors.
+Our director disliked being a public figure.
+#community
+Volunteers respected this quiet figure in town.
+Our mayor is a well-known local figure.
+A popular community figure organized the festival.
+He was a beloved figure at church.
+Neighbors remember her as a generous figure.
+@demonstrate.prove
+#evidence
+These figures demonstrate a steady decline.
+Fresh evidence may demonstrate his innocence.
+What do the latest findings demonstrate?
+Both reports demonstrate serious gaps in funding.
+Our results clearly demonstrate the value of teamwork.
+#learning
+High scores demonstrate real progress in reading.
+Essays should demonstrate independent thought.
+Her questions demonstrate an excellent grasp of history.
+Good answers demonstrate more than memory.
+Students must demonstrate knowledge of local customs.
+#climate
+Rising temperatures demonstrate a clear warming trend.
+These records demonstrate changes in seasonal rainfall.
+Dry wells demonstrate the severity of drought.
+Satellite images demonstrate widespread loss of forest.
+Storm losses demonstrate why coastal planning matters.
+#service
+Prompt replies demonstrate respect for customers.
+Their actions demonstrate a commitment to quality.
+Fewer complaints demonstrate an improvement in service.
+Such delays demonstrate poor management.
+Staff surveys demonstrate growing frustration with hours.
+#skills
+Applicants must demonstrate strong analytical skills.
+Your portfolio can demonstrate artistic ability.
+Good leaders demonstrate patience under pressure.
+Recent projects demonstrate her talent for design.
+These examples demonstrate his command of English.
+#science
+Experiments demonstrate a link between light and growth.
+The measurements demonstrate significant variation in weight.
+Tests demonstrate that this metal bends easily.
+Further trials could demonstrate greater efficiency.
+Our samples demonstrate the presence of salt.
+#planning
+Crowded buses demonstrate the need for investment.
+Long queues demonstrate a shortage of staff.
+Recent failures demonstrate weaknesses in our plan.
+These maps demonstrate unequal access to parks.
+Empty classrooms demonstrate how demand has fallen.
+#values
+His choices demonstrate remarkable courage.
+Volunteers demonstrate their concern for others.
+Shared meals demonstrate the importance of tradition.
+Such gifts demonstrate genuine friendship.
+Her letters demonstrate deep affection for home.
+@demonstrate.protest
+#fees
+Students will demonstrate against rising tuition.
+Hundreds plan to demonstrate outside the college.
+Graduates joined undergraduates to demonstrate for lower fees.
+Protesters gathered to demonstrate before the university vote.
+Our classmates may demonstrate near the gates.
+#housing
+Tenants often demonstrate against unfair rent increases.
+Families marched downtown to demonstrate for better housing.
+Residents intend to demonstrate outside city hall.
+Why did neighbors demonstrate in the square?
+Crowds continue to demonstrate over housing costs.
+#wages
+Factory workers voted to demonstrate for higher pay.
+Union members demonstrate peacefully every Friday.
+Employees gathered outside to demonstrate against wage cuts.
+Nurses may demonstrate during their lunch hour.
+Thousands are expected to demonstrate near parliament.
+#parks
+Local groups will demonstrate against tree removal.
+Parents want to demonstrate for cleaner parks.
+Citizens gathered to demonstrate beside the river.
+Campaigners demonstrate whenever the forest faces development.
+People plan to demonstrate along the proposed road.
+#transport
+Commuters decided to demonstrate over fare increases.
+Cyclists intend to demonstrate for safer streets.
+Bus passengers will demonstrate at the station.
+Drivers marched together to demonstrate against new tolls.
+Supporters may demonstrate during the transport debate.
+#freedom
+Journalists gathered to demonstrate for press freedom.
+Crowds demonstrate in support of free speech.
+Citizens have a right to demonstrate peacefully.
+Activists will demonstrate against restrictions on newspapers.
+Writers chose to demonstrate outside the ministry.
+#schools
+Teachers plan to demonstrate against school closures.
+Parents will demonstrate before the board meeting.
+Young people demonstrate for equal educational opportunities.
+Entire families came to demonstrate in protest.
+Several groups intend to demonstrate across town.
+#heritage
+Artists will demonstrate against the proposed demolition.
+Museum supporters gathered to demonstrate on Saturday.
+Volunteers will demonstrate by the old theater.
+Campaigners demonstrate in defense of historic streets.
+People traveled overnight to demonstrate for preservation.

@@ -1,0 +1,294 @@
+@draw.sketch
+#portrait
+Can you draw my face from memory?
+Draw the eyes with a soft pencil.
+She learned to draw realistic portraits.
+Artists often draw faces in profile.
+Let me draw your smile first.
+#map
+Draw a route from home to school.
+Please draw the coastline in blue.
+Could you draw our village on paper?
+Use ink to draw the main roads.
+I forgot to draw a compass on my map.
+#math
+We must draw two equal angles.
+Use your ruler to draw straight lines.
+Draw a circle around this triangle.
+Students draw graphs on square paper.
+How do I draw a perfect curve?
+#nature
+Children love to draw forest animals.
+We stopped to draw the distant hills.
+Draw each leaf in careful detail.
+She can draw horses without a model.
+I like to draw birds in flight.
+#design
+Architects draw detailed plans before construction.
+Draw the entrance on your sketchpad.
+He offered to draw a floor plan.
+Designers usually draw several possible layouts.
+Could we draw the windows slightly larger?
+#cartoon
+She taught me to draw comic characters.
+Draw a funny hat above his ears.
+My brother can draw excellent cartoons.
+We draw speech bubbles beside each face.
+Try to draw the monster in green.
+#class
+Pupils draw pictures with colored chalk.
+May I draw on the blackboard?
+Draw something that represents your family.
+Teachers asked us to draw our homes.
+Even beginners can draw simple shapes.
+#science
+Draw a diagram of the human heart.
+Scientists draw what they see through microscopes.
+I used charcoal to draw the skeleton.
+Draw the roots below the soil.
+We had to draw every bone separately.
+@draw.attract
+#tourists
+Ancient temples draw visitors from distant countries.
+Can these gardens draw more tourists?
+Lakes draw large crowds in summer.
+New attractions may draw families back downtown.
+The islands draw travelers seeking quiet beaches.
+#performance
+Evening shows draw an enthusiastic audience.
+Famous singers draw fans to outdoor concerts.
+Will the play draw enough viewers?
+Comedy festivals often draw younger crowds.
+These performances draw locals as well as tourists.
+#attention
+Bright colors draw attention to the label.
+Her unusual style may draw curious looks.
+Why did his comments draw so much attention?
+Clear titles draw readers into a story.
+Sudden movements draw every eye toward the stage.
+#customers
+Shops draw customers with free samples.
+Lower fares could draw new passengers.
+These discounts draw shoppers away from competitors.
+Fresh bread helps draw people inside.
+Good reviews draw diners to small restaurants.
+#debate
+Controversial plans draw large crowds to council meetings.
+The proposal could draw support from students.
+His remarks may draw international interest.
+Tax reforms draw attention from investors.
+Proposed rule changes may draw more parents into the debate.
+#talent
+Research grants draw talented graduates abroad.
+Better facilities can draw experienced teachers.
+Startups draw engineers with flexible hours.
+Our college hopes to draw international students.
+Fair wages help draw skilled workers here.
+#sports
+Local races draw hundreds of runners.
+Major tournaments draw crowds to this stadium.
+Could weekend games draw younger fans?
+Finals usually draw the largest television audience.
+Football matches draw supporters across the border.
+#media
+Dramatic headlines draw more online readers.
+Interesting pictures draw viewers to our channel.
+Short videos draw considerable public interest.
+Exclusive interviews can draw a wider audience.
+Podcasts draw listeners through personal stories.
+@current.now
+#rules
+Our current policy allows remote work.
+The current rules still apply here.
+Under current law the permit remains valid.
+We reviewed all current safety regulations.
+Why change the current system now?
+#jobs
+She enjoys her current teaching position.
+My current employer offers flexible hours.
+His current contract expires next spring.
+The current manager joined in May.
+List your current occupation on this form.
+#prices
+At current prices few families can afford rent.
+Check the current exchange rate before departure.
+Our current budget covers travel only.
+Their current income barely covers expenses.
+Are current charges likely to rise?
+#events
+Students discuss current events every Monday.
+Her report focuses on current affairs.
+Follow the current election campaign online.
+Reporters questioned the current mayor yesterday.
+Does this reflect current public opinion?
+#technology
+The current version includes offline maps.
+Can your current phone run this software?
+Our current equipment needs an upgrade.
+We compared several current models of laptop.
+The current network supports video calls.
+#study
+This article summarizes current research on memory.
+Our current course ends next month.
+Current students receive free library cards.
+The current textbook contains useful diagrams.
+Teachers discussed current methods of assessment.
+#conditions
+Current conditions favor outdoor sports.
+Avoid travel during the current storm.
+Our current weather differs from last summer's.
+The current forecast predicts heavy rain.
+How serious is the current water shortage?
+#personal
+Please provide your current home address.
+His current goal is fluent English.
+My current schedule leaves weekends free.
+Does your current plan include exercise?
+Friends know little about her current situation.
+@current.flow
+#river
+A strong current carried branches downstream.
+Our boat struggled against the river current.
+Here the current runs toward the bridge.
+Leaves floated slowly with the current.
+The current swept our raft past town.
+#ocean
+A warm current passes close to our island.
+Oceanographers tracked the current across deep water.
+The cold current brings fish closer to shore.
+This ocean current affects nearby islands.
+Ships travel faster with a favorable current.
+#swimming
+Swimmers noticed a powerful current near shore.
+A hidden current pulled him offshore.
+She swam steadily against a gentle current.
+Lifeguards warned us about the outgoing current.
+Even experienced swimmers feared that current.
+#fishing
+The current carried bait under the dock.
+Trout face upstream into the current.
+A swift current moved our fishing nets.
+Fish rested where the current was weak.
+We cast our lines across the current.
+#kayak
+The kayak turned sharply in the current.
+Paddle harder when the current changes direction.
+Our guide steered toward a slower current.
+A sudden current pushed us sideways.
+Boats drifted wherever the current took them.
+#tide
+The tidal current reversed at noon.
+Seaweed moved with the incoming current.
+Our ferry crossed a narrow tidal current.
+At low tide the current weakened.
+The harbor current shifts twice daily.
+#streams
+Pebbles rolled along in the swift current.
+Spring rain made the current stronger upstream.
+Water insects cling to rocks against the current.
+A small current carried petals around stones.
+The current quickened below the waterfall.
+#diving
+Divers followed the underwater current northward.
+Bubbles revealed the direction of the current.
+The current tugged at our diving equipment.
+Below the reef we found a calmer current.
+Underwater cameras recorded sand moving in the current.
+@interpret.explain
+#data
+Researchers interpret the data quite differently.
+How should we interpret these statistics?
+Survey teams interpret responses using clear criteria.
+You need context to interpret this figure.
+Economists sometimes interpret identical results differently.
+#poetry
+Readers interpret this poem in many ways.
+How do you interpret the final verse?
+Critics interpret the rose as a symbol.
+We tried to interpret each hidden image.
+Students interpret difficult passages in small groups.
+#behavior
+Children may interpret silence as anger.
+How would a visitor interpret that gesture?
+Friends sometimes interpret his shyness as pride.
+I cannot interpret her sudden change of mood.
+Do not interpret politeness as agreement.
+#rules
+Courts interpret laws in specific cases.
+Lawyers disagree on how to interpret this clause.
+Officials interpret the new policy strictly.
+We asked experts to interpret these regulations.
+Different schools interpret this rule differently.
+#history
+Historians interpret letters as evidence of friendship.
+We must interpret ancient records with care.
+Scholars interpret the discovery as a turning point.
+How might future generations interpret our decisions?
+Museums help visitors interpret the past.
+#signals
+Pilots learn to interpret weather charts.
+Can you interpret the symbols on this map?
+Drivers must interpret road signs quickly.
+Sailors interpret dark clouds as a warning.
+Guides interpret animal tracks in the snow.
+#science
+More evidence could help us interpret this finding.
+Students interpret graphs after each experiment.
+Scientists interpret the pattern as seasonal growth.
+Could you interpret these unusual observations?
+Several theories help us interpret the measurements.
+#communication
+People often interpret messages without enough context.
+How did your teacher interpret that remark?
+They may interpret our reply as refusal.
+Managers should interpret complaints as useful feedback.
+I struggled to interpret his brief note.
+@interpret.translate
+#visitors
+She can interpret for our overseas guests.
+Volunteers interpret between English and Chinese at receptions.
+Who will interpret during the welcome speech?
+A bilingual student offered to interpret for visitors.
+Please interpret each greeting into Spanish.
+#trade
+We hired someone to interpret at negotiations.
+Would you interpret for our buyer from France?
+Both companies need professionals to interpret during talks.
+I had to interpret the sales pitch into French.
+Two colleagues interpret between the business partners.
+#conference
+Delegates listened as translators began to interpret.
+Experts interpret speeches through wireless headsets.
+She trained to interpret at international conferences.
+Can he interpret the speaker's English into German?
+Linguists take turns to interpret during sessions.
+#tour
+Local guides interpret for tourists from Japan.
+I helped interpret between our driver and guests.
+Bilingual staff interpret spoken directions for travelers.
+Will anyone interpret in Italian during the tour?
+A bilingual guide will interpret at our hotel.
+#interview
+A colleague will interpret for the foreign reporter.
+Please interpret the interview into spoken Chinese.
+She wore headphones to interpret each reply into English.
+Who can interpret between the two speakers?
+Volunteers interpret questions for visiting athletes.
+#class
+Teachers interpret for parents who speak little English.
+Our bilingual tutor can interpret during lectures.
+She agreed to interpret the principal's speech.
+Exchange students sometimes interpret for their classmates.
+Could you interpret his questions into Korean?
+#festival
+Musicians asked me to interpret backstage.
+Several volunteers interpret in three languages at concerts.
+She can interpret the director's remarks into English.
+We arranged for guides to interpret on stage.
+Bilingual hosts interpret live for visiting performers.
+#community
+Staff interpret for newcomers at public meetings.
+He learned to interpret between Arabic and French.
+Neighbors helped interpret for a Spanish family.
+The center pays graduates to interpret by phone.
+Can someone interpret the announcement into Russian?

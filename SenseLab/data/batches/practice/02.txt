@@ -1,0 +1,96 @@
+@plant.living 园艺观察|找出描述外形或规模的词。|对象有生命，会生长或需要照料
+Q1.1 This plant has purple *flowers.|这株植物开紫花。
+Q1.2 *Water the plant daily.|每天给这株植物浇水。
+Q1.3 My plant needs more *sunlight.|我的植物需要更多阳光。
+Q1.4 The plant grew new *leaves.|这株植物长出了新叶。
+Q1.5 A tiny plant took *root.|一株小植物扎下了根。
+Q2.1 One plant *survived the frost.|只有一株植物熬过了霜冻。
+Q2.2 Move the plant into a larger *pot.|把植物移到大一点的花盆里。
+Q2.3 A bee landed on the plant to collect *pollen.|一只蜜蜂落在植物上采花粉。
+Q2.4 By June the plant had begun to *bloom.|到六月这株植物开始开花了。
+Q2.5 No other plant can *grow in such salty soil.|没有别的植物能在这么咸的土里生长。
+Q3.1 The ~factory gardener *trimmed a *climbing plant by the gate.|工厂园丁修剪了大门旁的藤本植物。
+Q3.2 A ~worker rescued a *wilting plant.|一名工人救活了一株蔫了的植物。
+Q3.3 This plant produces *seeds used in oil ~production.|这种植物结出的种子可用于榨油。
+Q3.4 Near the ~mill a rare plant grows *wild.|磨坊附近生长着一种珍稀的野生植物。
+Q3.5 We study how ~industrial *smoke affects plant *growth.|我们研究工业烟雾如何影响植物生长。
+@plant.factory 工业生产|观察对象能发生怎样的变化。|这里谈的是组织人员和设备从事生产的场所
+Q1.1 The steel plant *employs hundreds.|这家钢铁厂雇用了数百人。
+Q1.2 Our plant *assembles buses.|我们工厂组装公交车。
+Q1.3 The plant runs three *shifts.|这家工厂实行三班制。
+Q1.4 A new *assembly line opened at the plant.|工厂启用了一条新装配线。
+Q1.5 They built a *car plant near the railway.|他们在铁路附近建了汽车厂。
+Q2.1 The plant closed after a month of *strikes.|罢工一个月后工厂关闭了。
+Q2.2 Half the town works at the *cement plant.|镇上一半人在水泥厂上班。
+Q2.3 Safety inspectors halted *operations at the plant.|安全检查员下令工厂停产。
+Q2.4 A blackout left the plant *idle for hours.|停电使工厂停工数小时。
+Q2.5 Trucks carry *parts to the plant each morning.|卡车每天早上把零件运到工厂。
+Q3.1 Our plant *processes tea ~leaves.|这家工厂加工茶叶。
+Q3.2 A row of ~trees hides the *chemical plant from traffic.|一排树遮住了化工厂，来往车辆看不到它。
+Q3.3 The ~flower farm supplies a *perfume plant with raw *materials.|花卉农场向香水厂供应原料。
+Q3.4 The power plant *shut down during the ~growing season.|发电厂在作物生长季停机了。
+Q3.5 ~Seeds are sorted by *machines at the plant.|工厂用机器筛选种子。
+@charge.fee 服务定价|看动作后面跟着的是谁或什么。|有人要求顾客为商品或服务付钱
+Q1.1 They charge a small *fee.|他们收取少量费用。
+Q1.2 Hotels charge *extra for breakfast.|酒店另收早餐费。
+Q1.3 We charge ten *dollars per ticket.|每张票我们收十美元。
+Q1.4 Some banks charge for *transfers.|有些银行收取转账费。
+Q1.5 Do you charge for *delivery?|你们收配送费吗？
+Q2.1 Most tutors charge by the *hour.|多数家教按小时收费。
+Q2.2 Can a landlord charge *rent in advance?|房东能预收租金吗？
+Q2.3 The *museum plans to charge *visitors next year.|博物馆计划明年向参观者收费。
+Q2.4 They charge *double on public holidays.|法定假日他们收双倍费用。
+Q2.5 We never charge *customers for returned *items.|顾客退回的商品我们一律不收钱。
+Q3.1 Does the ~battery shop charge for *repairs?|这家电池店收维修费吗？
+Q3.2 The ~electric scooter company may charge a *parking *fee.|电动滑板车公司可能收取停车费。
+Q3.3 We charge *less for used ~phones.|二手手机我们卖得便宜些。
+Q3.4 Some ~power companies charge higher *rates at night.|有些电力公司夜间收费更高。
+Q3.5 They charge *guests for *lost ~cables.|他们向弄丢线缆的客人收费。
+@charge.battery 设备供电|判断动作结束后发生了什么变化。|电能进入设备以备使用
+Q1.1 Please charge my *phone.|请给我的手机充电。
+Q1.2 I need to charge this *battery.|我需要给这块电池充电。
+Q1.3 Use this *cable to charge the tablet.|用这根线给平板充电。
+Q1.4 Can I charge my laptop at this *outlet?|我能用这个插座给笔记本电脑充电吗？
+Q1.5 Solar *panels charge the lamp.|太阳能板为灯充电。
+Q2.1 It takes an hour to charge the *camera.|给相机充电要一小时。
+Q2.2 I forgot to charge my *earbuds before the flight.|登机前我忘了给耳机充电。
+Q2.3 The *plug came loose while I tried to charge the watch.|我给手表充电时插头松了。
+Q2.4 We charge the van when *electricity is cheap.|我们在电价低时给货车充电。
+Q2.5 A short ride can charge the *lights on this bike.|骑一小段路就能给这辆自行车的灯充电。
+Q3.1 For a small ~fee you can charge two *devices.|花一小笔钱就能给两台设备充电。
+Q3.2 Even cheap ~tickets let *passengers charge their *phones.|买便宜票的乘客也可以给手机充电。
+Q3.3 The ~cashier needs to charge the card *reader.|收银员得给读卡器充电。
+Q3.4 This ~rental car can charge at any public *station.|这辆租来的车可在任何公共充电站充电。
+Q3.5 The ~hotel offers a free *socket to charge your laptop.|酒店提供免费插座给笔记本电脑充电。
+@maintain.keep 保持稳定|看后面跟的是状态还是整句判断。|某种状态需要延续下去
+Q1.1 Try to maintain a *steady speed.|尽量保持匀速。
+Q1.2 Exercise helps maintain muscle *strength.|锻炼有助于保持肌肉力量。
+Q1.3 Guards maintain *order at the entrance.|保安在入口维持秩序。
+Q1.4 Maintain a safe *distance.|请保持安全距离。
+Q1.5 Both sides hope to maintain *peace.|双方都希望维持和平。
+Q2.1 We write weekly to maintain *contact.|我们每周写信保持联系。
+Q2.2 It takes *discipline to maintain this *pace.|保持这种节奏需要自律。
+Q2.3 Could the team maintain its *lead?|球队能保持领先吗？
+Q2.4 Extra blankets help maintain body *temperature.|多盖几条毯子有助于维持体温。
+Q2.5 Small shops struggle to maintain profit *margins.|小店很难维持利润率。
+Q3.1 Despite the ~argument she managed to maintain her *composure.|尽管发生争执，她还是保持了镇定。
+Q3.2 The ~witness tried to maintain *eye *contact.|证人试着保持目光接触。
+Q3.3 Analysts ~claim we can maintain *growth.|分析师声称我们能维持增长。
+Q3.4 Even under ~questioning he chose to maintain *silence.|即使受到盘问他也选择保持沉默。
+Q3.5 Critics ~insist the school must maintain high *standards.|批评者坚持学校必须保持高标准。
+@maintain.assert 陈述立场|试试找出说话者及其后面的成分。|说话者坚持某个说法成立
+Q1.1 I maintain *that we were *right.|我坚称我们没错。
+Q1.2 They maintain their *innocence.|他们坚称自己无辜。
+Q1.3 We maintain the report is *false.|我们坚称报道不实。
+Q1.4 Experts maintain that the risk is *low.|专家坚持认为风险很低。
+Q1.5 Both boys maintain they saw *nothing.|两个男孩都坚称什么也没看到。
+Q2.1 Despite the video, fans maintain the goal was *legal.|尽管有录像，球迷仍坚称进球有效。
+Q2.2 Some historians maintain the letter was *forged.|有些历史学家坚称信是伪造的。
+Q2.3 Her lawyers maintain she never *signed.|她的律师坚称她从未签字。
+Q2.4 Why maintain that nobody *knew?|为什么坚称没人知情？
+Q2.5 Many still maintain the old design worked *better.|许多人仍坚持认为旧设计更好。
+Q3.1 Officials maintain that prices will *remain ~stable despite the shortage.|官员坚称尽管短缺，价格仍将稳定。
+Q3.2 Drivers maintain the ~speed limit is too *strict.|司机们坚持认为限速太严。
+Q3.3 Doctors maintain that the ~temperature reading was *wrong.|医生坚称温度读数有误。
+Q3.4 The guards maintain that ~order was never *threatened.|保安坚称秩序从未受到威胁。
+Q3.5 Coaches maintain the team *lost its ~lead through bad *luck.|教练们坚称球队因运气不好丢掉了领先优势。

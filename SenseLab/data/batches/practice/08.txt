@@ -1,0 +1,96 @@
+@match.game 体育竞技|结合动作判断它需要什么参与者。|双方在一场体育活动中较量
+Q1.1 We won the *football match.|我们赢了足球赛。
+Q1.2 The *tennis match starts at noon.|网球赛中午开始。
+Q1.3 Who *won the match?|谁赢了比赛？
+Q1.4 *Fans watched the match.|球迷观看了比赛。
+Q1.5 The match ended in a *draw.|比赛以平局结束。
+Q2.1 Rain delayed the start of our *cricket match.|大雨推迟了板球比赛的开场。
+Q2.2 The *referee stopped the match.|裁判叫停了比赛。
+Q2.3 Only one *goal decided the match.|一个进球就决定了胜负。
+Q2.4 He missed the match with a knee *injury.|他因膝伤错过比赛。
+Q2.5 The *stadium emptied after the match.|赛后观众离开了体育场。
+Q3.1 Under bright ~lights the match went into *extra *time.|灯光下比赛进入加时。
+Q3.2 The ~flame *ceremony took place before the *opening match.|开幕赛前举行了圣火仪式。
+Q3.3 A ~fire alarm interrupted our *hockey match.|火警打断了我们的曲棍球比赛。
+Q3.4 The ~box *seats were full for the *final match.|决赛时包厢坐满了人。
+Q3.5 A ~spark of hope returned when we *scored late in the match.|终场前我们得分了，希望重燃。
+@match.stick 生活用火|观察它是怎样开始和结束的。|能点燃并很快烧完的是小木棒等引火物
+Q1.1 He *struck a match.|他划了根火柴。
+Q1.2 A match lit the *candle.|一根火柴点燃了蜡烛。
+Q1.3 The match *burned out.|火柴燃尽了。
+Q1.4 I *blew out the match.|我吹灭了火柴。
+Q1.5 We need a dry match for the *fire.|生火需要干火柴。
+Q2.1 One match remained in the little *box.|小盒子里只剩一根火柴。
+Q2.2 The wind killed the *flame of my match.|风吹灭了火柴的火焰。
+Q2.3 A damp match will not *light.|潮湿的火柴点不着。
+Q2.4 She held a *lit match near the stove.|她拿着点燃的火柴靠近炉子。
+Q2.5 *Smoke rose from the spent match.|烧过的火柴冒出烟来。
+Q3.1 The ~coach used a match to *light the lantern.|教练用火柴点亮灯笼。
+Q3.2 After the ~game we found a *burnt match.|赛后我们发现一根烧过的火柴。
+Q3.3 A ~player struck a match to start the *grill.|一名球员划火柴点烧烤炉。
+Q3.4 A ~fan shielded a *burning match from the wind.|一名球迷用手护着燃烧的火柴挡风。
+Q3.5 The ~winner lit a *campfire with one match.|获胜者用一根火柴点燃了篝火。
+@subject.discipline 学校课程|看有什么动作可以直接作用于它。|这里指在学校学习的一门知识
+Q1.1 *Math is my favorite subject.|数学是我最喜欢的学科。
+Q1.2 Every pupil *studies this subject.|每个学生都学这门课。
+Q1.3 Which subject do you *teach?|你教哪门课？
+Q1.4 History is an *optional subject.|历史是选修课。
+Q1.5 She got top *marks in every subject.|她各科都拿了最高分。
+Q2.1 Music became a *compulsory subject in our *school.|音乐在我们学校成了必修课。
+Q2.2 A new subject appeared on the *timetable.|课表上出现了一门新课。
+Q2.3 Physics was his strongest subject at *college.|物理是他大学里最擅长的科目。
+Q2.4 Each subject has a separate *textbook.|每门学科都有单独的课本。
+Q2.5 I dropped one subject before the *exams.|考试前我退选了一门课。
+Q3.1 Our ~experiment made chemistry my favorite *school subject.|那次实验让我最喜欢化学课。
+Q3.2 A ~volunteer *teaches this subject to second *graders.|志愿者给二年级学生教这门课。
+Q3.3 The ~researcher chose *biology as her *main subject.|研究员当年主修生物。
+Q3.4 After the ~trial period students could *drop the subject.|试学期后学生可以退选这门课。
+Q3.5 ~Participants named maths as their hardest *school subject.|参与者把数学列为最难的学科。
+@subject.participant 实验招募|看看句中有没有表现人的行为。|这里指接受试验或研究的人
+Q1.1 Each subject signed a *consent form.|每名受试者都签了知情同意书。
+Q1.2 The subject wore a heart *monitor.|受试者戴着心脏监测仪。
+Q1.3 One subject left the *trial.|一名受试者退出了试验。
+Q1.4 We asked the subject to *blink.|我们请受试者眨眼。
+Q1.5 The subject received a *placebo.|受试者服用了安慰剂。
+Q2.1 The last subject withdrew before *testing.|最后一名受试者在测试前退出了。
+Q2.2 A *nurse recorded the *height of each subject.|护士记录了每名受试者的身高。
+Q2.3 No subject reported any side *effects.|没有受试者报告副作用。
+Q2.4 The subject sat still inside the *scanner.|受试者在扫描仪里坐着不动。
+Q2.5 Only one subject could *recall every image.|只有一名受试者能回忆起全部图片。
+Q3.1 Each subject took a ~math test while wearing *sensors.|每名受试者都戴着传感器做数学测试。
+Q3.2 The ~teacher joined the *study as a *paid subject.|老师作为有偿受试者参加研究。
+Q3.3 One subject fell *asleep during the recorded ~lesson.|一名受试者在播放录制课程时睡着了。
+Q3.4 Before the ~exam the subject supplied a blood *sample.|考试前受试者提供了血样。
+Q3.5 The *youngest subject in the ~reading study was *six.|阅读研究中年龄最小的受试者六岁。
+@constitute.form 构成比例|检查句子是否说明整体与部分的关系。|某些成员共同构成整体的一部分或全部
+Q1.1 Women constitute *half the team.|女性占团队的一半。
+Q1.2 These islands constitute an *archipelago.|这些岛屿组成一个群岛。
+Q1.3 Students constitute the *majority.|学生占多数。
+Q1.4 Five *chapters constitute the *book.|五章构成全书。
+Q1.5 Imports constitute a small *share.|进口占很小的份额。
+Q2.1 Three colors constitute the entire *palette.|三种颜色构成了整个色盘。
+Q2.2 Rent and food constitute *most of our costs.|房租和伙食构成大部分开支。
+Q2.3 Together these departments constitute the *faculty.|这些系共同组成学院。
+Q2.4 Volunteers constitute one *third of our staff.|志愿者占工作人员的三分之一。
+Q2.5 The two rivers constitute the main *sources of water.|两条河构成主要水源。
+Q3.1 ~Violations constitute a tiny *fraction of cases.|违规行为只占案件的一小部分。
+Q3.2 Three ~legal essays constitute the first *section.|三篇法律文章组成第一部分。
+Q3.3 ~Complaints constitute ten *percent of all calls.|投诉占全部来电的百分之十。
+Q3.4 These ~rules together constitute our training *manual.|这些规则共同构成培训手册。
+Q3.5 Reports of ~fraud constitute a *minority of tips.|欺诈举报只占线索中的少数。
+@constitute.qualify 标准判断|试着分辨后文是数量描述还是性质判断。|这里在判定某种行为是否符合某个定义
+Q1.1 Such acts constitute *fraud.|此类行为算欺诈。
+Q1.2 These errors constitute a *violation.|这些错误构成违规。
+Q1.3 Does silence constitute *consent?|沉默算同意吗？
+Q1.4 Threats can constitute a *crime.|威胁可能构成犯罪。
+Q1.5 These remarks constitute *harassment.|这些言论构成骚扰。
+Q2.1 A delay alone may not constitute a *breach.|仅有延误未必构成违约。
+Q2.2 Would an email constitute valid *notice?|电邮算有效通知吗？
+Q2.3 Two small errors hardly constitute a *disaster.|两个小错误还算不上灾难。
+Q2.4 These figures do not constitute *proof.|这些数字算不上证据。
+Q2.5 Repeated absences may constitute *misconduct.|多次缺席可能算作不当行为。
+Q3.1 Can ~half a page constitute a full *answer?|半页能算完整答案吗？
+Q3.2 Even a small ~share of copied text may constitute *plagiarism.|即使只抄一小部分也可能构成抄袭。
+Q3.3 A ~majority vote does not constitute individual *consent.|多数票不等于个人同意。
+Q3.4 Missing one ~section can constitute a serious *error.|缺少一节可能算严重错误。
+Q3.5 ~Three late payments constitute a *default under these terms.|根据条款，三次逾期付款构成违约。

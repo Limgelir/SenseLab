@@ -1,0 +1,36 @@
+{
+  "health": { "method": "GET", "path": "/health", "status": 200, "body": { "status": "ok", "database": "ready", "packVersion": 1 } },
+  "pack": { "method": "GET", "path": "/v1/pack", "status": 200, "bodyFile": "../packs/interest.v1.json" },
+  "attempt": { "method": "POST", "path": "/v1/attempts", "status": 200, "headers": { "X-Profile-ID": "A", "Content-Type": "application/json" }, "exampleFile": "paths.v1.json", "step": 1 },
+  "review": {
+    "method": "GET", "path": "/v1/review", "status": 200, "headers": { "X-Profile-ID": "A" },
+    "body": {
+      "lastSequence": 3,
+      "items": [{ "targetSense": "interest.money", "confusedWith": "interest.hobby", "reviewAt": "2026-12-14T01:00:00Z", "nextQuestionId": "Q106" }]
+    }
+  },
+  "summary": {
+    "method": "GET", "path": "/v1/summary", "status": 200, "headers": { "X-Profile-ID": "A" },
+    "body": {
+      "lastSequence": 3,
+      "total": 3,
+      "correct": 2,
+      "bySense": [
+        { "sense": "interest.money", "independentTotal": 2, "independentCorrect": 1 },
+        { "sense": "interest.hobby", "independentTotal": 1, "independentCorrect": 1 }
+      ],
+      "confusions": [{ "from": "interest.money", "to": "interest.hobby", "count": 1 }]
+    }
+  },
+  "demo": { "method": "GET", "path": "/demo", "status": 200, "mediaType": "text/html" },
+  "events": {
+    "method": "GET", "path": "/demo/events", "status": 200, "mediaType": "text/event-stream",
+    "event": "attempt", "data": { "profileId": "A", "sequence": 1, "questionId": "Q101", "nextQuestionId": "Q102", "reason": "contrast", "savedCount": 1 }
+  },
+  "errors": [
+    { "status": 400, "body": { "code": "MISSING_PROFILE" } },
+    { "status": 409, "body": { "code": "SEQUENCE_GAP", "lastSequence": 1 } },
+    { "status": 409, "body": { "code": "EVENT_CONFLICT", "lastSequence": 1 } },
+    { "status": 422, "body": { "code": "INVALID_ATTEMPT", "field": "cueIndices" } }
+  ]
+}

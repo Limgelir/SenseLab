@@ -1,0 +1,74 @@
+{
+  "packVersion": 1,
+  "language": "en",
+  "word": "interest",
+  "senses": [
+    { "id": "interest.hobby", "label": "兴趣" },
+    { "id": "interest.money", "label": "利息" }
+  ],
+  "route": {
+    "start": "Q101",
+    "contrast": "Q102",
+    "transfer": "Q103",
+    "guided": "Q104",
+    "extra": "Q105",
+    "retry": "Q106"
+  },
+  "questions": [
+    {
+      "id": "Q101",
+      "sentence": "The bank charges interest on student loans.",
+      "targetIndex": 3,
+      "correctSense": "interest.money",
+      "cueIndices": [1, 6],
+      "translation": "银行对学生贷款收取利息。",
+      "explanation": "bank 和 loans 把场景限定在借贷中。student 说明贷款面向谁，charge interest 连起来读是“收取利息”。"
+    },
+    {
+      "id": "Q102",
+      "sentence": "Her interest in music grew after the concert.",
+      "targetIndex": 1,
+      "correctSense": "interest.hobby",
+      "cueIndices": [3, 7],
+      "translation": "音乐会后，她对音乐的兴趣更浓了。",
+      "explanation": "music 是她喜欢的事物，concert 是这种感受加深的契机。这里的 interest in 指对某事物的兴趣。"
+    },
+    {
+      "id": "Q103",
+      "sentence": "Your savings earn interest every month.",
+      "targetIndex": 3,
+      "correctSense": "interest.money",
+      "cueIndices": [1, 2],
+      "translation": "你的存款每个月都会产生利息。",
+      "explanation": "savings 指存款。存款能赚取的收益是利息。这里用 earn interest，从存款人的角度描述这笔钱。"
+    },
+    {
+      "id": "Q104",
+      "sentence": "Borrowers pay interest on the money they borrow.",
+      "targetIndex": 2,
+      "correctSense": "interest.money",
+      "cueIndices": [0, 1, 7],
+      "hint": "先找出谁在付钱，再看付的是什么。",
+      "translation": "借款人要为所借的钱支付利息。",
+      "explanation": "Borrowers 指借款人，pay 表示支付。借款人除了归还本金，还要为借来的钱付利息。"
+    },
+    {
+      "id": "Q105",
+      "sentence": "The museum attracted public interest with its new exhibition.",
+      "targetIndex": 4,
+      "correctSense": "interest.hobby",
+      "cueIndices": [1, 8],
+      "translation": "这家博物馆的新展览引起了公众的兴趣。",
+      "explanation": "museum 和 exhibition 说明大家在关注什么。这里的 attracted public interest 表示引起公众兴趣。"
+    },
+    {
+      "id": "Q106",
+      "sentence": "The lender reduced the interest on our mortgage.",
+      "targetIndex": 4,
+      "correctSense": "interest.money",
+      "cueIndices": [1, 7],
+      "translation": "贷款方降低了我们的房贷利息。",
+      "explanation": "lender 指贷款方，mortgage 指住房抵押贷款。贷款方降低的是借款人要付的利息。"
+    }
+  ]
+}

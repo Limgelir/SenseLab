@@ -1,0 +1,96 @@
+@draw.sketch 图画创作|找到动作的工具和结果。|这里指用线条描绘形状
+Q1.1 Draw a *circle.|画一个圆。
+Q1.2 Can you draw a *map?|你能画张地图吗？
+Q1.3 I like to draw with *pencils.|我喜欢用铅笔画画。
+Q1.4 Draw a straight *line.|画一条直线。
+Q1.5 Children draw *pictures.|孩子们画图。
+Q2.1 Use a *ruler to draw the *border.|用尺子画边框。
+Q2.2 She learned to draw *faces from *memory.|她学会了凭记忆画脸。
+Q2.3 Please draw the route in red *ink.|请用红墨水画出路线。
+Q2.4 He can draw a *portrait in minutes.|他几分钟就能画出肖像。
+Q2.5 We took turns to draw on the *board.|我们轮流在黑板上画画。
+Q3.1 Artists draw the ~crowd in *charcoal.|画家用炭笔画人群。
+Q3.2 ~Visitors can draw a flower on *paper.|游客可以在纸上画花。
+Q3.3 To keep their ~attention I draw a *diagram.|为了让他们集中注意力我画了一幅图。
+Q3.4 The ~audience watched her draw a *cartoon.|观众看她画漫画。
+Q3.5 ~Tourists often draw the tower in their *sketchbooks.|游客常在速写本上画塔。
+@draw.attract 吸引关注|看看动作结束后谁会靠近。|某事物使人前来或引起注意
+Q1.1 Concerts draw large *crowds.|音乐会吸引大批人群。
+Q1.2 Bright lights draw *insects.|亮光吸引昆虫。
+Q1.3 This show will draw *viewers.|这档节目会吸引观众。
+Q1.4 We hope to draw more *customers.|我们希望吸引更多顾客。
+Q1.5 The signs draw *attention.|这些标志引人注意。
+Q2.1 Sweet scents draw *bees into the garden.|甜香把蜜蜂引进花园。
+Q2.2 Lower rents could draw *families back.|租金降低可能吸引家庭搬回来。
+Q2.3 The college wants to draw *talent from abroad.|学院想吸引海外人才。
+Q2.4 What can draw young *readers to a library?|什么能吸引年轻读者去图书馆？
+Q2.5 Warm waters draw *whales each winter.|温暖水域每年冬天都吸引鲸鱼。
+Q3.1 Her ~paintings draw *visitors from afar.|她的画吸引远方的游客。
+Q3.2 A new ~map may draw *tourists to the valley.|新地图可能吸引游客来到山谷。
+Q3.3 The ~cartoons draw an international *audience.|这些漫画吸引了国际读者。
+Q3.4 Even simple ~lines can draw the *eye.|简单的线条也能吸引目光。
+Q3.5 Free ~pencils draw *shoppers to the stand.|免费铅笔吸引顾客来到摊位。
+@current.now 现时状况|判断它是否在修饰后面的名词。|这里限定的是现阶段的事物
+Q1.1 Our current *plan works.|我们目前的计划可行。
+Q1.2 The form requires your current *address.|表格要求填写现住址。
+Q1.3 The current *price is high.|现价很高。
+Q1.4 I like my current *job.|我喜欢现在的工作。
+Q1.5 Check the current *time.|查看当前时间。
+Q2.1 Under current *rules we qualify.|按现行规则我们符合条件。
+Q2.2 The current *edition contains new material.|这一版有新内容。
+Q2.3 I cannot move abroad until my current *contract *ends.|现有合同到期前我无法移居国外。
+Q2.4 How long can the current *trend last?|目前的趋势能持续多久？
+Q2.5 We cannot expand on our current *budget.|按现有预算我们无法扩张。
+Q3.1 The ~river is safe under current *conditions.|目前情况下这条河是安全的。
+Q3.2 Our current *research focuses on ~oceans.|我们目前的研究聚焦海洋。
+Q3.3 The current *record for this ~swim stands unbeaten.|这项游泳纪录目前无人打破。
+Q3.4 This ~boat meets current *standards.|这条船符合现行标准。
+Q3.5 The ~tide delayed our current *project.|潮汐耽误了我们手头的项目。
+@current.flow 江河海洋|找出它能直接施加的作用。|这里是河里或海里流动的水
+Q1.1 The *river current *pushed us back.|河水把我们往回推。
+Q1.2 A strong current swept the *boat away.|一股急流冲走了船。
+Q1.3 We *swam against the current.|我们逆流游泳。
+Q1.4 The ocean current carries warm *water.|洋流输送暖水。
+Q1.5 A *fish fought the current.|一条鱼逆流而上。
+Q2.1 Let the current carry the raft *downstream.|让水流带着筏子顺流而下。
+Q2.2 The current grew stronger near the *falls.|瀑布附近水流更急。
+Q2.3 Two *divers *drifted with the current.|两名潜水员随水漂流。
+Q2.4 *Paddling across the current exhausted us.|横越水流划船让我们筋疲力尽。
+Q2.5 A cold current flows along the *coast.|寒流沿海岸流动。
+Q3.1 The ~latest chart shows a dangerous *tidal current.|最新海图标出了一股危险潮流。
+Q3.2 Our ~new *boat can handle the *swift current.|新船能够应付急流。
+Q3.3 At ~present the current is too *fast for *swimming.|现在水流太急，不能游泳。
+Q3.4 The ~updated forecast warned of a powerful *ocean current.|更新后的预报提醒有强劲洋流。
+Q3.5 The current *swept our ~modern *canoe sideways.|水流把我们的新式独木舟冲向一侧。
+@interpret.explain 理解含义|分辨信息是需要分析还是转述。|这里指分析材料背后的意义
+Q1.1 How do you interpret these *results?|你如何解读这些结果？
+Q1.2 Analysts interpret market *data.|分析师解读市场数据。
+Q1.3 We interpret silence as *agreement.|我们把沉默理解为同意。
+Q1.4 Learn to interpret a *graph.|学着读懂图表。
+Q1.5 Doctors interpret the *scan.|医生解读扫描结果。
+Q2.1 People interpret this *gesture differently.|人们对这个手势有不同理解。
+Q2.2 It takes skill to interpret the *evidence.|解读证据需要技巧。
+Q2.3 Should we interpret this *as a *warning?|我们该把这理解为警告吗？
+Q2.4 Children sometimes interpret rules too *literally.|孩子有时过于按字面理解规则。
+Q2.5 Her mood affects how I interpret her *smile.|她的心情影响我如何理解她的微笑。
+Q3.1 Two ~translators interpret the *symbol differently.|两名译者对这个符号的理解不同。
+Q3.2 At the ~conference we learned to interpret *statistics.|我们在会上学会了解读统计数据。
+Q3.3 How should ~delegates interpret his *absence?|代表们该如何理解他的缺席？
+Q3.4 The ~speaker asked us to interpret the *chart.|演讲者请我们解读图表。
+Q3.5 Even fluent ~bilinguals can interpret a joke *as an *insult.|即使精通两种语言的人也可能把玩笑理解为侮辱。
+@interpret.translate 现场翻译|看看现场有哪些人和语言。|这里指现场把一种语言转换成另一种
+Q1.1 Can you interpret for the *delegates?|你能为代表们做口译吗？
+Q1.2 She can interpret from *French into English.|她能做法语到英语的口译。
+Q1.3 I interpret for foreign *visitors.|我为外国游客做口译。
+Q1.4 We need someone to interpret at the *talks.|我们需要人在会谈时做口译。
+Q1.5 He will interpret the speech into *Spanish.|他将把演讲口译成西班牙语。
+Q2.1 My aunt volunteered to interpret for the *tourists.|姑姑自愿给游客做口译。
+Q2.2 They hired a *bilingual guide to interpret.|他们雇了双语导游做口译。
+Q2.3 A student helped interpret between two *languages.|一名学生帮忙在两种语言间做口译。
+Q2.4 Could you interpret for our *guest over the *phone?|你能通过电话为客人做口译吗？
+Q2.5 She sits in a *booth to interpret live.|她坐在同传间做现场口译。
+Q3.1 At the ~data summit I interpret for *Japanese guests.|在数据峰会上我为日本来宾做口译。
+Q3.2 They asked me to interpret the ~findings into *Arabic at a press *conference.|他们请我在记者会上把研究结果口译成阿拉伯语。
+Q3.3 A ~market analyst can interpret for our *French clients.|一名市场分析师能为法国客户做口译。
+Q3.4 During the ~trial she will interpret for a *deaf witness.|庭审中她将为一名聋人证人做手语翻译。
+Q3.5 He paused after each ~statistic so I could interpret into *German.|他每说完一个统计数字就停下来让我口译成德语。

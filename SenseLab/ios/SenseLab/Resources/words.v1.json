@@ -1,0 +1,1452 @@
+{
+  "catalogVersion": 1,
+  "checkedOn": "2026-12-14",
+  "sources": {
+    "syllabus": "https://cet.neea.edu.cn/res/Home/1704/55b02330ac17274664f06d9d3db8249d.pdf",
+    "sha256": "9166d3c03b7bc43abd9d9df91bd2ef8085b4419286f1e5ca100dea68f3cfd1f1",
+    "dictionary": "https://dictionary.cambridge.org/dictionary/english/",
+    "constituteExtra": "https://www.oxfordlearnersdictionaries.co.uk/us/definition/english/constitute"
+  },
+  "words": [
+    {
+      "wordId": "interest",
+      "batch": "01",
+      "wordLevel": "L1",
+      "pdfPage": 82,
+      "entry": "interest",
+      "senses": [
+        {
+          "id": "interest.hobby",
+          "pos": "n",
+          "label": "兴趣",
+          "pattern": "an interest in astronomy"
+        },
+        {
+          "id": "interest.money",
+          "pos": "n",
+          "label": "利息",
+          "pattern": "earn interest on savings"
+        }
+      ],
+      "distinction": "看说的是人想了解什么，还是一笔钱带来的收入或成本。银行也可能对项目感兴趣。",
+      "levelReason": "兴趣与存贷款在日常话题中都常见，通常能从活动或资金线索入手。",
+      "exclude": "公共利益，如 act in the public interest"
+    },
+    {
+      "wordId": "issue",
+      "batch": "01",
+      "wordLevel": "L2",
+      "pdfPage": 84,
+      "entry": "issue",
+      "senses": [
+        {
+          "id": "issue.topic",
+          "pos": "n",
+          "label": "议题",
+          "pattern": "debate a public issue"
+        },
+        {
+          "id": "issue.edition",
+          "pos": "n",
+          "label": "一期刊物",
+          "pattern": "the latest issue of a journal"
+        }
+      ],
+      "distinction": "辨别能被讨论和解决的问题与按期出版的一册刊物。期刊也可以讨论议题。",
+      "levelReason": "两义都常与文章相伴，要结合出版时间和讨论动作。",
+      "exclude": "正式发放，如 issue a permit"
+    },
+    {
+      "wordId": "assume",
+      "batch": "01",
+      "wordLevel": "L3",
+      "pdfPage": 28,
+      "entry": "assume",
+      "senses": [
+        {
+          "id": "assume.suppose",
+          "pos": "v",
+          "label": "假定",
+          "pattern": "assume that demand will rise"
+        },
+        {
+          "id": "assume.accept",
+          "pos": "v",
+          "label": "承担",
+          "pattern": "assume responsibility for the delay"
+        }
+      ],
+      "distinction": "看后面是尚未核实的判断，还是需要接手的职责。",
+      "levelReason": "同一机构既能作出预测也能承担后果，要辨别后接结构。",
+      "exclude": "呈现，如 assume a new shape"
+    },
+    {
+      "wordId": "plant",
+      "batch": "02",
+      "wordLevel": "L1",
+      "pdfPage": 106,
+      "entry": "plant",
+      "senses": [
+        {
+          "id": "plant.living",
+          "pos": "n",
+          "label": "植物",
+          "pattern": "a plant with broad leaves"
+        },
+        {
+          "id": "plant.factory",
+          "pos": "n",
+          "label": "工厂",
+          "pattern": "a steel plant"
+        }
+      ],
+      "distinction": "看对象能否发芽生长，还是有生产线和工人。",
+      "levelReason": "叶子和机器是两组容易想象的具体线索。",
+      "exclude": "动词“种植”，如 plant seeds"
+    },
+    {
+      "wordId": "charge",
+      "batch": "02",
+      "wordLevel": "L2",
+      "pdfPage": 40,
+      "entry": "charge",
+      "senses": [
+        {
+          "id": "charge.fee",
+          "pos": "v",
+          "label": "收费",
+          "pattern": "charge a delivery fee"
+        },
+        {
+          "id": "charge.battery",
+          "pos": "v",
+          "label": "充电",
+          "pattern": "charge a battery"
+        }
+      ],
+      "distinction": "看动作使顾客付钱，还是给设备补充电能。",
+      "levelReason": "付费充电时两类线索会共现，需要看动作对象。",
+      "exclude": "指控，如 charge someone with theft"
+    },
+    {
+      "wordId": "maintain",
+      "batch": "02",
+      "wordLevel": "L3",
+      "pdfPage": 90,
+      "entry": "maintain",
+      "senses": [
+        {
+          "id": "maintain.keep",
+          "pos": "v",
+          "label": "维持",
+          "pattern": "maintain a steady speed"
+        },
+        {
+          "id": "maintain.assert",
+          "pos": "v",
+          "label": "坚称",
+          "pattern": "maintain that the data are accurate"
+        }
+      ],
+      "distinction": "看主体让一种状态持续，还是在争议中坚持一种说法。",
+      "levelReason": "报道中的陈述义与维持某种状态容易混淆。",
+      "exclude": "维修保养，如 maintain equipment"
+    },
+    {
+      "wordId": "capital",
+      "batch": "03",
+      "wordLevel": "L1",
+      "pdfPage": 38,
+      "entry": "capital",
+      "senses": [
+        {
+          "id": "capital.city",
+          "pos": "n",
+          "label": "首都",
+          "pattern": "the capital of Spain"
+        },
+        {
+          "id": "capital.funds",
+          "pos": "n",
+          "label": "资金",
+          "pattern": "raise capital for a business"
+        }
+      ],
+      "distinction": "看对象是政府所在的城市，还是可筹集和投入的资源。",
+      "levelReason": "地名与筹资动作能形成清晰对照。",
+      "exclude": "大写的，如 a capital letter"
+    },
+    {
+      "wordId": "address",
+      "batch": "03",
+      "wordLevel": "L2",
+      "pdfPage": 22,
+      "entry": "address",
+      "senses": [
+        {
+          "id": "address.location",
+          "pos": "n",
+          "label": "地址",
+          "pattern": "a mailing address"
+        },
+        {
+          "id": "address.tackle",
+          "pos": "v",
+          "label": "处理",
+          "pattern": "address a serious problem"
+        }
+      ],
+      "distinction": "看能否用于投递邮件，还是正在采取行动应对问题。",
+      "levelReason": "容易套用熟悉的名词义，需要注意后接的问题。",
+      "exclude": "向听众讲话，如 address an audience"
+    },
+    {
+      "wordId": "appreciate",
+      "batch": "03",
+      "wordLevel": "L3",
+      "pdfPage": 26,
+      "entry": "appreciate",
+      "senses": [
+        {
+          "id": "appreciate.value",
+          "pos": "v",
+          "label": "欣赏",
+          "pattern": "appreciate the beauty of a poem"
+        },
+        {
+          "id": "appreciate.realize",
+          "pos": "v",
+          "label": "意识到",
+          "pattern": "appreciate how serious the risk is"
+        }
+      ],
+      "distinction": "区分对艺术价值的欣赏与理解情况的重要性或严重性。",
+      "levelReason": "两者都涉及理解，必须从态度和所理解的内容判断。",
+      "exclude": "升值，如 houses appreciate in value"
+    },
+    {
+      "wordId": "paper",
+      "batch": "04",
+      "wordLevel": "L1",
+      "pdfPage": 103,
+      "entry": "paper",
+      "senses": [
+        {
+          "id": "paper.material",
+          "pos": "n",
+          "label": "纸张",
+          "pattern": "a sheet of paper"
+        },
+        {
+          "id": "paper.article",
+          "pos": "n",
+          "label": "论文",
+          "pattern": "a research paper on migration"
+        }
+      ],
+      "distinction": "辨别是可折叠、裁剪的材料，还是可投稿、引用的研究成果。",
+      "levelReason": "课堂和文具场景熟悉，材料和内容有直观区别。",
+      "exclude": "报纸，如 the morning paper"
+    },
+    {
+      "wordId": "conduct",
+      "batch": "04",
+      "wordLevel": "L2",
+      "pdfPage": 46,
+      "entry": "conduct",
+      "senses": [
+        {
+          "id": "conduct.research",
+          "pos": "v",
+          "label": "开展",
+          "pattern": "conduct a survey"
+        },
+        {
+          "id": "conduct.transmit",
+          "pos": "v",
+          "label": "传导",
+          "pattern": "conduct heat"
+        }
+      ],
+      "distinction": "看主语在组织研究活动，还是材料可以传递热或电。",
+      "levelReason": "同是动词，需要把主语和宾语一起看。",
+      "exclude": "行为举止，如 a code of conduct"
+    },
+    {
+      "wordId": "acknowledge",
+      "batch": "04",
+      "wordLevel": "L3",
+      "pdfPage": 22,
+      "entry": "acknowledge",
+      "senses": [
+        {
+          "id": "acknowledge.admit",
+          "pos": "v",
+          "label": "承认",
+          "pattern": "acknowledge an error"
+        },
+        {
+          "id": "acknowledge.confirm",
+          "pos": "v",
+          "label": "确认收到",
+          "pattern": "acknowledge receipt of the application"
+        }
+      ],
+      "distinction": "辨别承认事实或过失与告知对方材料已经收到。",
+      "levelReason": "同一封正式信件可能同时涉及收件和认错。",
+      "exclude": "向人致意，如 acknowledge a greeting"
+    },
+    {
+      "wordId": "bank",
+      "batch": "05",
+      "wordLevel": "L1",
+      "pdfPage": 30,
+      "entry": "bank",
+      "senses": [
+        {
+          "id": "bank.finance",
+          "pos": "n",
+          "label": "银行",
+          "pattern": "a loan from the bank"
+        },
+        {
+          "id": "bank.shore",
+          "pos": "n",
+          "label": "河岸",
+          "pattern": "the bank of the river"
+        }
+      ],
+      "distinction": "看人在办理金融业务，还是沿水边行走。",
+      "levelReason": "柜台、存款与水流、岸边的场景差异大。",
+      "exclude": "储存库，如 a blood bank"
+    },
+    {
+      "wordId": "account",
+      "batch": "05",
+      "wordLevel": "L2",
+      "pdfPage": 21,
+      "entry": "account",
+      "senses": [
+        {
+          "id": "account.banking",
+          "pos": "n",
+          "label": "账户",
+          "pattern": "open a savings account"
+        },
+        {
+          "id": "account.report",
+          "pos": "n",
+          "label": "叙述",
+          "pattern": "an eyewitness account of the accident"
+        }
+      ],
+      "distinction": "看对象可否存取资金，还是在讲述一件事的经过。",
+      "levelReason": "两义都可能出现在经济报道中，要区分交易和叙事。",
+      "exclude": "说明原因，如 account for a delay"
+    },
+    {
+      "wordId": "observe",
+      "batch": "05",
+      "wordLevel": "L3",
+      "pdfPage": 99,
+      "entry": "observe",
+      "senses": [
+        {
+          "id": "observe.watch",
+          "pos": "v",
+          "label": "观察",
+          "pattern": "observe the birds in silence"
+        },
+        {
+          "id": "observe.obey",
+          "pos": "v",
+          "label": "遵守",
+          "pattern": "observe safety regulations"
+        }
+      ],
+      "distinction": "看是收集所见的信息，还是照规章行事。",
+      "levelReason": "在监测合规的场景中，观察行为和遵守规则会同时出现。",
+      "exclude": "评论道，如 observe that times have changed"
+    },
+    {
+      "wordId": "course",
+      "batch": "06",
+      "wordLevel": "L1",
+      "pdfPage": 49,
+      "entry": "course",
+      "senses": [
+        {
+          "id": "course.class",
+          "pos": "n",
+          "label": "课程",
+          "pattern": "a course in biology"
+        },
+        {
+          "id": "course.progress",
+          "pos": "n",
+          "label": "进程",
+          "pattern": "the course of the illness"
+        }
+      ],
+      "distinction": "辨别可报名学习的课程与随时间发展的过程。",
+      "levelReason": "报名和时间变化是学生容易找到的线索。",
+      "exclude": "一道菜，如 the main course"
+    },
+    {
+      "wordId": "approach",
+      "batch": "06",
+      "wordLevel": "L2",
+      "pdfPage": 26,
+      "entry": "approach",
+      "senses": [
+        {
+          "id": "approach.method",
+          "pos": "n",
+          "label": "方法",
+          "pattern": "a new approach to teaching"
+        },
+        {
+          "id": "approach.nearness",
+          "pos": "n",
+          "label": "临近",
+          "pattern": "the approach of winter"
+        }
+      ],
+      "distinction": "辨别解决任务的方式与某个时刻或季节即将到来。",
+      "levelReason": "同为抽象名词，介词和后接事件要连起来看。",
+      "exclude": "接洽，如 approach a sponsor"
+    },
+    {
+      "wordId": "undertake",
+      "batch": "06",
+      "wordLevel": "L3",
+      "pdfPage": 141,
+      "entry": "undertake",
+      "senses": [
+        {
+          "id": "undertake.perform",
+          "pos": "v",
+          "label": "着手进行",
+          "pattern": "undertake a study"
+        },
+        {
+          "id": "undertake.promise",
+          "pos": "v",
+          "label": "承诺",
+          "pattern": "undertake to repay the loan"
+        }
+      ],
+      "distinction": "看是否开始执行工作，还是作出未来履行某事的保证。执行义要有开展工作的线索。",
+      "levelReason": "项目计划里责任与承诺很接近，需要辨别动作所处阶段。",
+      "exclude": "从慢车道一侧超车，英式用法"
+    },
+    {
+      "wordId": "field",
+      "batch": "07",
+      "wordLevel": "L1",
+      "pdfPage": 67,
+      "entry": "field",
+      "senses": [
+        {
+          "id": "field.land",
+          "pos": "n",
+          "label": "田地",
+          "pattern": "a field of wheat"
+        },
+        {
+          "id": "field.discipline",
+          "pos": "n",
+          "label": "领域",
+          "pattern": "the field of robotics"
+        }
+      ],
+      "distinction": "看是否能在里面播种收割，还是指研究或工作的方向。",
+      "levelReason": "农作物与学科词通常能直接分开。",
+      "exclude": "运动场，如 a football field"
+    },
+    {
+      "wordId": "present",
+      "batch": "07",
+      "wordLevel": "L2",
+      "pdfPage": 109,
+      "entry": "present",
+      "senses": [
+        {
+          "id": "present.gift",
+          "pos": "n",
+          "label": "礼物",
+          "pattern": "a birthday present"
+        },
+        {
+          "id": "present.show",
+          "pos": "v",
+          "label": "展示",
+          "pattern": "present the findings"
+        }
+      ],
+      "distinction": "看是送给某人的物品，还是把研究结果讲给别人听。",
+      "levelReason": "词性变化和学术场合中的动词用法需要同时辨认。",
+      "exclude": "在场的，如 everyone present"
+    },
+    {
+      "wordId": "yield",
+      "batch": "07",
+      "wordLevel": "L3",
+      "pdfPage": 148,
+      "entry": "yield",
+      "senses": [
+        {
+          "id": "yield.produce",
+          "pos": "v",
+          "label": "产生",
+          "pattern": "yield reliable results"
+        },
+        {
+          "id": "yield.giveway",
+          "pos": "v",
+          "label": "让步",
+          "pattern": "yield to pressure"
+        }
+      ],
+      "distinction": "区分过程带来的产出与某方停止坚持原有立场。",
+      "levelReason": "抽象产出和妥协都可能出现在谈判结果中。",
+      "exclude": "名词“产量”，如 crop yield"
+    },
+    {
+      "wordId": "match",
+      "batch": "08",
+      "wordLevel": "L1",
+      "pdfPage": 91,
+      "entry": "match",
+      "senses": [
+        {
+          "id": "match.game",
+          "pos": "n",
+          "label": "比赛",
+          "pattern": "a tennis match"
+        },
+        {
+          "id": "match.stick",
+          "pos": "n",
+          "label": "火柴",
+          "pattern": "light a match"
+        }
+      ],
+      "distinction": "区分双方要比出胜负的活动和可以点燃的小木棍。",
+      "levelReason": "体育与点火属于两种具体日常活动。",
+      "exclude": "相配的人或物，如 a perfect match"
+    },
+    {
+      "wordId": "subject",
+      "batch": "08",
+      "wordLevel": "L2",
+      "pdfPage": 131,
+      "entry": "subject",
+      "senses": [
+        {
+          "id": "subject.discipline",
+          "pos": "n",
+          "label": "学科",
+          "pattern": "a school subject"
+        },
+        {
+          "id": "subject.participant",
+          "pos": "n",
+          "label": "受试者",
+          "pattern": "a subject in a clinical trial"
+        }
+      ],
+      "distinction": "区分可学习的课程领域与参加研究、接受观察的人。",
+      "levelReason": "两义都可见于科学文章，要辨别谁接受测试。",
+      "exclude": "话题，如 a subject of debate"
+    },
+    {
+      "wordId": "constitute",
+      "batch": "08",
+      "wordLevel": "L3",
+      "pdfPage": 47,
+      "entry": "constitute",
+      "senses": [
+        {
+          "id": "constitute.form",
+          "pos": "v",
+          "label": "组成",
+          "pattern": "constitute half the workforce"
+        },
+        {
+          "id": "constitute.qualify",
+          "pos": "v",
+          "label": "算作",
+          "pattern": "constitute a breach of policy"
+        }
+      ],
+      "distinction": "区分部分在整体中占多少和某行为按规则应如何认定。",
+      "levelReason": "中文都可译成“构成”，要识别比例关系和性质判断。",
+      "exclude": "依法设立机构，如 formally constitute a committee"
+    },
+    {
+      "wordId": "point",
+      "batch": "09",
+      "wordLevel": "L1",
+      "pdfPage": 107,
+      "entry": "point",
+      "senses": [
+        {
+          "id": "point.idea",
+          "pos": "n",
+          "label": "观点",
+          "pattern": "make a valid point"
+        },
+        {
+          "id": "point.location",
+          "pos": "n",
+          "label": "地点",
+          "pattern": "a meeting point near the gate"
+        }
+      ],
+      "distinction": "辨别能被论证的看法和地图上可指认的位置。",
+      "levelReason": "课堂讨论和约定碰面都有熟悉的动作线索。",
+      "exclude": "得分单位，如 win a point"
+    },
+    {
+      "wordId": "object",
+      "batch": "09",
+      "wordLevel": "L2",
+      "pdfPage": 99,
+      "entry": "object",
+      "senses": [
+        {
+          "id": "object.thing",
+          "pos": "n",
+          "label": "物体",
+          "pattern": "a heavy object"
+        },
+        {
+          "id": "object.oppose",
+          "pos": "v",
+          "label": "反对",
+          "pattern": "object to the proposal"
+        }
+      ],
+      "distinction": "看对象是否占据空间，还是有人表达不同意。",
+      "levelReason": "动词后接介词，不能把看到的每个 object 都当成实体。",
+      "exclude": "目的，如 the object of the exercise"
+    },
+    {
+      "wordId": "establish",
+      "batch": "09",
+      "wordLevel": "L3",
+      "pdfPage": 63,
+      "entry": "establish",
+      "senses": [
+        {
+          "id": "establish.found",
+          "pos": "v",
+          "label": "创立",
+          "pattern": "establish a research centre"
+        },
+        {
+          "id": "establish.verify",
+          "pos": "v",
+          "label": "查明",
+          "pattern": "establish the cause of the failure"
+        }
+      ],
+      "distinction": "辨别新建组织与通过证据确定已有事实。",
+      "levelReason": "研究报道中机构和证据并列，需判断动作有没有创造新实体。",
+      "exclude": "确立声誉，如 establish a reputation"
+    },
+    {
+      "wordId": "cover",
+      "batch": "10",
+      "wordLevel": "L1",
+      "pdfPage": 49,
+      "entry": "cover",
+      "senses": [
+        {
+          "id": "cover.place",
+          "pos": "v",
+          "label": "盖住",
+          "pattern": "cover the bowl with a lid"
+        },
+        {
+          "id": "cover.report",
+          "pos": "v",
+          "label": "报道",
+          "pattern": "cover the election for a newspaper"
+        }
+      ],
+      "distinction": "看执行者用实物遮盖物品，还是采写事件给读者看。",
+      "levelReason": "日常物品和记者活动通常能提供明确提示。",
+      "exclude": "承担费用，如 cover the cost"
+    },
+    {
+      "wordId": "concern",
+      "batch": "10",
+      "wordLevel": "L2",
+      "pdfPage": 45,
+      "entry": "concern",
+      "senses": [
+        {
+          "id": "concern.worry",
+          "pos": "n",
+          "label": "担忧",
+          "pattern": "express concern about pollution"
+        },
+        {
+          "id": "concern.involve",
+          "pos": "v",
+          "label": "涉及",
+          "pattern": "concern all applicants"
+        }
+      ],
+      "distinction": "辨别对风险的忧虑和某件事关系到哪些人。动词义只选明确说明适用范围的语境。",
+      "levelReason": "两义都能涉及具体人群，需要结合情绪与适用范围判断。",
+      "exclude": "企业，如 a business concern"
+    },
+    {
+      "wordId": "reflect",
+      "batch": "10",
+      "wordLevel": "L3",
+      "pdfPage": 114,
+      "entry": "reflect",
+      "senses": [
+        {
+          "id": "reflect.return",
+          "pos": "v",
+          "label": "反射",
+          "pattern": "reflect sunlight"
+        },
+        {
+          "id": "reflect.show",
+          "pos": "v",
+          "label": "反映",
+          "pattern": "reflect changes in demand"
+        }
+      ],
+      "distinction": "看光、热等是否被物理地送回，还是数据表现出某种趋势。",
+      "levelReason": "科技报道会同时谈光线和数据，需要区分物理过程与解释。",
+      "exclude": "认真思考，如 reflect on an experience"
+    },
+    {
+      "wordId": "break",
+      "batch": "11",
+      "wordLevel": "L1",
+      "pdfPage": 35,
+      "entry": "break",
+      "senses": [
+        {
+          "id": "break.damage",
+          "pos": "v",
+          "label": "打破",
+          "pattern": "break a glass"
+        },
+        {
+          "id": "break.rest",
+          "pos": "n",
+          "label": "休息",
+          "pattern": "take a short break"
+        }
+      ],
+      "distinction": "分清物品破损和工作中暂停片刻。",
+      "levelReason": "具体物品与作息时间都常见，词性还有辅助作用。",
+      "exclude": "违反，如 break a rule"
+    },
+    {
+      "wordId": "figure",
+      "batch": "11",
+      "wordLevel": "L2",
+      "pdfPage": 67,
+      "entry": "figure",
+      "senses": [
+        {
+          "id": "figure.number",
+          "pos": "n",
+          "label": "数字",
+          "pattern": "an annual sales figure"
+        },
+        {
+          "id": "figure.person",
+          "pos": "n",
+          "label": "人物",
+          "pattern": "a leading public figure"
+        }
+      ],
+      "distinction": "看数值能否比较和计算，还是具有身份、能采取行动的人。",
+      "levelReason": "新闻中数字和人物经常一起出现，需要追踪指代。",
+      "exclude": "图示，如 see the figure below"
+    },
+    {
+      "wordId": "demonstrate",
+      "batch": "11",
+      "wordLevel": "L3",
+      "pdfPage": 53,
+      "entry": "demonstrate",
+      "senses": [
+        {
+          "id": "demonstrate.prove",
+          "pos": "v",
+          "label": "表明",
+          "pattern": "demonstrate the need for reform"
+        },
+        {
+          "id": "demonstrate.protest",
+          "pos": "v",
+          "label": "示威",
+          "pattern": "demonstrate against the new law"
+        }
+      ],
+      "distinction": "区分证据能支持何种结论和人群公开表达抗议。",
+      "levelReason": "社会新闻中证据、政策和抗议可能同时出现。",
+      "exclude": "演示操作，如 demonstrate how a device works"
+    },
+    {
+      "wordId": "draw",
+      "batch": "12",
+      "wordLevel": "L1",
+      "pdfPage": 58,
+      "entry": "draw",
+      "senses": [
+        {
+          "id": "draw.sketch",
+          "pos": "v",
+          "label": "画",
+          "pattern": "draw a map"
+        },
+        {
+          "id": "draw.attract",
+          "pos": "v",
+          "label": "吸引",
+          "pattern": "draw a large audience"
+        }
+      ],
+      "distinction": "看宾语是笔下的图像，还是被吸引来的人群。",
+      "levelReason": "画图和吸引观众都有明显的对象。",
+      "exclude": "抽取，如 draw a card"
+    },
+    {
+      "wordId": "current",
+      "batch": "12",
+      "wordLevel": "L2",
+      "pdfPage": 51,
+      "entry": "current",
+      "senses": [
+        {
+          "id": "current.now",
+          "pos": "adj",
+          "label": "当前的",
+          "pattern": "the current policy"
+        },
+        {
+          "id": "current.flow",
+          "pos": "n",
+          "label": "水流",
+          "pattern": "a strong ocean current"
+        }
+      ],
+      "distinction": "看它修饰的是现行事物，还是能推动漂浮物的水体运动。",
+      "levelReason": "环境报道中时间和水域信息常并列出现。",
+      "exclude": "电流，如 electric current"
+    },
+    {
+      "wordId": "interpret",
+      "batch": "12",
+      "wordLevel": "L3",
+      "pdfPage": 83,
+      "entry": "interpret",
+      "senses": [
+        {
+          "id": "interpret.explain",
+          "pos": "v",
+          "label": "解读",
+          "pattern": "interpret survey results"
+        },
+        {
+          "id": "interpret.translate",
+          "pos": "v",
+          "label": "口译",
+          "pattern": "interpret for visiting delegates"
+        }
+      ],
+      "distinction": "区分解释含义与在不同语言之间转述口头信息。",
+      "levelReason": "会议里既有数据又有外宾，需要辨认沟通任务。",
+      "exclude": "诠释角色，如 interpret a role on stage"
+    },
+    {
+      "wordId": "hold",
+      "batch": "13",
+      "wordLevel": "L1",
+      "pdfPage": 77,
+      "entry": "hold",
+      "senses": [
+        {
+          "id": "hold.grip",
+          "pos": "v",
+          "label": "拿住",
+          "pattern": "hold a cup"
+        },
+        {
+          "id": "hold.organize",
+          "pos": "v",
+          "label": "举办",
+          "pattern": "hold a conference"
+        }
+      ],
+      "distinction": "看对象是手里能拿的物品，还是按时举行的活动。",
+      "levelReason": "两类宾语都能从校园生活中找到。",
+      "exclude": "容纳，如 hold two hundred people"
+    },
+    {
+      "wordId": "balance",
+      "batch": "13",
+      "wordLevel": "L2",
+      "pdfPage": 30,
+      "entry": "balance",
+      "senses": [
+        {
+          "id": "balance.steady",
+          "pos": "n",
+          "label": "平衡",
+          "pattern": "keep your balance"
+        },
+        {
+          "id": "balance.funds",
+          "pos": "n",
+          "label": "余额",
+          "pattern": "the balance in an account"
+        }
+      ],
+      "distinction": "看人能否站稳，还是账户剩余的具体金额。",
+      "levelReason": "两个意义都能搭配保持或恢复，需要辨别主体。",
+      "exclude": "权衡，如 balance work and study"
+    },
+    {
+      "wordId": "exercise",
+      "batch": "13",
+      "wordLevel": "L3",
+      "pdfPage": 64,
+      "entry": "exercise",
+      "senses": [
+        {
+          "id": "exercise.activity",
+          "pos": "n",
+          "label": "锻炼",
+          "pattern": "regular physical exercise"
+        },
+        {
+          "id": "exercise.use",
+          "pos": "v",
+          "label": "行使",
+          "pattern": "exercise the right to vote"
+        }
+      ],
+      "distinction": "看是为健康进行活动，还是实际运用权利或职权。",
+      "levelReason": "行使义多见于制度语境，不能逐字套用熟悉的运动义。",
+      "exclude": "练习题，如 a grammar exercise"
+    },
+    {
+      "wordId": "right",
+      "batch": "14",
+      "wordLevel": "L1",
+      "pdfPage": 117,
+      "entry": "right",
+      "senses": [
+        {
+          "id": "right.correct",
+          "pos": "adj",
+          "label": "正确的",
+          "pattern": "the right answer"
+        },
+        {
+          "id": "right.direction",
+          "pos": "adj",
+          "label": "右边的",
+          "pattern": "the right side of the road"
+        }
+      ],
+      "distinction": "看语境能否判断正误，还是在指示左右方位。方向题须有参照物。",
+      "levelReason": "答案与身体部位提供直接的辨别线索。",
+      "exclude": "权利，如 the right to vote"
+    },
+    {
+      "wordId": "range",
+      "batch": "14",
+      "wordLevel": "L2",
+      "pdfPage": 113,
+      "entry": "range",
+      "senses": [
+        {
+          "id": "range.variety",
+          "pos": "n",
+          "label": "一系列",
+          "pattern": "a range of options"
+        },
+        {
+          "id": "range.reach",
+          "pos": "n",
+          "label": "有效距离",
+          "pattern": "within radio range"
+        }
+      ],
+      "distinction": "区分可供选择的多个类别和信号能到达的最远距离。",
+      "levelReason": "范围一词容易掩盖类别与空间距离的不同。",
+      "exclude": "山脉，如 a mountain range"
+    },
+    {
+      "wordId": "sustain",
+      "batch": "14",
+      "wordLevel": "L3",
+      "pdfPage": 133,
+      "entry": "sustain",
+      "senses": [
+        {
+          "id": "sustain.continue",
+          "pos": "v",
+          "label": "维持",
+          "pattern": "sustain economic growth"
+        },
+        {
+          "id": "sustain.suffer",
+          "pos": "v",
+          "label": "遭受",
+          "pattern": "sustain serious damage"
+        }
+      ],
+      "distinction": "判断在让某过程继续，还是承受不希望发生的损失。",
+      "levelReason": "企业报告可能同时给出增长与亏损，需要辨别事件方向。",
+      "exclude": "支撑重量，如 sustain the weight of a roof"
+    },
+    {
+      "wordId": "change",
+      "batch": "15",
+      "wordLevel": "L1",
+      "pdfPage": 40,
+      "entry": "change",
+      "senses": [
+        {
+          "id": "change.shift",
+          "pos": "n",
+          "label": "变化",
+          "pattern": "a change in climate"
+        },
+        {
+          "id": "change.money",
+          "pos": "n",
+          "label": "找零",
+          "pattern": "give a customer change"
+        }
+      ],
+      "distinction": "看讨论的是前后差异，还是付款后应退给顾客的钱。",
+      "levelReason": "天气变化与购物找零都是可观察的情境。",
+      "exclude": "换乘，如 change trains"
+    },
+    {
+      "wordId": "position",
+      "batch": "15",
+      "wordLevel": "L2",
+      "pdfPage": 108,
+      "entry": "position",
+      "senses": [
+        {
+          "id": "position.place",
+          "pos": "n",
+          "label": "位置",
+          "pattern": "the position of a satellite"
+        },
+        {
+          "id": "position.stance",
+          "pos": "n",
+          "label": "立场",
+          "pattern": "a position on public spending"
+        }
+      ],
+      "distinction": "看是可测量的空间坐标，还是对议题持有的看法。",
+      "levelReason": "政策或地理报道会同时提到地点与立场。",
+      "exclude": "职位，如 a teaching position"
+    },
+    {
+      "wordId": "secure",
+      "batch": "15",
+      "wordLevel": "L3",
+      "pdfPage": 121,
+      "entry": "secure",
+      "senses": [
+        {
+          "id": "secure.safe",
+          "pos": "adj",
+          "label": "安全的",
+          "pattern": "a secure place for documents"
+        },
+        {
+          "id": "secure.get",
+          "pos": "v",
+          "label": "争取到",
+          "pattern": "secure funding for the project"
+        }
+      ],
+      "distinction": "看描述的是受保护的状态，还是经努力获得资源的结果。",
+      "levelReason": "财务报道中的保障与获取只差一个动作方向。",
+      "exclude": "固定住，如 secure a rope to a post"
+    },
+    {
+      "wordId": "watch",
+      "batch": "16",
+      "wordLevel": "L1",
+      "pdfPage": 145,
+      "entry": "watch",
+      "senses": [
+        {
+          "id": "watch.clock",
+          "pos": "n",
+          "label": "手表",
+          "pattern": "a watch on her wrist"
+        },
+        {
+          "id": "watch.look",
+          "pos": "v",
+          "label": "观看",
+          "pattern": "watch a film"
+        }
+      ],
+      "distinction": "区分戴在身上的计时物件和注视某件事的动作。",
+      "levelReason": "佩戴与观影动作容易在句中定位。",
+      "exclude": "值班警戒，如 keep watch"
+    },
+    {
+      "wordId": "state",
+      "batch": "16",
+      "wordLevel": "L2",
+      "pdfPage": 129,
+      "entry": "state",
+      "senses": [
+        {
+          "id": "state.condition",
+          "pos": "n",
+          "label": "状态",
+          "pattern": "a state of confusion"
+        },
+        {
+          "id": "state.say",
+          "pos": "v",
+          "label": "陈述",
+          "pattern": "state your reasons"
+        }
+      ],
+      "distinction": "看说的是某物所处的情形，还是明确表达事实或理由。",
+      "levelReason": "正式文本中的陈述义容易被常见名词义遮住。",
+      "exclude": "州，如 the state of California"
+    },
+    {
+      "wordId": "engage",
+      "batch": "16",
+      "wordLevel": "L3",
+      "pdfPage": 61,
+      "entry": "engage",
+      "senses": [
+        {
+          "id": "engage.involve",
+          "pos": "v",
+          "label": "使参与",
+          "pattern": "engage students in discussion"
+        },
+        {
+          "id": "engage.hire",
+          "pos": "v",
+          "label": "聘用",
+          "pattern": "engage a legal adviser"
+        }
+      ],
+      "distinction": "看是促使人投入一项活动，还是付费请专业人员工作。",
+      "levelReason": "两义都以人为对象，要结合合同、报酬或参与方式判断。",
+      "exclude": "机械啮合，如 engage the gears"
+    },
+    {
+      "wordId": "board",
+      "batch": "17",
+      "wordLevel": "L1",
+      "pdfPage": 34,
+      "entry": "board",
+      "senses": [
+        {
+          "id": "board.panel",
+          "pos": "n",
+          "label": "木板",
+          "pattern": "a wooden board"
+        },
+        {
+          "id": "board.committee",
+          "pos": "n",
+          "label": "董事会",
+          "pattern": "the company board"
+        }
+      ],
+      "distinction": "看对象能被切割钉牢，还是由成员投票决定公司事务。",
+      "levelReason": "实体材料与一群决策者有明显差别。",
+      "exclude": "上车或登机，如 board a flight"
+    },
+    {
+      "wordId": "term",
+      "batch": "17",
+      "wordLevel": "L2",
+      "pdfPage": 135,
+      "entry": "term",
+      "senses": [
+        {
+          "id": "term.semester",
+          "pos": "n",
+          "label": "学期",
+          "pattern": "the autumn term"
+        },
+        {
+          "id": "term.expression",
+          "pos": "n",
+          "label": "术语",
+          "pattern": "a technical term"
+        }
+      ],
+      "distinction": "看它能否按周安排，还是可以给出定义的专业表达。",
+      "levelReason": "课堂中两个含义都常出现，要结合日程和定义辨别。",
+      "exclude": "任期，如 a term of office"
+    },
+    {
+      "wordId": "acquire",
+      "batch": "17",
+      "wordLevel": "L3",
+      "pdfPage": 22,
+      "entry": "acquire",
+      "senses": [
+        {
+          "id": "acquire.learn",
+          "pos": "v",
+          "label": "习得",
+          "pattern": "acquire language skills"
+        },
+        {
+          "id": "acquire.purchase",
+          "pos": "v",
+          "label": "收购",
+          "pattern": "acquire a rival company"
+        }
+      ],
+      "distinction": "辨别逐步学会知识或技能与通过交易取得企业控制权。",
+      "levelReason": "两者都是获得，需要根据过程与对象区分学习和交易。",
+      "exclude": "感染，如 acquire an infection"
+    },
+    {
+      "wordId": "train",
+      "batch": "18",
+      "wordLevel": "L1",
+      "pdfPage": 138,
+      "entry": "train",
+      "senses": [
+        {
+          "id": "train.rail",
+          "pos": "n",
+          "label": "火车",
+          "pattern": "catch a train"
+        },
+        {
+          "id": "train.teach",
+          "pos": "v",
+          "label": "培训",
+          "pattern": "train new staff"
+        }
+      ],
+      "distinction": "分清有时刻表的交通工具与传授技能的行为。",
+      "levelReason": "通勤和入职场景有明确的人物与动作。",
+      "exclude": "一连串，如 a train of thought"
+    },
+    {
+      "wordId": "claim",
+      "batch": "18",
+      "wordLevel": "L2",
+      "pdfPage": 42,
+      "entry": "claim",
+      "senses": [
+        {
+          "id": "claim.assert",
+          "pos": "v",
+          "label": "声称",
+          "pattern": "claim that costs fell"
+        },
+        {
+          "id": "claim.request",
+          "pos": "v",
+          "label": "索取",
+          "pattern": "claim compensation"
+        }
+      ],
+      "distinction": "看说话者在作出有待证实的陈述，还是要求拿回应得的款项。",
+      "levelReason": "报道常把说法与赔偿写在一起，要看具体句法关系。",
+      "exclude": "夺去生命，如 claim lives"
+    },
+    {
+      "wordId": "deliver",
+      "batch": "18",
+      "wordLevel": "L3",
+      "pdfPage": 53,
+      "entry": "deliver",
+      "senses": [
+        {
+          "id": "deliver.bring",
+          "pos": "v",
+          "label": "递送",
+          "pattern": "deliver a parcel"
+        },
+        {
+          "id": "deliver.speak",
+          "pos": "v",
+          "label": "发表",
+          "pattern": "deliver a speech"
+        }
+      ],
+      "distinction": "看是把物品运到收件人处，还是面对听众讲出一段话。",
+      "levelReason": "会议场景下材料和讲话都能传达信息，要分清传递方式。",
+      "exclude": "兑现承诺，如 deliver on a promise"
+    },
+    {
+      "wordId": "book",
+      "batch": "19",
+      "wordLevel": "L1",
+      "pdfPage": 34,
+      "entry": "book",
+      "senses": [
+        {
+          "id": "book.volume",
+          "pos": "n",
+          "label": "书籍",
+          "pattern": "a book about history"
+        },
+        {
+          "id": "book.reserve",
+          "pos": "v",
+          "label": "预订",
+          "pattern": "book a room"
+        }
+      ],
+      "distinction": "看对象是读物，还是事先安排房间或座位的动作。",
+      "levelReason": "校园阅读和旅行预订都有高频固定搭配。",
+      "exclude": "登记处罚，如 book a player"
+    },
+    {
+      "wordId": "measure",
+      "batch": "19",
+      "wordLevel": "L2",
+      "pdfPage": 92,
+      "entry": "measure",
+      "senses": [
+        {
+          "id": "measure.quantify",
+          "pos": "v",
+          "label": "测量",
+          "pattern": "measure the temperature"
+        },
+        {
+          "id": "measure.action",
+          "pos": "n",
+          "label": "措施",
+          "pattern": "a preventive measure"
+        }
+      ],
+      "distinction": "看是用工具或指标确定数值，还是为解决问题采取行动。",
+      "levelReason": "政策效果也可以被测量，需判断目标词在句中的作用。",
+      "exclude": "衡量标准，如 a measure of success"
+    },
+    {
+      "wordId": "impose",
+      "batch": "19",
+      "wordLevel": "L3",
+      "pdfPage": 80,
+      "entry": "impose",
+      "senses": [
+        {
+          "id": "impose.enforce",
+          "pos": "v",
+          "label": "强制实行",
+          "pattern": "impose a new tax"
+        },
+        {
+          "id": "impose.burden",
+          "pos": "v",
+          "label": "给人添麻烦",
+          "pattern": "impose on a friend's kindness"
+        }
+      ],
+      "distinction": "看是有权者使规定生效，还是有人过度利用别人的好意。",
+      "levelReason": "两个用法都能出现 on，要结合施加的内容和人际关系。",
+      "exclude": "把个人看法强加给别人，如 impose one's views"
+    },
+    {
+      "wordId": "record",
+      "batch": "20",
+      "wordLevel": "L1",
+      "pdfPage": 114,
+      "entry": "record",
+      "senses": [
+        {
+          "id": "record.entry",
+          "pos": "n",
+          "label": "记录",
+          "pattern": "a medical record"
+        },
+        {
+          "id": "record.best",
+          "pos": "n",
+          "label": "最佳纪录",
+          "pattern": "set a world record"
+        }
+      ],
+      "distinction": "看能否查阅保存的信息，还是某项成绩超过了以往最好水平。",
+      "levelReason": "病历与竞技成绩的场景容易分开。",
+      "exclude": "录制，如 record a song"
+    },
+    {
+      "wordId": "reference",
+      "batch": "20",
+      "wordLevel": "L2",
+      "pdfPage": 114,
+      "entry": "refer",
+      "senses": [
+        {
+          "id": "reference.mention",
+          "pos": "n",
+          "label": "提及",
+          "pattern": "a brief reference to the debate"
+        },
+        {
+          "id": "reference.source",
+          "pos": "n",
+          "label": "参考文献",
+          "pattern": "a reference at the end of an article"
+        }
+      ],
+      "distinction": "区分顺带谈到某事和列出可查的文献出处。后者需要作者、书名或引文信息。",
+      "levelReason": "学术场景下两个含义邻近，要结合句子目的。",
+      "exclude": "推荐信，如 a job reference"
+    },
+    {
+      "wordId": "contract",
+      "batch": "20",
+      "wordLevel": "L3",
+      "pdfPage": 47,
+      "entry": "contract",
+      "senses": [
+        {
+          "id": "contract.agreement",
+          "pos": "n",
+          "label": "合同",
+          "pattern": "sign an employment contract"
+        },
+        {
+          "id": "contract.shrink",
+          "pos": "v",
+          "label": "收缩",
+          "pattern": "metals contract as they cool"
+        }
+      ],
+      "distinction": "区分双方签署的协议与体积、长度随条件变化而缩小的过程。",
+      "levelReason": "商业协议和科学过程跨领域，动词还要排除患病义。",
+      "exclude": "感染疾病，如 contract an illness"
+    }
+  ]
+}

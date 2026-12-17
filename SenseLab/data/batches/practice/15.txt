@@ -1,0 +1,96 @@
+@change.shift 前后差异|确定它发生在什么事物上。|这里指事物与先前相比有所不同
+Q1.1 I noticed a change in *temperature.|我注意到温度变化。
+Q1.2 There was a sudden change in the *weather.|天气突变。
+Q1.3 We need a change of *plan.|我们需要改变计划。
+Q1.4 A small change made a big *difference.|小变化带来了大不同。
+Q1.5 His *attitude showed little change.|他的态度变化不大。
+Q2.1 The chart shows a gradual change in *diet.|图表显示饮食逐渐变化。
+Q2.2 A change of *scene did her good.|换个环境对她有好处。
+Q2.3 What caused this change in *behavior?|什么引起了这种行为变化？
+Q2.4 For a change we walked *instead of driving.|我们换换方式，步行没开车。
+Q2.5 The most dramatic change came after *reform.|最大的变化出现在改革后。
+Q3.1 A change in ~price *affected *demand.|价格变化影响了需求。
+Q3.2 The ~cashier noticed a change in his *voice.|收银员听出他的声音变了。
+Q3.3 This ~shop has seen a major change in *style.|这家店的风格大变。
+Q3.4 A ~coin *design change drew *criticism.|硬币图案的改动招来批评。
+Q3.5 Despite higher ~costs there was no change in *quality.|尽管成本上升，质量没有变化。
+@change.money 柜台结算|留意有没有一笔交易。|这里是付款后应当退还的钱
+Q1.1 Just *keep the change as a *tip.|找的钱就当小费吧。
+Q1.2 The *cashier gave me my change.|收银员把找零给了我。
+Q1.3 I *paid and waited for my change.|我付钱后等着找零。
+Q1.4 Here is your change and *receipt.|这是找您的钱和小票。
+Q1.5 Check your change before leaving the *counter.|离开柜台前点清找零。
+Q2.1 She handed back two *coins as change.|她找回了两枚硬币。
+Q2.2 My change was a dollar *short.|找我的钱少了一美元。
+Q2.3 I got no change from a ten-dollar *bill.|我付了十美元纸币，一分也没找回。
+Q2.4 My change came to *seventy *cents.|找给我七十美分。
+Q2.5 The ticket machine returned my change in *coins.|售票机用硬币给我找零。
+Q3.1 After the ~price rose I received less change at the *till.|涨价后我在收银台拿到的找零少了。
+Q3.2 A ~new cashier *counted my change *back to me.|新收银员把找零数给我。
+Q3.3 Despite the ~delay the *driver *returned my change.|尽管耽搁了，司机还是找了钱。
+Q3.4 The ~updated machine gives change for large *notes.|更新后的机器能为大额纸币找零。
+Q3.5 Her ~mood improved when the waiter brought her change and *receipt.|服务员把找零和小票送来时她心情好了些。
+@position.place 空间定位|判断它是否可以画在图上。|这里指人或物所处的地方
+Q1.1 Mark your position on the *map.|在地图上标出你的位置。
+Q1.2 The *GPS shows our position.|定位系统显示我们的位置。
+Q1.3 What is the position of the *ship?|船在什么位置？
+Q1.4 Check the position of the *camera.|检查相机的位置。
+Q1.5 The *sun changes position.|太阳的位置会变化。
+Q2.1 We calculated the position of a *satellite.|我们算出了卫星的位置。
+Q2.2 From our position on the *hill we *saw the sea.|从我们在山上的位置能看见海。
+Q2.3 The *exact position of the *wreck remains unknown.|残骸的确切位置仍然未知。
+Q2.4 A flashing *light indicated her position in the *dark.|闪光指示了她在黑暗中的位置。
+Q2.5 He moved the *chair back to its *original position.|他把椅子搬回原位。
+Q3.1 During the ~debate her position on *stage blocked my view.|辩论时她在台上的位置挡住了我的视线。
+Q3.2 The ~minister sent us the position of the *plane.|部长把飞机的位置发给我们。
+Q3.3 Our ~opponents took up a position near the *gate.|对手在大门附近站定。
+Q3.4 The ~speaker *pointed to our position on a *chart.|演讲者在海图上指出我们的位置。
+Q3.5 The ~vote took place after the *ship *reached its assigned position.|船抵达指定位置后才投票。
+@position.stance 争议立场|观察介词后的内容能不能引起争论。|这里指对某个议题持有的看法
+Q1.1 I support your position on *taxes.|我支持你在税收上的立场。
+Q1.2 The party changed its position on *trade.|该党改变了贸易立场。
+Q1.3 She defended her position in the *debate.|她在辩论中捍卫自己的立场。
+Q1.4 His position on *immigration is clear.|他在移民问题上的立场明确。
+Q1.5 We take a *neutral position.|我们持中立立场。
+Q2.1 Pressure forced him to soften his position on *reform.|压力迫使他软化改革立场。
+Q2.2 Both sides refused to abandon their *negotiating position.|双方都不肯放弃谈判立场。
+Q2.3 Can you justify this position on *education?|你能说明这一教育立场的理由吗？
+Q2.4 Public opinion shaped our position on *housing.|民意影响了我们的住房政策立场。
+Q2.5 A new poll may explain her *political position.|新民调或许能解释她的政治立场。
+Q3.1 Our position on ~satellite *funding remains unchanged.|我们对卫星经费的立场不变。
+Q3.2 The ~map sparked debate over the official position on *borders.|地图引发了关于官方边界立场的争论。
+Q3.3 Despite moving ~north she kept her *liberal position.|尽管北迁她仍持自由派立场。
+Q3.4 He explained his position on ~parking *fees.|他解释了对停车费的立场。
+Q3.5 The ~location dispute divided voters over his *policy position.|地点争议让选民对他的政策立场意见不一。
+@secure.safe 安全状态|看它前面是否已经有谓语。|这里形容受到保护的状态
+Q1.1 The building is *safe and secure.|这栋楼很安全。
+Q1.2 Use a secure *password.|使用安全的密码。
+Q1.3 Our files are secure from *theft.|我们的文件不会被盗。
+Q1.4 This is a secure *place for *cash.|这里存放现金很安全。
+Q1.5 She feels secure at *home.|她在家里感到安全。
+Q2.1 We need a secure *connection for *payments.|付款需要安全的连接。
+Q2.2 The animals are secure behind the *fence.|动物在围栏内很安全。
+Q2.3 A *guard makes the entrance more secure.|保安让入口更安全。
+Q2.4 Children feel secure behind a *locked door.|门锁好之后孩子们觉得安全。
+Q2.5 The documents remain secure in the *vault.|文件在保险库里很安全。
+Q3.1 After ~winning the grant we needed secure *storage.|获得资助后我们需要安全的存储空间。
+Q3.2 Is the ~contract website secure enough for *payments?|合同网站足够安全吗，能付款吗？
+Q3.3 The ~funds are secure in an insured *account.|资金存放在投保账户里很安全。
+Q3.4 To ~get a secure *connection try this network.|要建立安全连接可以试试这个网络。
+Q3.5 A ~funding agency wants a secure site for its *servers.|资助机构想为服务器找个安全地点。
+@secure.get 争取资源|确认后面接的是什么成果。|主语通过努力获得所需的东西
+Q1.1 We hope to secure *funding.|我们希望争取到经费。
+Q1.2 Can she secure a *job?|她能找到工作吗？
+Q1.3 They must secure *permission.|他们必须获得许可。
+Q1.4 He helped secure a *loan.|他帮忙争取到了贷款。
+Q1.5 We aim to secure a *contract.|我们力争拿到合同。
+Q2.1 One more goal could secure *victory.|再进一球就能锁定胜利。
+Q2.2 The team worked hard to secure a *place in the final.|球队努力争取决赛席位。
+Q2.3 She failed to secure enough *votes.|她没能争取到足够票数。
+Q2.4 Talks helped us secure a better *deal.|谈判帮我们达成了更好的交易。
+Q2.5 Only two students managed to secure *scholarships.|只有两名学生争取到了奖学金。
+Q3.1 The ~guard hopes to secure a *promotion.|保安希望争取晋升。
+Q3.2 Better ~safety standards helped us secure *approval.|更高的安全标准帮我们拿到了批准。
+Q3.3 Can the ~bank secure *another *investor?|银行能争取到另一名投资者吗？
+Q3.4 The ~security team tried to secure a larger *budget.|安保团队努力争取更多预算。
+Q3.5 To ~protect the forest we must secure public *support.|为了保护森林我们得争取公众支持。

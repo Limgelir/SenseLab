@@ -1,0 +1,294 @@
+@interest.hobby
+#gallery
+Modern art caught my interest immediately.
+Visitors showed interest in local sculpture.
+Watercolors hold little interest for Leo.
+A sketch revived public interest in portraits.
+Her growing interest in art surprised us.
+#garden
+The twins share an interest in gardening.
+Seeds sparked his interest in botany.
+She soon lost interest in growing herbs.
+Gardening magazines kept my interest alive.
+His interest in roses began with a gift.
+#stage
+Music lessons awakened a lasting interest in opera.
+Few actors expressed interest in singing.
+The concert attracted interest from young composers.
+His early interest in drama soon faded.
+Audiences listened with interest to the final song.
+#lecture
+Physics lectures rarely held our interest.
+A teacher noticed my interest in magnets.
+Student interest peaked during the demonstration.
+Puzzles aroused their interest in science.
+The speaker struggled to maintain student interest.
+#sports
+Fans followed the tournament with keen interest.
+My interest in swimming survived the winter.
+A coach encouraged her interest in tennis.
+Bad weather dampened interest in outdoor games.
+Skating attracted little interest at first.
+#books
+The novel failed to capture his interest.
+Reading history became a lifelong interest.
+Publishers expressed renewed interest in poetry.
+That mystery kept readers guessing and sustained their interest.
+Her interest shifted from fiction to travel writing.
+#work
+Our bank expressed interest in hosting workshops.
+Several firms showed genuine interest in my invention.
+The proposal attracted interest from engineers.
+None of the buyers lost interest during negotiations.
+We noted rising interest in flexible work.
+#travel
+A postcard sparked my interest in distant islands.
+Her travel blog drew considerable interest.
+Visitors took particular interest in the old port.
+Family stories explain his interest in railway journeys.
+The tour revived my childhood interest in maps.
+@interest.money
+#housing
+Mortgage interest eats into our housing budget.
+The bank calculates interest on the unpaid balance.
+Home buyers face higher interest this spring.
+Paying early saved us thousands in interest.
+Our mortgage carries a fixed rate of interest.
+#credit
+Monthly interest appears on your credit statement.
+Overdue bills attract extra interest.
+The shop offers twelve months without interest.
+She paid the card balance to avoid interest.
+Check how much interest the lender adds.
+#savings
+My savings generated enough interest for lunch.
+Banks offer more interest on longer deposits.
+Compound interest helps a small fund grow.
+Their account received no interest last winter.
+You can withdraw the interest without touching the principal.
+#bonds
+Government bonds pay interest twice yearly.
+Bondholders expect another interest payment soon.
+We used the interest to buy more bonds.
+These notes yield less interest than deposits.
+Investors must report all bond interest.
+#business
+High interest made borrowing expensive for farmers.
+The firm owes its bank considerable interest.
+Business loans now carry lower rates of interest.
+Our profits barely covered the interest payments.
+Owners negotiated a reduction in loan interest.
+#family
+My aunt lent us money without interest.
+We agreed to repay the principal plus interest.
+A relative charged less interest than the bank.
+He borrowed cash and paid no interest.
+Their family loan accumulated little interest.
+#college
+Students owe interest even during vacation.
+Part of my scholarship covers loan interest.
+The college pays the interest while you study.
+Tuition loans attract interest after graduation.
+My first paycheck went toward outstanding interest.
+#currency
+Foreign deposits earned very little interest abroad.
+Exchange losses exceeded our interest income.
+A currency account pays interest in euros.
+Investors moved savings abroad for better interest.
+The bank credited interest in local currency.
+@issue.topic
+#housing
+Rent became a sensitive election issue.
+Residents raised a parking issue at dinner.
+Housing remains an issue for local families.
+Council members discussed the issue of homelessness.
+Neighbors disagree over one zoning issue.
+#school
+The class debated a difficult moral issue.
+Teachers consider attendance a serious issue.
+No pupil mentioned the issue of fees.
+Parents pressed for action on this issue.
+The principal promised to address the bullying issue.
+#environment
+Pollution emerged as the central issue.
+Delegates argued over the climate issue.
+Recycling became an issue during the strike.
+Farmers want the water issue resolved.
+Voters made air quality a campaign issue.
+#office
+The pay issue divided our staff.
+Managers avoided discussing the staffing issue.
+Working hours are still an open issue.
+Our union put this issue on the agenda.
+A pension issue delayed the agreement.
+#privacy
+Editors confronted a difficult privacy issue.
+My article examines the issue of consent.
+Sharing passwords creates a security issue.
+Readers disagreed about how to resolve the privacy issue.
+The panel recognized privacy as a key issue.
+#transport
+Road safety is a pressing issue here.
+Drivers challenged the council on this issue.
+The debate shifted to the issue of tolls.
+Residents identified traffic as their biggest issue.
+Funding remains the main issue facing railway planners.
+#health
+Access to clinics became a political issue.
+The insurance issue needs public discussion.
+Doctors raised the issue of waiting times.
+Candidates differed sharply on this health issue.
+A public forum addressed the nursing shortage issue.
+#research
+Reviewers questioned one ethical issue in the study.
+An unresolved issue concerns sample size.
+Researchers disagree about the funding issue.
+The journal invited comments on a controversial issue.
+A debate exposed an issue with our methods.
+@issue.edition
+#fashion
+Her dress appeared in the spring issue.
+I bought the latest issue at a kiosk.
+Each glossy issue includes a fashion poster.
+Models posed for the December issue.
+The magazine sold every copy of its holiday issue.
+#library
+Ask the librarian for a back issue.
+This issue belongs on the magazine rack.
+Students borrowed the only issue in stock.
+The oldest issue has torn pages.
+A missing issue left a gap in the archive.
+#science
+A special issue contains papers on climate.
+Scientists edited an entire issue on genetics.
+The journal releases one issue per quarter.
+Three studies appeared in the same issue.
+Our research made the cover of this issue.
+#delivery
+Subscribers received a damaged issue by mail.
+My April issue never arrived.
+A replacement issue came in plastic wrapping.
+The publisher mailed the wrong issue again.
+Please forward the newest issue to my office.
+#comics
+The comic reaches its hundredth issue today.
+Collectors paid dearly for the first issue.
+That issue ends with a surprise wedding.
+Young readers preordered the final issue online.
+Every issue features a new illustrated puzzle.
+#campus
+The student magazine needs articles for its next issue.
+We printed the campus issue in color.
+The graduation issue includes class photographs.
+An editor cut two pages from this issue.
+Our autumn issue carries a debate on tuition.
+#digital
+You can download the complete issue tonight.
+This digital issue includes video interviews.
+Readers viewed an old issue on tablets.
+Subscribers can search every issue by date.
+The online magazine posts another issue tomorrow.
+#news
+I saved the issue reporting the election.
+A weekly issue costs three dollars.
+The special issue ran to eighty pages.
+Copies of our weekend issue sold quickly.
+Reporters prepared an extra issue after the vote.
+@assume.suppose
+#forecast
+Analysts assume sales will recover slowly.
+The forecast makes us assume demand is steady.
+Merchants assume that prices will fall.
+Can we assume next year will be better?
+We wrongly assume customers always return.
+#schedule
+Please assume that meetings start promptly.
+I assume your train has arrived.
+Never assume the flight is on time.
+They assume everyone knows the deadline.
+Shall we assume the concert ends early?
+#math
+For simplicity assume both lengths are equal.
+Economists often assume a fixed population.
+Let us assume the values are positive.
+Calculations assume that no heat escapes.
+We normally assume constant pressure in this model.
+#social
+Many people assume I speak Spanish.
+Why assume the boy was lying?
+Strangers sometimes assume we are sisters.
+Do not assume her silence means approval.
+I can only assume she forgot my name.
+#research
+Researchers assume that volunteers report honestly.
+Our results assume no errors in measurement.
+Readers might assume the study proves too much.
+Students often assume all sources are reliable.
+We cannot assume that these samples are typical.
+#law
+Courts cannot assume that every witness remembers clearly.
+You should never assume guilt without evidence.
+Lawyers assume the signature is genuine.
+Some jurors assume the driver knew the rules.
+Investigators initially assume no money is missing.
+#roles
+Many assume leadership comes naturally to managers.
+We should assume the director has final authority.
+They assume responsibility rests with both parties.
+I assume your duties include travel.
+Candidates assume the role requires experience.
+#travel
+Visitors often assume entry is free.
+I assume we need passports for this journey.
+Tourists mistakenly assume the island has no roads.
+Never assume a guide understands your language.
+We may safely assume the map is outdated.
+@assume.accept
+#finance
+Directors must assume responsibility for financial losses.
+Who will assume the outstanding loan obligations?
+The buyer agreed to assume our debts.
+Partners normally assume some financial risk.
+New owners assume liability for unpaid taxes.
+#team
+Captains assume leadership on the field.
+The assistant will assume control at halftime.
+Senior players assume responsibility for team discipline.
+A veteran may assume the coaching role.
+New coaches assume their duties after the final.
+#care
+Grandparents sometimes assume full parental responsibility.
+Nurses assume care of patients at midnight.
+A guardian must assume responsibility for school fees.
+Her brother agreed to assume the burden of care.
+Parents gradually assume more duties at home.
+#office
+The deputy expects to assume office next month.
+When will the elected mayor assume power?
+Local officials assume new responsibilities under this law.
+She refused to assume the post of treasurer.
+The cabinet will assume control after the election.
+#shipping
+Exporters assume the risk of damage at sea.
+The carrier must assume liability for delays.
+Customers assume responsibility for return shipping.
+Our agents assume control of the cargo here.
+The supplier will assume all transport costs.
+#project
+I volunteered to assume responsibility for testing.
+A colleague will assume my duties during leave.
+Designers now assume a larger role in planning.
+Engineers assume control once construction starts.
+Our partners will assume the cost of repairs.
+#teaching
+Graduates assume teaching duties in September.
+Senior students assume responsibility for younger pupils.
+Volunteers can assume the role of classroom assistants.
+The new principal will assume leadership of both schools.
+Teachers must assume responsibility for class safety.
+#business
+Investors hesitate to assume additional risks.
+The bank may assume ownership after default.
+Directors assume legal obligations when appointed.
+A private firm will assume management of the hotel.
+Both companies assume joint responsibility under the contract.

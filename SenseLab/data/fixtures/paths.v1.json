@@ -1,0 +1,49 @@
+[
+  {
+    "profileId": "A",
+    "steps": [
+      {
+        "request": { "eventId": "6b156946-119a-443e-b752-f5ceab8b1001", "sequence": 1, "packVersion": 1, "questionId": "Q101", "chosenSense": "interest.hobby", "cueIndices": [5], "hintUsed": false, "answeredAt": "2026-12-13T08:00:00Z" },
+        "expected": { "ackSequence": 1, "correct": false, "cueMatched": false, "targetSense": "interest.money", "nextQuestionId": "Q102", "reason": "contrast", "reviewAt": null }
+      },
+      {
+        "request": { "eventId": "6b156946-119a-443e-b752-f5ceab8b1002", "sequence": 2, "packVersion": 1, "questionId": "Q102", "chosenSense": "interest.hobby", "cueIndices": [3, 7], "hintUsed": false, "answeredAt": "2026-12-13T08:00:15Z" },
+        "expected": { "ackSequence": 2, "correct": true, "cueMatched": true, "targetSense": "interest.money", "nextQuestionId": "Q103", "reason": "transfer", "reviewAt": null }
+      },
+      {
+        "request": { "eventId": "6b156946-119a-443e-b752-f5ceab8b1003", "sequence": 3, "packVersion": 1, "questionId": "Q103", "chosenSense": "interest.money", "cueIndices": [1, 2], "hintUsed": false, "answeredAt": "2026-12-13T08:00:30Z" },
+        "expected": { "ackSequence": 3, "correct": true, "cueMatched": true, "targetSense": "interest.money", "nextQuestionId": null, "reason": "tomorrow", "reviewAt": "2026-12-14T01:00:00Z" }
+      }
+    ]
+  },
+  {
+    "profileId": "B",
+    "steps": [
+      {
+        "request": { "eventId": "6b156946-119a-443e-b752-f5ceab8b2001", "sequence": 1, "packVersion": 1, "questionId": "Q101", "chosenSense": "interest.money", "cueIndices": [1, 6], "hintUsed": false, "answeredAt": "2026-12-13T08:10:00Z" },
+        "expected": { "ackSequence": 1, "correct": true, "cueMatched": true, "targetSense": "interest.money", "nextQuestionId": "Q103", "reason": "transfer", "reviewAt": null }
+      },
+      {
+        "request": { "eventId": "6b156946-119a-443e-b752-f5ceab8b2002", "sequence": 2, "packVersion": 1, "questionId": "Q103", "chosenSense": "interest.money", "cueIndices": [1], "hintUsed": false, "answeredAt": "2026-12-13T08:10:15Z" },
+        "expected": { "ackSequence": 2, "correct": true, "cueMatched": true, "targetSense": "interest.money", "nextQuestionId": null, "reason": "tomorrow", "reviewAt": "2026-12-14T01:00:00Z" }
+      }
+    ]
+  },
+  {
+    "profileId": "C",
+    "steps": [
+      {
+        "request": { "eventId": "6b156946-119a-443e-b752-f5ceab8b3001", "sequence": 1, "packVersion": 1, "questionId": "Q101", "chosenSense": "interest.money", "cueIndices": [5], "hintUsed": false, "answeredAt": "2026-12-13T08:20:00Z" },
+        "expected": { "ackSequence": 1, "correct": true, "cueMatched": false, "targetSense": "interest.money", "nextQuestionId": "Q104", "reason": "guided", "reviewAt": null }
+      },
+      {
+        "request": { "eventId": "6b156946-119a-443e-b752-f5ceab8b3002", "sequence": 2, "packVersion": 1, "questionId": "Q104", "chosenSense": "interest.money", "cueIndices": [0, 1], "hintUsed": true, "answeredAt": "2026-12-13T08:20:15Z" },
+        "expected": { "ackSequence": 2, "correct": true, "cueMatched": true, "targetSense": "interest.money", "nextQuestionId": "Q103", "reason": "transfer", "reviewAt": null }
+      },
+      {
+        "request": { "eventId": "6b156946-119a-443e-b752-f5ceab8b3003", "sequence": 3, "packVersion": 1, "questionId": "Q103", "chosenSense": "interest.money", "cueIndices": [2], "hintUsed": false, "answeredAt": "2026-12-13T08:20:30Z" },
+        "expected": { "ackSequence": 3, "correct": true, "cueMatched": true, "targetSense": "interest.money", "nextQuestionId": null, "reason": "tomorrow", "reviewAt": "2026-12-14T01:00:00Z" }
+      }
+    ]
+  }
+]

@@ -1,0 +1,349 @@
+{
+  "version": "1.0.0",
+  "seed": "SenseLab-corpus-v1-20261214",
+  "tokenizer": "[a-z]+/gi",
+  "radius": 2,
+  "stopWords": [
+    "s",
+    "t",
+    "i",
+    "we",
+    "you",
+    "he",
+    "she",
+    "it",
+    "they",
+    "me",
+    "him",
+    "us",
+    "them",
+    "this",
+    "these",
+    "those",
+    "is",
+    "am",
+    "are",
+    "was",
+    "were",
+    "be",
+    "being",
+    "been",
+    "there",
+    "here",
+    "and",
+    "or"
+  ],
+  "structureWords": [
+    "a",
+    "an",
+    "the",
+    "in",
+    "by",
+    "to",
+    "for",
+    "of",
+    "with",
+    "on",
+    "at",
+    "from",
+    "out",
+    "as",
+    "but",
+    "while",
+    "can",
+    "could",
+    "should",
+    "must",
+    "will",
+    "may",
+    "might",
+    "would",
+    "did",
+    "do",
+    "does",
+    "had",
+    "have",
+    "has",
+    "before",
+    "after",
+    "during",
+    "my",
+    "our",
+    "your",
+    "its",
+    "their",
+    "her",
+    "his",
+    "other",
+    "into",
+    "up",
+    "so",
+    "that",
+    "all",
+    "very"
+  ],
+  "outOfScope": {
+    "interest": [
+      "act in the public interest",
+      "public interest"
+    ],
+    "issue": [
+      "issue a permit",
+      "issue permits"
+    ],
+    "assume": [
+      "assume a new shape"
+    ],
+    "plant": [
+      "plant seeds"
+    ],
+    "charge": [
+      "charge someone with theft",
+      "charge him with",
+      "charge her with"
+    ],
+    "maintain": [
+      "maintain equipment"
+    ],
+    "capital": [
+      "a capital letter",
+      "capital letters"
+    ],
+    "address": [
+      "address an audience"
+    ],
+    "appreciate": [
+      "houses appreciate in value"
+    ],
+    "paper": [
+      "the morning paper"
+    ],
+    "conduct": [
+      "a code of conduct"
+    ],
+    "acknowledge": [
+      "acknowledge a greeting"
+    ],
+    "bank": [
+      "a blood bank",
+      "blood bank"
+    ],
+    "account": [
+      "account for a delay"
+    ],
+    "observe": [
+      "observe that times have changed"
+    ],
+    "course": [
+      "the main course"
+    ],
+    "approach": [
+      "approach a sponsor"
+    ],
+    "undertake": [
+      "undertake on the inside"
+    ],
+    "field": [
+      "a football field",
+      "football field"
+    ],
+    "present": [
+      "everyone present"
+    ],
+    "yield": [
+      "crop yield"
+    ],
+    "match": [
+      "a perfect match"
+    ],
+    "subject": [
+      "a subject of debate"
+    ],
+    "constitute": [
+      "formally constitute a committee"
+    ],
+    "point": [
+      "win a point"
+    ],
+    "object": [
+      "the object of the exercise"
+    ],
+    "establish": [
+      "establish a reputation"
+    ],
+    "cover": [
+      "cover the cost"
+    ],
+    "concern": [
+      "a business concern"
+    ],
+    "reflect": [
+      "reflect on an experience"
+    ],
+    "break": [
+      "break a rule"
+    ],
+    "figure": [
+      "see the figure below"
+    ],
+    "demonstrate": [
+      "demonstrate how a device works"
+    ],
+    "draw": [
+      "draw a card"
+    ],
+    "current": [
+      "electric current",
+      "electrical current"
+    ],
+    "interpret": [
+      "interpret a role on stage"
+    ],
+    "hold": [
+      "hold two hundred people"
+    ],
+    "balance": [
+      "balance work and study"
+    ],
+    "exercise": [
+      "a grammar exercise"
+    ],
+    "right": [
+      "the right to vote",
+      "right to vote"
+    ],
+    "range": [
+      "a mountain range",
+      "mountain range"
+    ],
+    "sustain": [
+      "sustain the weight of a roof"
+    ],
+    "change": [
+      "change trains"
+    ],
+    "position": [
+      "a teaching position"
+    ],
+    "secure": [
+      "secure a rope to a post"
+    ],
+    "watch": [
+      "keep watch"
+    ],
+    "state": [
+      "the state of california"
+    ],
+    "engage": [
+      "engage the gears"
+    ],
+    "board": [
+      "board a flight"
+    ],
+    "term": [
+      "a term of office"
+    ],
+    "acquire": [
+      "acquire an infection"
+    ],
+    "train": [
+      "a train of thought"
+    ],
+    "claim": [
+      "claim lives"
+    ],
+    "deliver": [
+      "deliver on a promise"
+    ],
+    "book": [
+      "book a player"
+    ],
+    "measure": [
+      "a measure of success"
+    ],
+    "impose": [
+      "impose one s views",
+      "impose his views",
+      "impose her views",
+      "impose their views"
+    ],
+    "record": [
+      "record a song",
+      "record a video"
+    ],
+    "reference": [
+      "a job reference"
+    ],
+    "contract": [
+      "contract an illness",
+      "contract a disease",
+      "contract an infection"
+    ]
+  },
+  "thresholds": {
+    "margin": 0.4,
+    "structure": 1
+  },
+  "practiceHints": {
+    "measure": true,
+    "reference": true,
+    "train": true,
+    "assume": true,
+    "term": true,
+    "hold": false,
+    "impose": true,
+    "exercise": true,
+    "object": true,
+    "subject": true,
+    "course": false,
+    "bank": true,
+    "figure": false,
+    "deliver": true,
+    "reflect": false,
+    "contract": true,
+    "sustain": true,
+    "interest": false,
+    "right": true,
+    "observe": true,
+    "issue": false,
+    "board": true,
+    "plant": true,
+    "current": false,
+    "undertake": true,
+    "book": true,
+    "draw": true,
+    "balance": false,
+    "cover": false,
+    "address": true,
+    "state": true,
+    "position": false,
+    "constitute": true,
+    "maintain": true,
+    "match": false,
+    "appreciate": true,
+    "present": true,
+    "charge": true,
+    "acquire": true,
+    "concern": true,
+    "capital": true,
+    "establish": false,
+    "approach": true,
+    "interpret": true,
+    "range": true,
+    "break": true,
+    "field": false,
+    "acknowledge": false,
+    "secure": true,
+    "paper": true,
+    "watch": false,
+    "point": true,
+    "yield": true,
+    "demonstrate": true,
+    "claim": true,
+    "conduct": true,
+    "account": true,
+    "change": true,
+    "engage": true,
+    "record": true
+  }
+}

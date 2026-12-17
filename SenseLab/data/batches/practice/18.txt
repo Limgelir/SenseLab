@@ -1,0 +1,96 @@
+@train.rail 铁路出行|看它是动作本身还是某种交通工具。|这里指在轨道上运行的列车
+Q1.1 We *caught the *last train.|我们赶上了末班火车。
+Q1.2 My train leaves from *platform five.|我的火车从五号站台出发。
+Q1.3 The train reached the *station.|火车到站了。
+Q1.4 Buy a train *ticket.|买张火车票。
+Q1.5 A train runs on *rails.|火车在铁轨上行驶。
+Q2.1 The train *crossed a long *bridge.|火车驶过长桥。
+Q2.2 We slept on the *overnight train.|我们在夜班火车上睡觉。
+Q2.3 *Passengers waited for the delayed train.|乘客等待晚点的火车。
+Q2.4 A *tunnel swallowed the speeding train.|飞驰的火车驶入隧道。
+Q2.5 Is there a *direct train to *Rome?|有直达罗马的火车吗？
+Q3.1 Our ~coach booked *seats on the early train.|教练订了早班火车的座位。
+Q3.2 After ~practice we *took a train *home.|训练结束后我们乘火车回家。
+Q3.3 The ~instructor *missed the train by two minutes.|教员晚到两分钟，错过了火车。
+Q3.4 New ~staff *traveled *by train to London.|新员工坐火车去伦敦。
+Q3.5 The ~athletes waved from a train *window.|运动员从火车窗口挥手。
+@train.teach 技能培养|检查后面有没有人或技能。|这里指通过指导或练习培养能力
+Q1.1 We train new *staff.|我们培训新员工。
+Q1.2 They train dogs to *guide people.|他们训练狗给人带路。
+Q1.3 She helps train young *athletes.|她帮助训练年轻运动员。
+Q1.4 Who will train the *volunteers?|谁负责培训志愿者？
+Q1.5 We train nurses in emergency *care.|我们培训护士掌握急救护理。
+Q2.1 It takes time to train a *pilot.|培养飞行员需要时间。
+Q2.2 The college can train cooks in modern *techniques.|学院能培训厨师掌握现代技术。
+Q2.3 Use games to train your *memory.|用游戏训练记忆力。
+Q2.4 They hired a specialist to train the *team.|他们聘请专家训练团队。
+Q2.5 We need to train teachers to *recognize stress.|我们需要培训教师识别压力。
+Q3.1 The ~railway will train more *drivers.|铁路部门将培训更多司机。
+Q3.2 We train ~station workers to *assist passengers.|我们培训车站员工帮助乘客。
+Q3.3 At the ~platform we train dogs to *wait.|在站台上我们训练狗等候。
+Q3.4 They train ~ticket sellers in customer *service.|他们向售票员提供客服培训。
+Q3.5 The ~express service needs experts to train its *crew.|快车服务需要专家培训乘务员。
+@claim.assert 提出说法|留心说话人是否在表达一个判断。|这里指说出某件事属实的主张
+Q1.1 They claim the story is *true.|他们声称故事属实。
+Q1.2 I never claim to *know everything.|我从不自称无所不知。
+Q1.3 Experts claim that prices will *rise.|专家声称价格会上涨。
+Q1.4 Both runners claim they *won.|两名跑者都声称自己赢了。
+Q1.5 You claim to be *innocent.|你声称自己无辜。
+Q2.1 Some residents claim the water tastes *odd.|一些居民声称水有怪味。
+Q2.2 Critics claim the *film *lacks depth.|评论家声称电影缺乏深度。
+Q2.3 How can they claim this is *fair?|他们怎么能说这很公平？
+Q2.4 The authors claim to have *discovered a pattern.|作者们声称发现了规律。
+Q2.5 Officials claim nobody was *hurt.|官员声称无人受伤。
+Q3.1 They claim the ~refund *never *arrived.|他们声称退款一直没到账。
+Q3.2 The ~insurance agents claim we *are *covered.|保险代理人声称我们有保障。
+Q3.3 Customers claim that the ~prize *was *fake.|顾客声称奖品是假的。
+Q3.4 I cannot claim *that the ~money was *mine.|我不能说那笔钱是我的。
+Q3.5 Workers claim their ~benefits *have *shrunk.|工人声称福利缩水了。
+@claim.request 领取与索赔|看看目标词后面是不是可以领取的东西。|这里指要求得到应得的钱物或待遇
+Q1.1 You can claim *compensation.|你可以索赔。
+Q1.2 Please claim your *prize.|请领取奖品。
+Q1.3 I need to claim a *refund.|我要申请退款。
+Q1.4 Workers can claim travel *expenses.|员工能报销差旅费。
+Q1.5 Where can I claim my *luggage?|我在哪里领取行李？
+Q2.1 Keep the receipt to claim your *money back.|保留小票以便申请退款。
+Q2.2 Tenants have a month to claim their *deposit.|租客有一个月时间申领押金。
+Q2.3 You may claim a tax *credit.|你可以申请税收抵免。
+Q2.4 Who is eligible to claim this *allowance?|谁符合领取这笔津贴的条件？
+Q2.5 Nobody came to claim the lost *wallet.|没人来认领丢失的钱包。
+Q3.1 They ~say you must claim the *reward today.|他们说你今天必须领奖。
+Q3.2 Despite her ~statement she did not claim *damages.|尽管发表了声明她却没要求赔偿。
+Q3.3 A ~witness arrived to claim his *belongings.|一名证人来领自己的物品。
+Q3.4 If the ~report is true we can claim *benefits.|如果报道属实我们就能申领补助。
+Q3.5 She ~insisted I claim my *fare back.|她坚持要我申请退还车费。
+@deliver.bring 货物配送|想想动作的终点在哪里。|东西从一处被送到收件人手中
+Q1.1 They deliver *packages daily.|他们每天送包裹。
+Q1.2 Please deliver the *flowers today.|请今天送花。
+Q1.3 We deliver *pizza.|我们送比萨。
+Q1.4 Can you deliver my *parcel?|你能送我的包裹吗？
+Q1.5 Couriers deliver *letters.|快递员送信。
+Q2.1 Our shop will deliver the *sofa upstairs.|我们店会送沙发上楼。
+Q2.2 A van comes to deliver fresh *bread.|货车来送新鲜面包。
+Q2.3 Volunteers deliver *meals to older people.|志愿者给老人送餐。
+Q2.4 The storm made it hard to deliver *supplies.|暴风雨让物资难以送达。
+Q2.5 They use bicycles to deliver online *orders.|他们骑自行车配送网购订单。
+Q3.1 Before the ~speech please deliver these *boxes.|演讲前请送到这些箱子。
+Q3.2 A ~lecturer helped deliver *books to the library.|一位讲师帮忙把书送到图书馆。
+Q3.3 The ~speaker asked us to deliver a *suitcase.|发言人请我们送一个手提箱。
+Q3.4 Can you deliver the *microphones to the ~conference?|你能把麦克风送到会场吗？
+Q3.5 After the ~talk I must deliver a *gift to her home.|讲座后我得把礼物送到她家。
+@deliver.speak 公开演讲|看有没有听众或发言内容。|这里指在听众面前发表讲话
+Q1.1 She will deliver a *speech.|她将发表演讲。
+Q1.2 I deliver a *lecture every Friday.|我每周五讲一次课。
+Q1.3 He *stood to deliver his *address.|他起身致辞。
+Q1.4 Who will deliver the opening *remarks?|谁来致开场词？
+Q1.5 They invited me to deliver a *talk.|他们邀请我作报告。
+Q2.1 The mayor will deliver a short *statement on TV.|市长将在电视上发表简短声明。
+Q2.2 It took courage to deliver the *eulogy.|致悼词需要勇气。
+Q2.3 Students must deliver a five-minute *presentation.|学生要做五分钟的口头报告。
+Q2.4 A guest will deliver the *keynote in June.|来宾将在六月发表主旨演讲。
+Q2.5 We watched her deliver a moving *tribute.|我们听她发表感人的致敬辞。
+Q3.1 The ~courier will deliver a *speech at graduation.|快递员将在毕业典礼上发言。
+Q3.2 A ~truck driver stepped up to deliver a *talk.|一名卡车司机上台作报告。
+Q3.3 After opening the ~parcel she rose to deliver a *toast.|打开包裹后她起身致祝酒词。
+Q3.4 The ~shipping expert will deliver a *lecture on trade.|航运专家将发表贸易主题演讲。
+Q3.5 Standing beside the ~van he began to deliver his campaign *speech.|他站在货车旁开始竞选演讲。

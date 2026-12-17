@@ -1,0 +1,743 @@
+{
+  "apiVersion": 2,
+  "packVersion": 2,
+  "ruleVersion": "1.0.0",
+  "packSha256": "62152e9c1c18c42b05539bac90c60633e96af2936e2c571a72c4aad99043846a",
+  "profiles": [
+    {
+      "profileId": "MIX",
+      "steps": [
+        {
+          "request": {
+            "eventId": "5e550035-8db1-4846-b171-100000000001",
+            "sequence": 1,
+            "packVersion": 2,
+            "questionId": "P-4b981a8c55eec67e",
+            "chosenSense": "interest.hobby",
+            "cueIndices": [],
+            "hintUsed": false,
+            "answeredAt": "2026-12-12T15:55:15Z",
+            "roundId": "r1-2-interest.money",
+            "ruleVersion": "1.0.0",
+            "selection": {
+              "mode": "fixed",
+              "wordLevel": "L1",
+              "wordId": "interest",
+              "targetSense": "interest.money",
+              "questionLevel": "Q3",
+              "selectedAt": "2026-12-12T15:55:00Z"
+            }
+          },
+          "expected": {
+            "ackSequence": 1,
+            "card": {
+              "roundId": "r1-2-interest.money",
+              "packVersion": 2,
+              "ruleVersion": "1.0.0",
+              "mode": "fixed",
+              "wordId": "interest",
+              "wordLevel": "L1",
+              "targetSense": "interest.money",
+              "questionLevel": "Q3",
+              "reason": "专项练习 · 初练「利息」 · 固定 Q3",
+              "role": "start",
+              "questionId": "P-4b981a8c55eec67e",
+              "hintUsed": false,
+              "repeated": false,
+              "notice": null
+            },
+            "correct": false,
+            "cueMatched": false,
+            "pass": false,
+            "firstTransfer": false,
+            "targetSense": "interest.money",
+            "nextQuestionId": "P-a5dff4ca077ae5ed",
+            "next": {
+              "roundId": "r1-2-interest.money",
+              "packVersion": 2,
+              "ruleVersion": "1.0.0",
+              "mode": "fixed",
+              "wordId": "interest",
+              "wordLevel": "L1",
+              "targetSense": "interest.money",
+              "questionLevel": "Q3",
+              "reason": "刚把「利息」选成「兴趣」，对照另一义",
+              "role": "contrast",
+              "questionId": "P-a5dff4ca077ae5ed",
+              "hintUsed": false,
+              "repeated": false,
+              "notice": null
+            },
+            "reason": "contrast",
+            "reviewAt": null,
+            "reviewQuestionId": null,
+            "stage": 0
+          }
+        },
+        {
+          "request": {
+            "eventId": "5e550035-8db1-4846-b171-100000000002",
+            "sequence": 2,
+            "packVersion": 2,
+            "questionId": "P-09228eade34dc66f",
+            "chosenSense": "assume.accept",
+            "cueIndices": [],
+            "hintUsed": false,
+            "answeredAt": "2026-12-12T15:56:15Z",
+            "roundId": "r2-2-assume.accept",
+            "ruleVersion": "1.0.0",
+            "selection": {
+              "mode": "fixed",
+              "wordLevel": "L3",
+              "wordId": "assume",
+              "targetSense": "assume.accept",
+              "questionLevel": "Q1",
+              "selectedAt": "2026-12-12T15:56:00Z"
+            }
+          },
+          "expected": {
+            "ackSequence": 2,
+            "card": {
+              "roundId": "r2-2-assume.accept",
+              "packVersion": 2,
+              "ruleVersion": "1.0.0",
+              "mode": "fixed",
+              "wordId": "assume",
+              "wordLevel": "L3",
+              "targetSense": "assume.accept",
+              "questionLevel": "Q1",
+              "reason": "专项练习 · 初练「承担」 · 固定 Q1",
+              "role": "start",
+              "questionId": "P-09228eade34dc66f",
+              "hintUsed": false,
+              "repeated": false,
+              "notice": null
+            },
+            "correct": true,
+            "cueMatched": false,
+            "pass": false,
+            "firstTransfer": false,
+            "targetSense": "assume.accept",
+            "nextQuestionId": "P-6d566402de1eada3",
+            "next": {
+              "roundId": "r2-2-assume.accept",
+              "packVersion": 2,
+              "ruleVersion": "1.0.0",
+              "mode": "fixed",
+              "wordId": "assume",
+              "wordLevel": "L3",
+              "targetSense": "assume.accept",
+              "questionLevel": "Q1",
+              "reason": "词义正确，依据不足，先看提示",
+              "role": "guided",
+              "questionId": "P-6d566402de1eada3",
+              "hintUsed": true,
+              "repeated": false,
+              "notice": null
+            },
+            "reason": "guided",
+            "reviewAt": null,
+            "reviewQuestionId": null,
+            "stage": 0
+          }
+        },
+        {
+          "request": {
+            "eventId": "5e550035-8db1-4846-b171-100000000003",
+            "sequence": 3,
+            "packVersion": 2,
+            "questionId": "P-a5dff4ca077ae5ed",
+            "chosenSense": "interest.hobby",
+            "cueIndices": [
+              2
+            ],
+            "hintUsed": false,
+            "answeredAt": "2026-12-12T15:57:15Z",
+            "roundId": "r1-2-interest.money",
+            "ruleVersion": "1.0.0",
+            "selection": {
+              "mode": "smart",
+              "wordId": "interest",
+              "selectedAt": "2026-12-12T15:57:00Z"
+            }
+          },
+          "expected": {
+            "ackSequence": 3,
+            "card": {
+              "roundId": "r1-2-interest.money",
+              "packVersion": 2,
+              "ruleVersion": "1.0.0",
+              "mode": "fixed",
+              "wordId": "interest",
+              "wordLevel": "L1",
+              "targetSense": "interest.money",
+              "questionLevel": "Q3",
+              "reason": "刚把「利息」选成「兴趣」，对照另一义",
+              "role": "contrast",
+              "questionId": "P-a5dff4ca077ae5ed",
+              "hintUsed": false,
+              "repeated": false,
+              "notice": null
+            },
+            "correct": true,
+            "cueMatched": true,
+            "pass": true,
+            "firstTransfer": false,
+            "targetSense": "interest.money",
+            "nextQuestionId": "P-0bbaa8373cf2a569",
+            "next": {
+              "roundId": "r1-2-interest.money",
+              "packVersion": 2,
+              "ruleVersion": "1.0.0",
+              "mode": "fixed",
+              "wordId": "interest",
+              "wordLevel": "L1",
+              "targetSense": "interest.money",
+              "questionLevel": "Q3",
+              "reason": "回到「利息」，换句独立判断",
+              "role": "transfer",
+              "questionId": "P-0bbaa8373cf2a569",
+              "hintUsed": false,
+              "repeated": false,
+              "notice": null
+            },
+            "reason": "transfer",
+            "reviewAt": null,
+            "reviewQuestionId": null,
+            "stage": 0
+          }
+        },
+        {
+          "request": {
+            "eventId": "5e550035-8db1-4846-b171-100000000004",
+            "sequence": 4,
+            "packVersion": 2,
+            "questionId": "P-6d566402de1eada3",
+            "chosenSense": "assume.accept",
+            "cueIndices": [
+              4
+            ],
+            "hintUsed": true,
+            "answeredAt": "2026-12-12T15:58:15Z",
+            "roundId": "r2-2-assume.accept",
+            "ruleVersion": "1.0.0",
+            "selection": {
+              "mode": "smart",
+              "wordId": "assume",
+              "selectedAt": "2026-12-12T15:58:00Z"
+            }
+          },
+          "expected": {
+            "ackSequence": 4,
+            "card": {
+              "roundId": "r2-2-assume.accept",
+              "packVersion": 2,
+              "ruleVersion": "1.0.0",
+              "mode": "fixed",
+              "wordId": "assume",
+              "wordLevel": "L3",
+              "targetSense": "assume.accept",
+              "questionLevel": "Q1",
+              "reason": "词义正确，依据不足，先看提示",
+              "role": "guided",
+              "questionId": "P-6d566402de1eada3",
+              "hintUsed": true,
+              "repeated": false,
+              "notice": null
+            },
+            "correct": true,
+            "cueMatched": true,
+            "pass": false,
+            "firstTransfer": false,
+            "targetSense": "assume.accept",
+            "nextQuestionId": "P-338fa1f8c362c637",
+            "next": {
+              "roundId": "r2-2-assume.accept",
+              "packVersion": 2,
+              "ruleVersion": "1.0.0",
+              "mode": "fixed",
+              "wordId": "assume",
+              "wordLevel": "L3",
+              "targetSense": "assume.accept",
+              "questionLevel": "Q1",
+              "reason": "回到「承担」，换句独立判断",
+              "role": "transfer",
+              "questionId": "P-338fa1f8c362c637",
+              "hintUsed": false,
+              "repeated": false,
+              "notice": null
+            },
+            "reason": "transfer",
+            "reviewAt": null,
+            "reviewQuestionId": null,
+            "stage": 0
+          }
+        },
+        {
+          "request": {
+            "eventId": "5e550035-8db1-4846-b171-100000000005",
+            "sequence": 5,
+            "packVersion": 2,
+            "questionId": "P-0bbaa8373cf2a569",
+            "chosenSense": "interest.money",
+            "cueIndices": [
+              8
+            ],
+            "hintUsed": false,
+            "answeredAt": "2026-12-12T15:59:15Z",
+            "roundId": "r1-2-interest.money",
+            "ruleVersion": "1.0.0",
+            "selection": {
+              "mode": "smart",
+              "wordId": "interest",
+              "selectedAt": "2026-12-12T15:59:00Z"
+            }
+          },
+          "expected": {
+            "ackSequence": 5,
+            "card": {
+              "roundId": "r1-2-interest.money",
+              "packVersion": 2,
+              "ruleVersion": "1.0.0",
+              "mode": "fixed",
+              "wordId": "interest",
+              "wordLevel": "L1",
+              "targetSense": "interest.money",
+              "questionLevel": "Q3",
+              "reason": "回到「利息」，换句独立判断",
+              "role": "transfer",
+              "questionId": "P-0bbaa8373cf2a569",
+              "hintUsed": false,
+              "repeated": false,
+              "notice": null
+            },
+            "correct": true,
+            "cueMatched": true,
+            "pass": true,
+            "firstTransfer": true,
+            "targetSense": "interest.money",
+            "nextQuestionId": null,
+            "next": null,
+            "reason": "tomorrow",
+            "reviewAt": "2026-12-13T01:00:00Z",
+            "reviewQuestionId": "P-c01bf3e65470629a",
+            "stage": 1
+          }
+        },
+        {
+          "request": {
+            "eventId": "5e550035-8db1-4846-b171-100000000006",
+            "sequence": 6,
+            "packVersion": 2,
+            "questionId": "P-338fa1f8c362c637",
+            "chosenSense": "assume.accept",
+            "cueIndices": [
+              4
+            ],
+            "hintUsed": false,
+            "answeredAt": "2026-12-12T16:00:15Z",
+            "roundId": "r2-2-assume.accept",
+            "ruleVersion": "1.0.0",
+            "selection": {
+              "mode": "smart",
+              "wordId": "assume",
+              "selectedAt": "2026-12-12T16:00:00Z"
+            }
+          },
+          "expected": {
+            "ackSequence": 6,
+            "card": {
+              "roundId": "r2-2-assume.accept",
+              "packVersion": 2,
+              "ruleVersion": "1.0.0",
+              "mode": "fixed",
+              "wordId": "assume",
+              "wordLevel": "L3",
+              "targetSense": "assume.accept",
+              "questionLevel": "Q1",
+              "reason": "回到「承担」，换句独立判断",
+              "role": "transfer",
+              "questionId": "P-338fa1f8c362c637",
+              "hintUsed": false,
+              "repeated": false,
+              "notice": null
+            },
+            "correct": true,
+            "cueMatched": true,
+            "pass": true,
+            "firstTransfer": true,
+            "targetSense": "assume.accept",
+            "nextQuestionId": null,
+            "next": null,
+            "reason": "tomorrow",
+            "reviewAt": "2026-12-14T01:00:00Z",
+            "reviewQuestionId": "P-12c96a5c45e78bf9",
+            "stage": 1
+          }
+        }
+      ],
+      "reviews": [
+        {
+          "wordId": "interest",
+          "wordLevel": "L1",
+          "targetSense": "interest.money",
+          "stage": 1,
+          "reviewAt": "2026-12-13T01:00:00Z",
+          "nextQuestionId": "P-c01bf3e65470629a",
+          "questionLevel": "Q3",
+          "repeated": false,
+          "reason": "上次独立通过「利息」 · 沿用最近的独立题档",
+          "notice": null,
+          "packVersion": 2
+        },
+        {
+          "wordId": "assume",
+          "wordLevel": "L3",
+          "targetSense": "assume.accept",
+          "stage": 1,
+          "reviewAt": "2026-12-14T01:00:00Z",
+          "nextQuestionId": "P-12c96a5c45e78bf9",
+          "questionLevel": "Q1",
+          "repeated": false,
+          "reason": "上次独立通过「承担」 · 沿用最近的独立题档",
+          "notice": null,
+          "packVersion": 2
+        }
+      ]
+    },
+    {
+      "profileId": "SPACED",
+      "steps": [
+        {
+          "request": {
+            "eventId": "5e550035-8db1-4846-b171-200000000001",
+            "sequence": 1,
+            "packVersion": 2,
+            "questionId": "P-38c2d45c3d0f4973",
+            "chosenSense": "issue.topic",
+            "cueIndices": [
+              0
+            ],
+            "hintUsed": false,
+            "answeredAt": "2026-12-10T12:00:15Z",
+            "roundId": "r1-2-issue.topic",
+            "ruleVersion": "1.0.0",
+            "selection": {
+              "mode": "smart",
+              "targetSense": "issue.topic",
+              "selectedAt": "2026-12-10T12:00:00Z"
+            }
+          },
+          "expected": {
+            "ackSequence": 1,
+            "card": {
+              "roundId": "r1-2-issue.topic",
+              "packVersion": 2,
+              "ruleVersion": "1.0.0",
+              "mode": "smart",
+              "wordId": "issue",
+              "wordLevel": "L2",
+              "targetSense": "issue.topic",
+              "questionLevel": "Q1",
+              "reason": "智能推荐 · 初练「议题」 · 独立记录不足两次，从基础题开始",
+              "role": "start",
+              "questionId": "P-38c2d45c3d0f4973",
+              "hintUsed": false,
+              "repeated": false,
+              "notice": null
+            },
+            "correct": true,
+            "cueMatched": true,
+            "pass": true,
+            "firstTransfer": false,
+            "targetSense": "issue.topic",
+            "nextQuestionId": "P-05f43965bf3fff77",
+            "next": {
+              "roundId": "r1-2-issue.topic",
+              "packVersion": 2,
+              "ruleVersion": "1.0.0",
+              "mode": "smart",
+              "wordId": "issue",
+              "wordLevel": "L2",
+              "targetSense": "issue.topic",
+              "questionLevel": "Q1",
+              "reason": "已找到依据，换句独立判断",
+              "role": "transfer",
+              "questionId": "P-05f43965bf3fff77",
+              "hintUsed": false,
+              "repeated": false,
+              "notice": null
+            },
+            "reason": "transfer",
+            "reviewAt": null,
+            "reviewQuestionId": null,
+            "stage": 0
+          }
+        },
+        {
+          "request": {
+            "eventId": "5e550035-8db1-4846-b171-200000000002",
+            "sequence": 2,
+            "packVersion": 2,
+            "questionId": "P-05f43965bf3fff77",
+            "chosenSense": "issue.topic",
+            "cueIndices": [
+              4
+            ],
+            "hintUsed": false,
+            "answeredAt": "2026-12-10T12:01:15Z",
+            "roundId": "r1-2-issue.topic",
+            "ruleVersion": "1.0.0",
+            "selection": {
+              "mode": "smart",
+              "selectedAt": "2026-12-10T12:01:00Z"
+            }
+          },
+          "expected": {
+            "ackSequence": 2,
+            "card": {
+              "roundId": "r1-2-issue.topic",
+              "packVersion": 2,
+              "ruleVersion": "1.0.0",
+              "mode": "smart",
+              "wordId": "issue",
+              "wordLevel": "L2",
+              "targetSense": "issue.topic",
+              "questionLevel": "Q1",
+              "reason": "已找到依据，换句独立判断",
+              "role": "transfer",
+              "questionId": "P-05f43965bf3fff77",
+              "hintUsed": false,
+              "repeated": false,
+              "notice": null
+            },
+            "correct": true,
+            "cueMatched": true,
+            "pass": true,
+            "firstTransfer": true,
+            "targetSense": "issue.topic",
+            "nextQuestionId": null,
+            "next": null,
+            "reason": "tomorrow",
+            "reviewAt": "2026-12-11T01:00:00Z",
+            "reviewQuestionId": "P-fe601bdec028c662",
+            "stage": 1
+          }
+        },
+        {
+          "request": {
+            "eventId": "5e550035-8db1-4846-b171-200000000003",
+            "sequence": 3,
+            "packVersion": 2,
+            "questionId": "P-fe601bdec028c662",
+            "chosenSense": "issue.topic",
+            "cueIndices": [
+              5
+            ],
+            "hintUsed": false,
+            "answeredAt": "2026-12-11T01:00:15Z",
+            "roundId": "r3-2-issue.topic",
+            "ruleVersion": "1.0.0",
+            "selection": {
+              "mode": "smart",
+              "selectedAt": "2026-12-11T01:00:00Z"
+            }
+          },
+          "expected": {
+            "ackSequence": 3,
+            "card": {
+              "roundId": "r3-2-issue.topic",
+              "packVersion": 2,
+              "ruleVersion": "1.0.0",
+              "mode": "smart",
+              "wordId": "issue",
+              "wordLevel": "L2",
+              "targetSense": "issue.topic",
+              "questionLevel": "Q2",
+              "reason": "到期复习 · 上次独立通过「议题」 · 同档连续两次独立通过，升一档",
+              "role": "retry",
+              "questionId": "P-fe601bdec028c662",
+              "hintUsed": false,
+              "repeated": false,
+              "notice": null
+            },
+            "correct": true,
+            "cueMatched": true,
+            "pass": true,
+            "firstTransfer": false,
+            "targetSense": "issue.topic",
+            "nextQuestionId": null,
+            "next": null,
+            "reason": "review_3d",
+            "reviewAt": "2026-12-14T01:00:00Z",
+            "reviewQuestionId": "P-fa321afc46824471",
+            "stage": 2
+          }
+        },
+        {
+          "request": {
+            "eventId": "5e550035-8db1-4846-b171-200000000004",
+            "sequence": 4,
+            "packVersion": 2,
+            "questionId": "P-fa321afc46824471",
+            "chosenSense": "issue.topic",
+            "cueIndices": [
+              4
+            ],
+            "hintUsed": false,
+            "answeredAt": "2026-12-14T01:00:15Z",
+            "roundId": "r4-2-issue.topic",
+            "ruleVersion": "1.0.0",
+            "selection": {
+              "mode": "smart",
+              "selectedAt": "2026-12-14T01:00:00Z"
+            }
+          },
+          "expected": {
+            "ackSequence": 4,
+            "card": {
+              "roundId": "r4-2-issue.topic",
+              "packVersion": 2,
+              "ruleVersion": "1.0.0",
+              "mode": "smart",
+              "wordId": "issue",
+              "wordLevel": "L2",
+              "targetSense": "issue.topic",
+              "questionLevel": "Q2",
+              "reason": "到期复习 · 上次独立通过「议题」 · 沿用最近的独立题档",
+              "role": "retry",
+              "questionId": "P-fa321afc46824471",
+              "hintUsed": false,
+              "repeated": false,
+              "notice": null
+            },
+            "correct": true,
+            "cueMatched": true,
+            "pass": true,
+            "firstTransfer": false,
+            "targetSense": "issue.topic",
+            "nextQuestionId": null,
+            "next": null,
+            "reason": "review_7d",
+            "reviewAt": "2026-12-21T01:00:00Z",
+            "reviewQuestionId": "P-58c8978ea2cb90a0",
+            "stage": 3
+          }
+        },
+        {
+          "request": {
+            "eventId": "5e550035-8db1-4846-b171-200000000005",
+            "sequence": 5,
+            "packVersion": 2,
+            "questionId": "P-58c8978ea2cb90a0",
+            "chosenSense": "issue.edition",
+            "cueIndices": [],
+            "hintUsed": false,
+            "answeredAt": "2026-12-21T01:00:15Z",
+            "roundId": "r5-2-issue.topic",
+            "ruleVersion": "1.0.0",
+            "selection": {
+              "mode": "smart",
+              "selectedAt": "2026-12-21T01:00:00Z"
+            }
+          },
+          "expected": {
+            "ackSequence": 5,
+            "card": {
+              "roundId": "r5-2-issue.topic",
+              "packVersion": 2,
+              "ruleVersion": "1.0.0",
+              "mode": "smart",
+              "wordId": "issue",
+              "wordLevel": "L2",
+              "targetSense": "issue.topic",
+              "questionLevel": "Q3",
+              "reason": "到期复习 · 上次独立通过「议题」 · 同档连续两次独立通过，升一档",
+              "role": "retry",
+              "questionId": "P-58c8978ea2cb90a0",
+              "hintUsed": false,
+              "repeated": false,
+              "notice": null
+            },
+            "correct": false,
+            "cueMatched": false,
+            "pass": false,
+            "firstTransfer": false,
+            "targetSense": "issue.topic",
+            "nextQuestionId": null,
+            "next": null,
+            "reason": "today",
+            "reviewAt": "2026-12-21T01:00:15Z",
+            "reviewQuestionId": "P-149c770672e67347",
+            "stage": 0
+          }
+        },
+        {
+          "request": {
+            "eventId": "5e550035-8db1-4846-b171-200000000006",
+            "sequence": 6,
+            "packVersion": 2,
+            "questionId": "P-149c770672e67347",
+            "chosenSense": "issue.topic",
+            "cueIndices": [
+              8
+            ],
+            "hintUsed": false,
+            "answeredAt": "2026-12-21T01:01:15Z",
+            "roundId": "r6-2-issue.topic",
+            "ruleVersion": "1.0.0",
+            "selection": {
+              "mode": "smart",
+              "selectedAt": "2026-12-21T01:01:00Z"
+            }
+          },
+          "expected": {
+            "ackSequence": 6,
+            "card": {
+              "roundId": "r6-2-issue.topic",
+              "packVersion": 2,
+              "ruleVersion": "1.0.0",
+              "mode": "smart",
+              "wordId": "issue",
+              "wordLevel": "L2",
+              "targetSense": "issue.topic",
+              "questionLevel": "Q3",
+              "reason": "到期复习 · 上次把「议题」选成「一期刊物」 · 沿用最近的独立题档",
+              "role": "retry",
+              "questionId": "P-149c770672e67347",
+              "hintUsed": false,
+              "repeated": false,
+              "notice": null
+            },
+            "correct": true,
+            "cueMatched": true,
+            "pass": true,
+            "firstTransfer": false,
+            "targetSense": "issue.topic",
+            "nextQuestionId": null,
+            "next": null,
+            "reason": "tomorrow",
+            "reviewAt": "2026-12-22T01:00:00Z",
+            "reviewQuestionId": "P-a2f97c4eab702d46",
+            "stage": 1
+          }
+        }
+      ],
+      "reviews": [
+        {
+          "wordId": "issue",
+          "wordLevel": "L2",
+          "targetSense": "issue.topic",
+          "stage": 1,
+          "reviewAt": "2026-12-22T01:00:00Z",
+          "nextQuestionId": "P-a2f97c4eab702d46",
+          "questionLevel": "Q3",
+          "repeated": false,
+          "reason": "上次独立通过「议题」 · 沿用最近的独立题档",
+          "notice": null,
+          "packVersion": 2
+        }
+      ]
+    }
+  ]
+}

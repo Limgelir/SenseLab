@@ -1,0 +1,465 @@
+{
+  "packVersion": 2,
+  "schemaVersion": 1,
+  "catalogVersion": 1,
+  "catalogSha256": "7da5a4af0eea07321b2befd7f9a26340fe9044b74857726345387fc26011e4ad",
+  "formatSha256": "743f11a8b61c6bc52e0eaca80ed75c09447f65db5e67ee8ea26da13a7785af5b",
+  "packSha256": "62152e9c1c18c42b05539bac90c60633e96af2936e2c571a72c4aad99043846a",
+  "legacySha256": "ae906e4c2650f9435c71b7124a1c4a3860b0a21ab0e616b44e82cf4b4eebe48b",
+  "legacyMap": {
+    "Q101": "P-0aee4ed6a0485e97",
+    "Q102": "P-dfa97c70ca715561",
+    "Q103": "P-6e67731fa96cfc35",
+    "Q104": "P-9e3234c079dcdd0d",
+    "Q105": "P-675825fe2d2287b7",
+    "Q106": "P-bb46ee3753b421d2"
+  },
+  "reviewSha256": "72ee2309646d90894178c9f7483b307c5e4f25f5b6bbf9fbcf6e4ce7f845521b",
+  "reviewMethod": "AI 同一模型先出题，再按词打乱，遮住题档、标记、译文、解析和答案复判。另复判改写句和对照样本，并独立选择依据。人工复核另记。",
+  "words": 60,
+  "senses": 120,
+  "questions": 1800,
+  "matrix": {
+    "L1": {
+      "Q1": 200,
+      "Q2": 200,
+      "Q3": 200
+    },
+    "L2": {
+      "Q1": 200,
+      "Q2": 200,
+      "Q3": 200
+    },
+    "L3": {
+      "Q1": 200,
+      "Q2": 200,
+      "Q3": 200
+    }
+  },
+  "paths": 5400,
+  "unresolvedPairs": 0,
+  "qaSeconds": 316,
+  "firstChoiceCorrect": 900,
+  "batches": [
+    {
+      "batch": "01",
+      "words": [
+        "interest",
+        "issue",
+        "assume"
+      ],
+      "target": 90,
+      "accepted": 90,
+      "pending": 0,
+      "blind": 90,
+      "edited": 12,
+      "rewritten": 0,
+      "secondPass": 2,
+      "revision": "试做时改正问号、人物翻译和线索，纳入 v1 六句。利息例句按计划归入进阶档。金融干扰句看 showed little。",
+      "draftingSeconds": 54,
+      "blindSeconds": 5,
+      "elapsedSeconds": 59,
+      "sourceSha256": "07bdfa55949f34c636de0171d9b41f8911643cb7fab5317b78a4713d76de09f6",
+      "outputSha256": "b8811900f48bad417d4aad9cc4047eb527c98be7fc3ff2d42e29fc276e18adad"
+    },
+    {
+      "batch": "02",
+      "words": [
+        "plant",
+        "charge",
+        "maintain"
+      ],
+      "target": 90,
+      "accepted": 90,
+      "pending": 0,
+      "blind": 90,
+      "edited": 11,
+      "rewritten": 1,
+      "secondPass": 3,
+      "revision": "攀缘植物线索改为修剪动作和形态。改写停车收费句，补全费用、工厂与判断依据。",
+      "draftingSeconds": 60,
+      "blindSeconds": 8,
+      "elapsedSeconds": 68,
+      "sourceSha256": "5b89811b6e6f5f88033ea63e7e7cd7bed6c2c95ee3dd0bbce58ed1fc618b94c9",
+      "outputSha256": "77e3f630d67f5bfbd8901c27e60f738f7d89ddaed2ff108f5a7ff703131e6de8"
+    },
+    {
+      "batch": "03",
+      "words": [
+        "capital",
+        "address",
+        "appreciate"
+      ],
+      "target": 90,
+      "accepted": 90,
+      "pending": 0,
+      "blind": 90,
+      "edited": 10,
+      "rewritten": 0,
+      "secondPass": 2,
+      "revision": "为创业、银行、地址和抽象威胁补充动作或对象。",
+      "draftingSeconds": 71,
+      "blindSeconds": 8,
+      "elapsedSeconds": 79,
+      "sourceSha256": "bac35457dfa21c0f98ef9f8de3ac26dd56faccd8e53edd92f911f750441c6447",
+      "outputSha256": "0d22d1ded5b721cacd60b84fa5a1905f309394ce225365c068d766c0e94d4b2c"
+    },
+    {
+      "batch": "04",
+      "words": [
+        "paper",
+        "conduct",
+        "acknowledge"
+      ],
+      "target": 90,
+      "accepted": 90,
+      "pending": 0,
+      "blind": 90,
+      "edited": 9,
+      "rewritten": 0,
+      "secondPass": 2,
+      "revision": "补上材料、研究与通信回执的动词，区分讨论论文与纸张。",
+      "draftingSeconds": 57,
+      "blindSeconds": 6,
+      "elapsedSeconds": 63,
+      "sourceSha256": "053712deba904e3ca57337731181bdfc01bbbe85d3317e9845d1de615e099c73",
+      "outputSha256": "f7a03b43e2fcf5d5584dc40de42d112d3bfa284c567e69d85aec4becf2e979c5"
+    },
+    {
+      "batch": "05",
+      "words": [
+        "bank",
+        "account",
+        "observe"
+      ],
+      "target": 90,
+      "accepted": 90,
+      "pending": 0,
+      "blind": 90,
+      "edited": 13,
+      "rewritten": 2,
+      "secondPass": 4,
+      "revision": "消除银行附近与岸边的歧义，改写溪流例句，强化叙述和存款线索。",
+      "draftingSeconds": 57,
+      "blindSeconds": 7,
+      "elapsedSeconds": 64,
+      "sourceSha256": "115ff4de692c646f324b0c153860a18bedbd0582eab2fd56092e015c1569959f",
+      "outputSha256": "e82697c763365d5a930fbe78cada66c2ecf314c71a2118a4e330a99cd0bf83ea"
+    },
+    {
+      "batch": "06",
+      "words": [
+        "course",
+        "approach",
+        "undertake"
+      ],
+      "target": 90,
+      "accepted": 90,
+      "pending": 0,
+      "blind": 90,
+      "edited": 9,
+      "rewritten": 0,
+      "secondPass": 2,
+      "revision": "补充典型名词搭配和不定式，区分进程、活动与承诺。",
+      "draftingSeconds": 61,
+      "blindSeconds": 7,
+      "elapsedSeconds": 68,
+      "sourceSha256": "a2fe13c25052d9d7a4933cebc438903f9cc1f697e2d1da3d788f188cc74c7f47",
+      "outputSha256": "b92316085cefe7eb49ea69a16ad96adbb1e1e44537fdcd5cd558f64b088a266e"
+    },
+    {
+      "batch": "07",
+      "words": [
+        "field",
+        "present",
+        "yield"
+      ],
+      "target": 90,
+      "accepted": 90,
+      "pending": 0,
+      "blind": 90,
+      "edited": 4,
+      "rewritten": 1,
+      "secondPass": 3,
+      "revision": "移除完整包含另一句的 yield 干扰题，补上赠送动作和职业线索。",
+      "draftingSeconds": 59,
+      "blindSeconds": 5,
+      "elapsedSeconds": 64,
+      "sourceSha256": "f0ee511bf19b4d3e742b0798937f7919a81579cb60034a973421d529ec3ff13f",
+      "outputSha256": "a9229beb18824a1af66d666bac694978550f11e94e0420c835b449d69ea45e26"
+    },
+    {
+      "batch": "08",
+      "words": [
+        "match",
+        "subject",
+        "constitute"
+      ],
+      "target": 90,
+      "accepted": 90,
+      "pending": 0,
+      "blind": 90,
+      "edited": 11,
+      "rewritten": 2,
+      "secondPass": 4,
+      "revision": "消除比赛失利的比喻读法，重写量身高的句子，补全学科和赛事依据。",
+      "draftingSeconds": 68,
+      "blindSeconds": 8,
+      "elapsedSeconds": 76,
+      "sourceSha256": "2ac15f597866f55c49f5bb78f5815f9fc622ef874888fe521793f5ca14785633",
+      "outputSha256": "1e80c5f4a1b4264a11776ba4711b39d872e4eb63db6e06e941a1b3c98a16e3d1"
+    },
+    {
+      "batch": "09",
+      "words": [
+        "point",
+        "object",
+        "establish"
+      ],
+      "target": 90,
+      "accepted": 90,
+      "pending": 0,
+      "blind": 90,
+      "edited": 9,
+      "rewritten": 2,
+      "secondPass": 4,
+      "revision": "两句孤立的 object 补出反对的对象，强化核实和说明观点的搭配。",
+      "draftingSeconds": 58,
+      "blindSeconds": 7,
+      "elapsedSeconds": 65,
+      "sourceSha256": "e9d53ee0e18aea93156ecd13290a5b18b9a1c3c9adadc255a8f45cd2aadde7d7",
+      "outputSha256": "749e29fa05dec131482d1ceae2bab82b310d78548d61509ac0fa27399e3065ad"
+    },
+    {
+      "batch": "10",
+      "words": [
+        "cover",
+        "concern",
+        "reflect"
+      ],
+      "target": 90,
+      "accepted": 90,
+      "pending": 0,
+      "blind": 90,
+      "edited": 10,
+      "rewritten": 0,
+      "secondPass": 2,
+      "revision": "试审后把 concern 后可能表示使人焦虑的宾语换成具体事项等，整批再次判义。补充遮盖、忧虑、反映等依据。",
+      "draftingSeconds": 82,
+      "blindSeconds": 7,
+      "elapsedSeconds": 89,
+      "sourceSha256": "c4679122e619472319f63d8e778425c85d8fe5675b6eaf70e88bbd1ad1769c89",
+      "outputSha256": "4bcc7e710bf9b7f43e7e9a87a0b1c349d76da25f211c50dd01ee9b03ef11ce8d"
+    },
+    {
+      "batch": "11",
+      "words": [
+        "break",
+        "figure",
+        "demonstrate"
+      ],
+      "target": 90,
+      "accepted": 90,
+      "pending": 0,
+      "blind": 90,
+      "edited": 14,
+      "rewritten": 2,
+      "secondPass": 4,
+      "revision": "改写休息干扰句和公开示威句，补全计时及数字线索。",
+      "draftingSeconds": 71,
+      "blindSeconds": 7,
+      "elapsedSeconds": 78,
+      "sourceSha256": "2c03fc26fb608946c4b9b63545b74563a8639b116be5cbcbb7d9113c0e44cca3",
+      "outputSha256": "66db4a34183a19a0e053c1890a2452a7fc27dd60785b124a59f540a302a370bc"
+    },
+    {
+      "batch": "12",
+      "words": [
+        "draw",
+        "current",
+        "interpret"
+      ],
+      "target": 90,
+      "accepted": 90,
+      "pending": 0,
+      "blind": 90,
+      "edited": 13,
+      "rewritten": 3,
+      "secondPass": 33,
+      "revision": "改写现场口译句。跨批比对发现住址与合同各一对仅差一个单词，改写后重新复核 current 全组。",
+      "draftingSeconds": 62,
+      "blindSeconds": 6,
+      "elapsedSeconds": 68,
+      "sourceSha256": "e976fbe5c72ea60bd2fa67816f572d0e3ee880fdfe84b4a2b0d92f35d9b2b533",
+      "outputSha256": "9477c77f516213951601cb44d7c83b97af6c31c06717a8bfc132faec9faf2aa5"
+    },
+    {
+      "batch": "13",
+      "words": [
+        "hold",
+        "balance",
+        "exercise"
+      ],
+      "target": 90,
+      "accepted": 90,
+      "pending": 0,
+      "blind": 90,
+      "edited": 13,
+      "rewritten": 3,
+      "secondPass": 5,
+      "revision": "改写会议场地、账户、游泳例句，增补金额和身体活动的直接依据。",
+      "draftingSeconds": 65,
+      "blindSeconds": 6,
+      "elapsedSeconds": 71,
+      "sourceSha256": "133e828a87ffa83b764266abec3291af116b87b4a832fa821f717540805f5a06",
+      "outputSha256": "cc7c9b26689c266ccffee081c1bd5f51a568a4db84a199b78460203f5e0e49d5"
+    },
+    {
+      "batch": "14",
+      "words": [
+        "right",
+        "range",
+        "sustain"
+      ],
+      "target": 90,
+      "accepted": 90,
+      "pending": 0,
+      "blind": 90,
+      "edited": 9,
+      "rewritten": 3,
+      "secondPass": 5,
+      "revision": "去掉路线的方位歧义和重复的眼睛用例，重写持续生产语境。",
+      "draftingSeconds": 62,
+      "blindSeconds": 5,
+      "elapsedSeconds": 67,
+      "sourceSha256": "4dd6f872299fb5c39e9b1979afd6d7fee4445ba000c227993100c76e25952f2a",
+      "outputSha256": "a39055f1a529db1606c398901044339bf73fbd956e1e40145ff6699697cd9ddb"
+    },
+    {
+      "batch": "15",
+      "words": [
+        "change",
+        "position",
+        "secure"
+      ],
+      "target": 90,
+      "accepted": 90,
+      "pending": 0,
+      "blind": 90,
+      "edited": 17,
+      "rewritten": 4,
+      "secondPass": 5,
+      "revision": "找零改用明确交易。二审补上 cents。另改安全场景，补充位置与金额依据。",
+      "draftingSeconds": 64,
+      "blindSeconds": 6,
+      "elapsedSeconds": 70,
+      "sourceSha256": "4548a6865e114810a4e3c2d92b85423673bbc0671f628367ad0c25eac2ede317",
+      "outputSha256": "eedb94665ef0c9dfe2340cbfb66fd42ef9a6508fbc75fdcc68e380e22db391d5"
+    },
+    {
+      "batch": "16",
+      "words": [
+        "watch",
+        "state",
+        "engage"
+      ],
+      "target": 90,
+      "accepted": 90,
+      "pending": 0,
+      "blind": 90,
+      "edited": 10,
+      "rewritten": 0,
+      "secondPass": 2,
+      "revision": "为手表、精神状态、演讲内容和雇用对象补充提示词。",
+      "draftingSeconds": 61,
+      "blindSeconds": 6,
+      "elapsedSeconds": 67,
+      "sourceSha256": "f3b31a1d9f85dadbf27736229f5ee13de97c84524efd465773bfc7931322eb47",
+      "outputSha256": "03f14d2e0bcf41d1de3bd67ce802149089be3e88abfa38244fd74ca1b680a53d"
+    },
+    {
+      "batch": "17",
+      "words": [
+        "board",
+        "term",
+        "acquire"
+      ],
+      "target": 90,
+      "accepted": 90,
+      "pending": 0,
+      "blind": 90,
+      "edited": 12,
+      "rewritten": 2,
+      "secondPass": 4,
+      "revision": "调整木板与企业交易的表达，补全任职、教学与并购线索。",
+      "draftingSeconds": 64,
+      "blindSeconds": 7,
+      "elapsedSeconds": 71,
+      "sourceSha256": "e4d547a0238b530696bf8b2f86e88ffb79083963ecd728770c2c63bceab5ad71",
+      "outputSha256": "75232307d03388dcc8b0367e396f3f7cc48c795b481eca5d597fe88ff79e4f94"
+    },
+    {
+      "batch": "18",
+      "words": [
+        "train",
+        "claim",
+        "deliver"
+      ],
+      "target": 90,
+      "accepted": 90,
+      "pending": 0,
+      "blind": 90,
+      "edited": 12,
+      "rewritten": 0,
+      "secondPass": 2,
+      "revision": "强化火车出行、说法内容和演讲动作的线索。",
+      "draftingSeconds": 64,
+      "blindSeconds": 6,
+      "elapsedSeconds": 70,
+      "sourceSha256": "83fd6af3d57cab0d8f7f192abb6fb3fa79dfd59b2dfffc43d4338db68931793e",
+      "outputSha256": "7ae2a23ba8952a1b825ea6a52952bb14d3ee9a36b33d8ffdabd57bd4592604ab"
+    },
+    {
+      "batch": "19",
+      "words": [
+        "book",
+        "measure",
+        "impose"
+      ],
+      "target": 90,
+      "accepted": 90,
+      "pending": 0,
+      "blind": 90,
+      "edited": 10,
+      "rewritten": 0,
+      "secondPass": 2,
+      "revision": "增补读书、安排、行动目的和求人帮忙的句法依据。",
+      "draftingSeconds": 65,
+      "blindSeconds": 6,
+      "elapsedSeconds": 71,
+      "sourceSha256": "a576aefd7179e234deb1b5c11ac03d3d59d8bdd35f4a96bcbec3afe8b5901e16",
+      "outputSha256": "1d66e1ce94aadc0967b8f0c5ed106c07f3bba99ed65a5afd1d52e142182576fe"
+    },
+    {
+      "batch": "20",
+      "words": [
+        "record",
+        "reference",
+        "contract"
+      ],
+      "target": 90,
+      "accepted": 90,
+      "pending": 0,
+      "blind": 90,
+      "edited": 24,
+      "rewritten": 0,
+      "secondPass": 2,
+      "revision": "给提及、文献、纪录和合同增加搭配词，减少单凭话题判断。",
+      "draftingSeconds": 68,
+      "blindSeconds": 9,
+      "elapsedSeconds": 77,
+      "sourceSha256": "a6bfb0f55b1c65dc956ea56d8af676858a36b2a208a75cd1103206101474a1b4",
+      "outputSha256": "edde2047577c93a2da930bc50ff0490f6404f627bb1821d71f92a105f44a745a"
+    }
+  ]
+}

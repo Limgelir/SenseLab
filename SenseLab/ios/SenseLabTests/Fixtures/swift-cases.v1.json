@@ -1,0 +1,5188 @@
+{
+  "version": 1,
+  "modelVersion": "1.0.0",
+  "freezeSha256": "502632426f9029000c14c5b8718deb8ce17f0ce80824ca7f5e3b18492cd66ae9",
+  "sourceSha256": "a82facc67b3c73078978984e7b910db6a6b6fc904bcbc93012b9a79692ec53e7",
+  "tolerance": 0.000001,
+  "rows": [
+    {
+      "id": "D001",
+      "kind": "sense",
+      "input": {
+        "sentence": "The violin workshop sparked her interest in music.",
+        "word": "interest"
+      },
+      "gold": "interest.hobby",
+      "expected": {
+        "status": "answer",
+        "reason": null,
+        "sense": "interest.hobby",
+        "cues": [
+          {
+            "word": "in",
+            "index": 6,
+            "delta": 5.0332943571
+          },
+          {
+            "word": "her",
+            "index": 4,
+            "delta": 2.430604671656
+          }
+        ],
+        "scores": [
+          -39.22129670847,
+          -49.299909454195
+        ],
+        "gap": 10.078612745725,
+        "floor": 0.4
+      }
+    },
+    {
+      "id": "D002",
+      "kind": "sense",
+      "input": {
+        "sentence": "The bank paid interest on my savings account.",
+        "word": "interest"
+      },
+      "gold": "interest.money",
+      "expected": {
+        "status": "answer",
+        "reason": null,
+        "sense": "interest.money",
+        "cues": [
+          {
+            "word": "on",
+            "index": 4,
+            "delta": -2.53920862792
+          },
+          {
+            "word": "bank",
+            "index": 1,
+            "delta": -1.84606144736
+          }
+        ],
+        "scores": [
+          -55.095817503241,
+          -48.105153304974
+        ],
+        "gap": -6.990664198267,
+        "floor": 0.4
+      }
+    },
+    {
+      "id": "D003",
+      "kind": "fragment",
+      "input": {
+        "sentence": "interest.",
+        "word": "interest"
+      },
+      "gold": null,
+      "expected": {
+        "status": "abstain",
+        "reason": "no-context",
+        "sense": null,
+        "cues": [],
+        "scores": null,
+        "gap": null
+      }
+    },
+    {
+      "id": "D004",
+      "kind": "sense",
+      "input": {
+        "sentence": "We discussed the serious issue of campus parking.",
+        "word": "issue"
+      },
+      "gold": "issue.topic",
+      "expected": {
+        "status": "answer",
+        "reason": null,
+        "sense": "issue.topic",
+        "cues": [
+          {
+            "word": "of",
+            "index": 5,
+            "delta": 2.140588701738
+          },
+          {
+            "word": "serious",
+            "index": 3,
+            "delta": 1.447441521178
+          }
+        ],
+        "scores": [
+          -47.656813263629,
+          -51.938978035957
+        ],
+        "gap": 4.282164772328,
+        "floor": 0.4
+      }
+    },
+    {
+      "id": "D005",
+      "kind": "sense",
+      "input": {
+        "sentence": "The latest issue contains a cover story about marine life.",
+        "word": "issue"
+      },
+      "gold": "issue.edition",
+      "expected": {
+        "status": "answer",
+        "reason": null,
+        "sense": "issue.edition",
+        "cues": [
+          {
+            "word": "contains",
+            "index": 3,
+            "delta": -1.325147201062
+          },
+          {
+            "word": "a",
+            "index": 4,
+            "delta": -1.325147201062
+          }
+        ],
+        "scores": [
+          -43.789526152043,
+          -41.109645538742
+        ],
+        "gap": -2.679880613301,
+        "floor": 0.4
+      }
+    },
+    {
+      "id": "D006",
+      "kind": "fragment",
+      "input": {
+        "sentence": "issue.",
+        "word": "issue"
+      },
+      "gold": null,
+      "expected": {
+        "status": "abstain",
+        "reason": "no-context",
+        "sense": null,
+        "cues": [],
+        "scores": null,
+        "gap": null
+      }
+    },
+    {
+      "id": "D007",
+      "kind": "sense",
+      "input": {
+        "sentence": "Do you assume that every visitor knows the rules?",
+        "word": "assume"
+      },
+      "gold": "assume.suppose",
+      "expected": {
+        "status": "answer",
+        "reason": null,
+        "sense": "assume.suppose",
+        "cues": [
+          {
+            "word": "that",
+            "index": 3,
+            "delta": 3.410084506292
+          },
+          {
+            "word": "Do",
+            "index": 0,
+            "delta": 1.577503042544
+          }
+        ],
+        "scores": [
+          -26.023194704525,
+          -30.595560970308
+        ],
+        "gap": 4.572366265783,
+        "floor": 1
+      }
+    },
+    {
+      "id": "D008",
+      "kind": "sense",
+      "input": {
+        "sentence": "Our captain will assume responsibility for arranging transport.",
+        "word": "assume"
+      },
+      "gold": "assume.accept",
+      "expected": {
+        "status": "answer",
+        "reason": null,
+        "sense": "assume.accept",
+        "cues": [
+          {
+            "word": "for",
+            "index": 5,
+            "delta": -2.601999328018
+          },
+          {
+            "word": "will",
+            "index": 2,
+            "delta": -2.447848648191
+          }
+        ],
+        "scores": [
+          -41.114218191298,
+          -33.460811479329
+        ],
+        "gap": -7.653406711969,
+        "floor": 0.4
+      }
+    },
+    {
+      "id": "D009",
+      "kind": "fragment",
+      "input": {
+        "sentence": "assume.",
+        "word": "assume"
+      },
+      "gold": null,
+      "expected": {
+        "status": "abstain",
+        "reason": "no-context",
+        "sense": null,
+        "cues": [],
+        "scores": null,
+        "gap": null
+      }
+    },
+    {
+      "id": "D010",
+      "kind": "sense",
+      "input": {
+        "sentence": "Each leaf on the small plant needs sunlight.",
+        "word": "plant"
+      },
+      "gold": "plant.living",
+      "expected": {
+        "status": "answer",
+        "reason": null,
+        "sense": "plant.living",
+        "cues": [
+          {
+            "word": "Each",
+            "index": 0,
+            "delta": 1.3480731483
+          },
+          {
+            "word": "small",
+            "index": 4,
+            "delta": 1.30985193548
+          }
+        ],
+        "scores": [
+          -37.545033626502,
+          -39.232628961763
+        ],
+        "gap": 1.687595335261,
+        "floor": 0.4
+      }
+    },
+    {
+      "id": "D011",
+      "kind": "sense",
+      "input": {
+        "sentence": "A thousand workers assemble engines at the car plant.",
+        "word": "plant"
+      },
+      "gold": "plant.factory",
+      "expected": {
+        "status": "answer",
+        "reason": null,
+        "sense": "plant.factory",
+        "cues": [
+          {
+            "word": "the",
+            "index": 6,
+            "delta": -1.587034503439
+          },
+          {
+            "word": "at",
+            "index": 5,
+            "delta": -1.42451557394
+          }
+        ],
+        "scores": [
+          -31.984351995486,
+          -28.021890255445
+        ],
+        "gap": -3.962461740041,
+        "floor": 0.4
+      }
+    },
+    {
+      "id": "D012",
+      "kind": "fragment",
+      "input": {
+        "sentence": "plant.",
+        "word": "plant"
+      },
+      "gold": null,
+      "expected": {
+        "status": "abstain",
+        "reason": "no-context",
+        "sense": null,
+        "cues": [],
+        "scores": null,
+        "gap": null
+      }
+    },
+    {
+      "id": "D013",
+      "kind": "sense",
+      "input": {
+        "sentence": "What do hotels charge for an extra blanket?",
+        "word": "charge"
+      },
+      "gold": "charge.fee",
+      "expected": {
+        "status": "answer",
+        "reason": null,
+        "sense": "charge.fee",
+        "cues": [
+          {
+            "word": "for",
+            "index": 4,
+            "delta": 4.743735799214
+          },
+          {
+            "word": "hotels",
+            "index": 2,
+            "delta": 1.816996397147
+          }
+        ],
+        "scores": [
+          -42.976058672883,
+          -52.35985344732
+        ],
+        "gap": 9.383794774437,
+        "floor": 0.4
+      }
+    },
+    {
+      "id": "D014",
+      "kind": "sense",
+      "input": {
+        "sentence": "Plug in the cable to charge your laptop battery.",
+        "word": "charge"
+      },
+      "gold": "charge.battery",
+      "expected": {
+        "status": "answer",
+        "reason": null,
+        "sense": "charge.battery",
+        "cues": [
+          {
+            "word": "to",
+            "index": 4,
+            "delta": -4.77055361768
+          },
+          {
+            "word": "cable",
+            "index": 3,
+            "delta": -2.171987649418
+          }
+        ],
+        "scores": [
+          -56.065568225418,
+          -45.351285911379
+        ],
+        "gap": -10.714282314039,
+        "floor": 0.4
+      }
+    },
+    {
+      "id": "D015",
+      "kind": "fragment",
+      "input": {
+        "sentence": "charge.",
+        "word": "charge"
+      },
+      "gold": null,
+      "expected": {
+        "status": "abstain",
+        "reason": "no-context",
+        "sense": null,
+        "cues": [],
+        "scores": null,
+        "gap": null
+      }
+    },
+    {
+      "id": "D016",
+      "kind": "sense",
+      "input": {
+        "sentence": "Regular practice helps musicians maintain a steady rhythm.",
+        "word": "maintain"
+      },
+      "gold": "maintain.keep",
+      "expected": {
+        "status": "answer",
+        "reason": null,
+        "sense": "maintain.keep",
+        "cues": [
+          {
+            "word": "a",
+            "index": 5,
+            "delta": 3.005623318493
+          },
+          {
+            "word": "helps",
+            "index": 2,
+            "delta": 0.673697620944
+          }
+        ],
+        "scores": [
+          -21.307369276307,
+          -25.660387836688
+        ],
+        "gap": 4.353018560381,
+        "floor": 0.4
+      }
+    },
+    {
+      "id": "D017",
+      "kind": "sense",
+      "input": {
+        "sentence": "Officials maintain that the original decision was fair.",
+        "word": "maintain"
+      },
+      "gold": "maintain.assert",
+      "expected": {
+        "status": "answer",
+        "reason": null,
+        "sense": "maintain.assert",
+        "cues": [
+          {
+            "word": "that",
+            "index": 2,
+            "delta": -5.168797834154
+          },
+          {
+            "word": "the",
+            "index": 3,
+            "delta": -3.17439333516
+          }
+        ],
+        "scores": [
+          -43.250066162282,
+          -34.155379133562
+        ],
+        "gap": -9.09468702872,
+        "floor": 0.4
+      }
+    },
+    {
+      "id": "D018",
+      "kind": "fragment",
+      "input": {
+        "sentence": "maintain.",
+        "word": "maintain"
+      },
+      "gold": null,
+      "expected": {
+        "status": "abstain",
+        "reason": "no-context",
+        "sense": null,
+        "cues": [],
+        "scores": null,
+        "gap": null
+      }
+    },
+    {
+      "id": "D019",
+      "kind": "sense",
+      "input": {
+        "sentence": "The national museum stands in the capital near parliament.",
+        "word": "capital"
+      },
+      "gold": "capital.city",
+      "expected": {
+        "status": "answer",
+        "reason": null,
+        "sense": "capital.city",
+        "cues": [
+          {
+            "word": "in",
+            "index": 4,
+            "delta": 3.178053830348
+          },
+          {
+            "word": "the",
+            "index": 5,
+            "delta": 2.790653729637
+          }
+        ],
+        "scores": [
+          -35.390651918951,
+          -44.192572822992
+        ],
+        "gap": 8.801920904041,
+        "floor": 0.4
+      }
+    },
+    {
+      "id": "D020",
+      "kind": "sense",
+      "input": {
+        "sentence": "Investors supplied enough capital to start a new restaurant.",
+        "word": "capital"
+      },
+      "gold": "capital.funds",
+      "expected": {
+        "status": "answer",
+        "reason": null,
+        "sense": "capital.funds",
+        "cues": [
+          {
+            "word": "to",
+            "index": 4,
+            "delta": -1.540445040947
+          },
+          {
+            "word": "supplied",
+            "index": 1,
+            "delta": -0.69314718056
+          }
+        ],
+        "scores": [
+          -34.15470462917,
+          -31.921112407663
+        ],
+        "gap": -2.233592221507,
+        "floor": 0.4
+      }
+    },
+    {
+      "id": "D021",
+      "kind": "fragment",
+      "input": {
+        "sentence": "capital.",
+        "word": "capital"
+      },
+      "gold": null,
+      "expected": {
+        "status": "abstain",
+        "reason": "no-context",
+        "sense": null,
+        "cues": [],
+        "scores": null,
+        "gap": null
+      }
+    },
+    {
+      "id": "D022",
+      "kind": "sense",
+      "input": {
+        "sentence": "Write the delivery address clearly on the brown envelope.",
+        "word": "address"
+      },
+      "gold": "address.location",
+      "expected": {
+        "status": "answer",
+        "reason": null,
+        "sense": "address.location",
+        "cues": [
+          {
+            "word": "on",
+            "index": 5,
+            "delta": 2.353296236238
+          },
+          {
+            "word": "delivery",
+            "index": 2,
+            "delta": 2.24793572058
+          }
+        ],
+        "scores": [
+          -40.307699420252,
+          -47.195155720896
+        ],
+        "gap": 6.887456300644,
+        "floor": 0.4
+      }
+    },
+    {
+      "id": "D023",
+      "kind": "sense",
+      "input": {
+        "sentence": "Our council must address the growing problem of waste.",
+        "word": "address"
+      },
+      "gold": "address.tackle",
+      "expected": {
+        "status": "answer",
+        "reason": null,
+        "sense": "address.tackle",
+        "cues": [
+          {
+            "word": "must",
+            "index": 2,
+            "delta": -2.146513434092
+          },
+          {
+            "word": "of",
+            "index": 7,
+            "delta": -1.360938789498
+          }
+        ],
+        "scores": [
+          -48.273244993382,
+          -42.695346050566
+        ],
+        "gap": -5.577898942816,
+        "floor": 0.4
+      }
+    },
+    {
+      "id": "D024",
+      "kind": "fragment",
+      "input": {
+        "sentence": "address.",
+        "word": "address"
+      },
+      "gold": null,
+      "expected": {
+        "status": "abstain",
+        "reason": "no-context",
+        "sense": null,
+        "cues": [],
+        "scores": null,
+        "gap": null
+      }
+    },
+    {
+      "id": "D025",
+      "kind": "sense",
+      "input": {
+        "sentence": "We paused to appreciate the beauty of the paintings.",
+        "word": "appreciate"
+      },
+      "gold": "appreciate.value",
+      "expected": {
+        "status": "answer",
+        "reason": null,
+        "sense": "appreciate.value",
+        "cues": [
+          {
+            "word": "beauty",
+            "index": 5,
+            "delta": 3.105437191244
+          },
+          {
+            "word": "the",
+            "index": 4,
+            "delta": 0.851642262419
+          }
+        ],
+        "scores": [
+          -38.696198818701,
+          -45.017951139639
+        ],
+        "gap": 6.321752320938,
+        "floor": 0.4
+      }
+    },
+    {
+      "id": "D026",
+      "kind": "sense",
+      "input": {
+        "sentence": "Few students appreciate how difficult it is to teach well.",
+        "word": "appreciate"
+      },
+      "gold": "appreciate.realize",
+      "expected": {
+        "status": "answer",
+        "reason": null,
+        "sense": "appreciate.realize",
+        "cues": [
+          {
+            "word": "how",
+            "index": 3,
+            "delta": -5.020193797232
+          },
+          {
+            "word": "Few",
+            "index": 0,
+            "delta": -1.905198102852
+          }
+        ],
+        "scores": [
+          -41.817688103535,
+          -33.89370277018
+        ],
+        "gap": -7.923985333355,
+        "floor": 0.4
+      }
+    },
+    {
+      "id": "D027",
+      "kind": "fragment",
+      "input": {
+        "sentence": "appreciate.",
+        "word": "appreciate"
+      },
+      "gold": null,
+      "expected": {
+        "status": "abstain",
+        "reason": "no-context",
+        "sense": null,
+        "cues": [],
+        "scores": null,
+        "gap": null
+      }
+    },
+    {
+      "id": "D028",
+      "kind": "sense",
+      "input": {
+        "sentence": "Please fold a sheet of white paper into a boat.",
+        "word": "paper"
+      },
+      "gold": "paper.material",
+      "expected": {
+        "status": "answer",
+        "reason": null,
+        "sense": "paper.material",
+        "cues": [
+          {
+            "word": "into",
+            "index": 7,
+            "delta": 2.875011100662
+          },
+          {
+            "word": "Please",
+            "index": 0,
+            "delta": 0.744358369771
+          }
+        ],
+        "scores": [
+          -51.350256748694,
+          -51.770335457073
+        ],
+        "gap": 0.420078708379,
+        "floor": 0.4
+      }
+    },
+    {
+      "id": "D029",
+      "kind": "sense",
+      "input": {
+        "sentence": "The researchers submitted a paper to a scientific journal abroad.",
+        "word": "paper"
+      },
+      "gold": "paper.article",
+      "expected": {
+        "status": "answer",
+        "reason": null,
+        "sense": "paper.article",
+        "cues": [
+          {
+            "word": "a",
+            "index": 3,
+            "delta": -2.017841157778
+          },
+          {
+            "word": "a",
+            "index": 6,
+            "delta": -1.794697606464
+          }
+        ],
+        "scores": [
+          -46.612414914556,
+          -40.365663577542
+        ],
+        "gap": -6.246751337014,
+        "floor": 0.4
+      }
+    },
+    {
+      "id": "D030",
+      "kind": "fragment",
+      "input": {
+        "sentence": "paper.",
+        "word": "paper"
+      },
+      "gold": null,
+      "expected": {
+        "status": "abstain",
+        "reason": "no-context",
+        "sense": null,
+        "cues": [],
+        "scores": null,
+        "gap": null
+      }
+    },
+    {
+      "id": "D031",
+      "kind": "sense",
+      "input": {
+        "sentence": "Students will conduct a survey about travel habits.",
+        "word": "conduct"
+      },
+      "gold": "conduct.research",
+      "expected": {
+        "status": "answer",
+        "reason": null,
+        "sense": "conduct.research",
+        "cues": [
+          {
+            "word": "will",
+            "index": 1,
+            "delta": 3.59935433393
+          },
+          {
+            "word": "a",
+            "index": 3,
+            "delta": 2.723885596576
+          }
+        ],
+        "scores": [
+          -36.332443007554,
+          -45.164342681059
+        ],
+        "gap": 8.831899673505,
+        "floor": 0.4
+      }
+    },
+    {
+      "id": "D032",
+      "kind": "sense",
+      "input": {
+        "sentence": "Thin copper wires conduct electricity inside the lamp.",
+        "word": "conduct"
+      },
+      "gold": "conduct.transmit",
+      "expected": {
+        "status": "answer",
+        "reason": null,
+        "sense": "conduct.transmit",
+        "cues": [
+          {
+            "word": "electricity",
+            "index": 4,
+            "delta": -4.009516295261
+          },
+          {
+            "word": "copper",
+            "index": 1,
+            "delta": -2.181389181862
+          }
+        ],
+        "scores": [
+          -50.454437764932,
+          -42.503443609529
+        ],
+        "gap": -7.950994155403,
+        "floor": 0.4
+      }
+    },
+    {
+      "id": "D033",
+      "kind": "fragment",
+      "input": {
+        "sentence": "conduct.",
+        "word": "conduct"
+      },
+      "gold": null,
+      "expected": {
+        "status": "abstain",
+        "reason": "no-context",
+        "sense": null,
+        "cues": [],
+        "scores": null,
+        "gap": null
+      }
+    },
+    {
+      "id": "D034",
+      "kind": "sense",
+      "input": {
+        "sentence": "The driver refused to acknowledge his mistake in public.",
+        "word": "acknowledge"
+      },
+      "gold": "acknowledge.admit",
+      "expected": {
+        "status": "answer",
+        "reason": null,
+        "sense": "acknowledge.admit",
+        "cues": [
+          {
+            "word": "mistake",
+            "index": 6,
+            "delta": 1.43841457446
+          },
+          {
+            "word": "in",
+            "index": 7,
+            "delta": 0.942350838544
+          }
+        ],
+        "scores": [
+          -30.881199451392,
+          -32.040862200276
+        ],
+        "gap": 1.159662748884,
+        "floor": 0.4
+      }
+    },
+    {
+      "id": "D035",
+      "kind": "sense",
+      "input": {
+        "sentence": "Please acknowledge receipt of this letter by email.",
+        "word": "acknowledge"
+      },
+      "gold": "acknowledge.confirm",
+      "expected": {
+        "status": "answer",
+        "reason": null,
+        "sense": "acknowledge.confirm",
+        "cues": [
+          {
+            "word": "receipt",
+            "index": 2,
+            "delta": -4.091014513051
+          },
+          {
+            "word": "by",
+            "index": 6,
+            "delta": -1.765699362558
+          }
+        ],
+        "scores": [
+          -57.256454766513,
+          -46.010924086444
+        ],
+        "gap": -11.245530680069,
+        "floor": 0.4
+      }
+    },
+    {
+      "id": "D036",
+      "kind": "fragment",
+      "input": {
+        "sentence": "acknowledge.",
+        "word": "acknowledge"
+      },
+      "gold": null,
+      "expected": {
+        "status": "abstain",
+        "reason": "no-context",
+        "sense": null,
+        "cues": [],
+        "scores": null,
+        "gap": null
+      }
+    },
+    {
+      "id": "D037",
+      "kind": "sense",
+      "input": {
+        "sentence": "She opened a savings account at a bank near campus.",
+        "word": "bank"
+      },
+      "gold": "bank.finance",
+      "expected": {
+        "status": "answer",
+        "reason": null,
+        "sense": "bank.finance",
+        "cues": [
+          {
+            "word": "at",
+            "index": 5,
+            "delta": 2.56626180931
+          },
+          {
+            "word": "savings",
+            "index": 3,
+            "delta": 1.426971940881
+          }
+        ],
+        "scores": [
+          -35.496921532401,
+          -39.704981602776
+        ],
+        "gap": 4.208060070375,
+        "floor": 0.4
+      }
+    },
+    {
+      "id": "D038",
+      "kind": "sense",
+      "input": {
+        "sentence": "Two ducks rested on the muddy river bank.",
+        "word": "bank"
+      },
+      "gold": "bank.shore",
+      "expected": {
+        "status": "answer",
+        "reason": null,
+        "sense": "bank.shore",
+        "cues": [
+          {
+            "word": "river",
+            "index": 6,
+            "delta": -1.93354786102
+          },
+          {
+            "word": "on",
+            "index": 3,
+            "delta": -1.212085388734
+          }
+        ],
+        "scores": [
+          -34.319469182026,
+          -29.111066614217
+        ],
+        "gap": -5.208402567809,
+        "floor": 0.4
+      }
+    },
+    {
+      "id": "D039",
+      "kind": "fragment",
+      "input": {
+        "sentence": "bank.",
+        "word": "bank"
+      },
+      "gold": null,
+      "expected": {
+        "status": "abstain",
+        "reason": "no-context",
+        "sense": null,
+        "cues": [],
+        "scores": null,
+        "gap": null
+      }
+    },
+    {
+      "id": "D040",
+      "kind": "sense",
+      "input": {
+        "sentence": "My savings account still has enough money for rent.",
+        "word": "account"
+      },
+      "gold": "account.banking",
+      "expected": {
+        "status": "answer",
+        "reason": null,
+        "sense": "account.banking",
+        "cues": [
+          {
+            "word": "savings",
+            "index": 1,
+            "delta": 2.658632821872
+          },
+          {
+            "word": "My",
+            "index": 0,
+            "delta": 2.032773235098
+          }
+        ],
+        "scores": [
+          -36.711642320066,
+          -44.928554551552
+        ],
+        "gap": 8.216912231486,
+        "floor": 0.4
+      }
+    },
+    {
+      "id": "D041",
+      "kind": "sense",
+      "input": {
+        "sentence": "She gave a detailed account of the accident to reporters.",
+        "word": "account"
+      },
+      "gold": "account.report",
+      "expected": {
+        "status": "answer",
+        "reason": null,
+        "sense": "account.report",
+        "cues": [
+          {
+            "word": "of",
+            "index": 5,
+            "delta": -4.54922704956
+          },
+          {
+            "word": "the",
+            "index": 6,
+            "delta": -2.177649085078
+          }
+        ],
+        "scores": [
+          -61.814506168327,
+          -51.759932103938
+        ],
+        "gap": -10.054574064389,
+        "floor": 0.4
+      }
+    },
+    {
+      "id": "D042",
+      "kind": "fragment",
+      "input": {
+        "sentence": "account.",
+        "word": "account"
+      },
+      "gold": null,
+      "expected": {
+        "status": "abstain",
+        "reason": "no-context",
+        "sense": null,
+        "cues": [],
+        "scores": null,
+        "gap": null
+      }
+    },
+    {
+      "id": "D043",
+      "kind": "sense",
+      "input": {
+        "sentence": "From the tower we can observe birds building nests.",
+        "word": "observe"
+      },
+      "gold": "observe.watch",
+      "expected": {
+        "status": "answer",
+        "reason": null,
+        "sense": "observe.watch",
+        "cues": [
+          {
+            "word": "can",
+            "index": 4,
+            "delta": 2.253478285662
+          },
+          {
+            "word": "birds",
+            "index": 6,
+            "delta": 1.848013177554
+          }
+        ],
+        "scores": [
+          -37.740959609561,
+          -43.456226840027
+        ],
+        "gap": 5.715267230466,
+        "floor": 0.4
+      }
+    },
+    {
+      "id": "D044",
+      "kind": "sense",
+      "input": {
+        "sentence": "Every visitor must observe the safety rules inside the lab.",
+        "word": "observe"
+      },
+      "gold": "observe.obey",
+      "expected": {
+        "status": "answer",
+        "reason": null,
+        "sense": "observe.obey",
+        "cues": [
+          {
+            "word": "must",
+            "index": 2,
+            "delta": -4.73953683727
+          },
+          {
+            "word": "the",
+            "index": 4,
+            "delta": -2.1832732487
+          }
+        ],
+        "scores": [
+          -51.957327174625,
+          -42.338268286526
+        ],
+        "gap": -9.619058888099,
+        "floor": 0.4
+      }
+    },
+    {
+      "id": "D045",
+      "kind": "fragment",
+      "input": {
+        "sentence": "observe.",
+        "word": "observe"
+      },
+      "gold": null,
+      "expected": {
+        "status": "abstain",
+        "reason": "no-context",
+        "sense": null,
+        "cues": [],
+        "scores": null,
+        "gap": null
+      }
+    },
+    {
+      "id": "D046",
+      "kind": "sense",
+      "input": {
+        "sentence": "I enrolled in a writing course for young engineers.",
+        "word": "course"
+      },
+      "gold": "course.class",
+      "expected": {
+        "status": "answer",
+        "reason": null,
+        "sense": "course.class",
+        "cues": [
+          {
+            "word": "for",
+            "index": 6,
+            "delta": 2.728120913977
+          },
+          {
+            "word": "a",
+            "index": 3,
+            "delta": 2.545799357183
+          }
+        ],
+        "scores": [
+          -25.641354413801,
+          -29.78411884856
+        ],
+        "gap": 4.142764434759,
+        "floor": 1
+      }
+    },
+    {
+      "id": "D047",
+      "kind": "sense",
+      "input": {
+        "sentence": "The garden changed over the course of several winters.",
+        "word": "course"
+      },
+      "gold": "course.progress",
+      "expected": {
+        "status": "answer",
+        "reason": null,
+        "sense": "course.progress",
+        "cues": [
+          {
+            "word": "of",
+            "index": 6,
+            "delta": -5.728047575601
+          },
+          {
+            "word": "over",
+            "index": 3,
+            "delta": -3.91566881917
+          }
+        ],
+        "scores": [
+          -55.191265625051,
+          -41.095252969699
+        ],
+        "gap": -14.096012655352,
+        "floor": 0.4
+      }
+    },
+    {
+      "id": "D048",
+      "kind": "fragment",
+      "input": {
+        "sentence": "course.",
+        "word": "course"
+      },
+      "gold": null,
+      "expected": {
+        "status": "abstain",
+        "reason": "no-context",
+        "sense": null,
+        "cues": [],
+        "scores": null,
+        "gap": null
+      }
+    },
+    {
+      "id": "D049",
+      "kind": "sense",
+      "input": {
+        "sentence": "We tried a different approach to teaching young readers.",
+        "word": "approach"
+      },
+      "gold": "approach.method",
+      "expected": {
+        "status": "answer",
+        "reason": null,
+        "sense": "approach.method",
+        "cues": [
+          {
+            "word": "to",
+            "index": 5,
+            "delta": 5.300488416102
+          },
+          {
+            "word": "a",
+            "index": 2,
+            "delta": 4.470140114029
+          }
+        ],
+        "scores": [
+          -31.293052418771,
+          -44.791922480896
+        ],
+        "gap": 13.498870062125,
+        "floor": 0.4
+      }
+    },
+    {
+      "id": "D050",
+      "kind": "sense",
+      "input": {
+        "sentence": "The leaves turned yellow with the approach of autumn.",
+        "word": "approach"
+      },
+      "gold": "approach.nearness",
+      "expected": {
+        "status": "answer",
+        "reason": null,
+        "sense": "approach.nearness",
+        "cues": [
+          {
+            "word": "of",
+            "index": 7,
+            "delta": -5.838412466594
+          },
+          {
+            "word": "the",
+            "index": 5,
+            "delta": -4.569313078779
+          }
+        ],
+        "scores": [
+          -40.700818454056,
+          -24.832013435925
+        ],
+        "gap": -15.868805018131,
+        "floor": 1
+      }
+    },
+    {
+      "id": "D051",
+      "kind": "fragment",
+      "input": {
+        "sentence": "approach.",
+        "word": "approach"
+      },
+      "gold": null,
+      "expected": {
+        "status": "abstain",
+        "reason": "no-context",
+        "sense": null,
+        "cues": [],
+        "scores": null,
+        "gap": null
+      }
+    },
+    {
+      "id": "D052",
+      "kind": "sense",
+      "input": {
+        "sentence": "Our laboratory will undertake a study of river pollution.",
+        "word": "undertake"
+      },
+      "gold": "undertake.perform",
+      "expected": {
+        "status": "answer",
+        "reason": null,
+        "sense": "undertake.perform",
+        "cues": [
+          {
+            "word": "a",
+            "index": 4,
+            "delta": 4.145284088615
+          },
+          {
+            "word": "will",
+            "index": 2,
+            "delta": 1.803478282468
+          }
+        ],
+        "scores": [
+          -46.13562893965,
+          -55.007365631083
+        ],
+        "gap": 8.871736691433,
+        "floor": 0.4
+      }
+    },
+    {
+      "id": "D053",
+      "kind": "sense",
+      "input": {
+        "sentence": "We undertake to return all borrowed materials by noon.",
+        "word": "undertake"
+      },
+      "gold": "undertake.promise",
+      "expected": {
+        "status": "answer",
+        "reason": null,
+        "sense": "undertake.promise",
+        "cues": [
+          {
+            "word": "to",
+            "index": 2,
+            "delta": -4.274020601981
+          },
+          {
+            "word": "return",
+            "index": 3,
+            "delta": -1.4153975424
+          }
+        ],
+        "scores": [
+          -36.815519643494,
+          -29.305238848605
+        ],
+        "gap": -7.510280794889,
+        "floor": 0.4
+      }
+    },
+    {
+      "id": "D054",
+      "kind": "fragment",
+      "input": {
+        "sentence": "undertake.",
+        "word": "undertake"
+      },
+      "gold": null,
+      "expected": {
+        "status": "abstain",
+        "reason": "no-context",
+        "sense": null,
+        "cues": [],
+        "scores": null,
+        "gap": null
+      }
+    },
+    {
+      "id": "D055",
+      "kind": "sense",
+      "input": {
+        "sentence": "The farmer planted corn in the field behind our cottage.",
+        "word": "field"
+      },
+      "gold": "field.land",
+      "expected": {
+        "status": "answer",
+        "reason": null,
+        "sense": "field.land",
+        "cues": [
+          {
+            "word": "the",
+            "index": 5,
+            "delta": 1.391945241567
+          },
+          {
+            "word": "farmer",
+            "index": 1,
+            "delta": 1.12168340957
+          }
+        ],
+        "scores": [
+          -41.626072732163,
+          -46.521872701681
+        ],
+        "gap": 4.895799969518,
+        "floor": 0.4
+      }
+    },
+    {
+      "id": "D056",
+      "kind": "sense",
+      "input": {
+        "sentence": "Her research opened a new field of study in chemistry.",
+        "word": "field"
+      },
+      "gold": "field.discipline",
+      "expected": {
+        "status": "answer",
+        "reason": null,
+        "sense": "field.discipline",
+        "cues": [
+          {
+            "word": "new",
+            "index": 4,
+            "delta": -1.745617227425
+          },
+          {
+            "word": "research",
+            "index": 1,
+            "delta": -1.586366791533
+          }
+        ],
+        "scores": [
+          -74.920949726481,
+          -65.240425704531
+        ],
+        "gap": -9.68052402195,
+        "floor": 0.4
+      }
+    },
+    {
+      "id": "D057",
+      "kind": "fragment",
+      "input": {
+        "sentence": "field.",
+        "word": "field"
+      },
+      "gold": null,
+      "expected": {
+        "status": "abstain",
+        "reason": "no-context",
+        "sense": null,
+        "cues": [],
+        "scores": null,
+        "gap": null
+      }
+    },
+    {
+      "id": "D058",
+      "kind": "sense",
+      "input": {
+        "sentence": "My birthday present was a little box of chocolates.",
+        "word": "present"
+      },
+      "gold": "present.gift",
+      "expected": {
+        "status": "answer",
+        "reason": null,
+        "sense": "present.gift",
+        "cues": [
+          {
+            "word": "birthday",
+            "index": 1,
+            "delta": 2.72133928654
+          },
+          {
+            "word": "a",
+            "index": 4,
+            "delta": 2.411184358236
+          }
+        ],
+        "scores": [
+          -35.801361101704,
+          -41.136139931431
+        ],
+        "gap": 5.334778829727,
+        "floor": 0.4
+      }
+    },
+    {
+      "id": "D059",
+      "kind": "sense",
+      "input": {
+        "sentence": "Researchers will present their findings at the evening conference.",
+        "word": "present"
+      },
+      "gold": "present.show",
+      "expected": {
+        "status": "answer",
+        "reason": null,
+        "sense": "present.show",
+        "cues": [
+          {
+            "word": "will",
+            "index": 1,
+            "delta": -3.570229853018
+          },
+          {
+            "word": "their",
+            "index": 3,
+            "delta": -2.51243955887
+          }
+        ],
+        "scores": [
+          -34.74399177157,
+          -29.539608882606
+        ],
+        "gap": -5.204382888964,
+        "floor": 1
+      }
+    },
+    {
+      "id": "D060",
+      "kind": "fragment",
+      "input": {
+        "sentence": "present.",
+        "word": "present"
+      },
+      "gold": null,
+      "expected": {
+        "status": "abstain",
+        "reason": "no-context",
+        "sense": null,
+        "cues": [],
+        "scores": null,
+        "gap": null
+      }
+    },
+    {
+      "id": "D061",
+      "kind": "sense",
+      "input": {
+        "sentence": "Better farming methods could yield a larger harvest next autumn.",
+        "word": "yield"
+      },
+      "gold": "yield.produce",
+      "expected": {
+        "status": "answer",
+        "reason": null,
+        "sense": "yield.produce",
+        "cues": [
+          {
+            "word": "a",
+            "index": 5,
+            "delta": 2.060741543414
+          },
+          {
+            "word": "could",
+            "index": 3,
+            "delta": 1.432132883992
+          }
+        ],
+        "scores": [
+          -44.79405403589,
+          -49.477217797708
+        ],
+        "gap": 4.683163761818,
+        "floor": 0.4
+      }
+    },
+    {
+      "id": "D062",
+      "kind": "sense",
+      "input": {
+        "sentence": "The union refused to yield to pressure from managers.",
+        "word": "yield"
+      },
+      "gold": "yield.giveway",
+      "expected": {
+        "status": "answer",
+        "reason": null,
+        "sense": "yield.giveway",
+        "cues": [
+          {
+            "word": "to",
+            "index": 5,
+            "delta": -4.511540999279
+          },
+          {
+            "word": "to",
+            "index": 3,
+            "delta": -3.787622160053
+          }
+        ],
+        "scores": [
+          -53.568985423385,
+          -40.334562563983
+        ],
+        "gap": -13.234422859402,
+        "floor": 0.4
+      }
+    },
+    {
+      "id": "D063",
+      "kind": "fragment",
+      "input": {
+        "sentence": "yield.",
+        "word": "yield"
+      },
+      "gold": null,
+      "expected": {
+        "status": "abstain",
+        "reason": "no-context",
+        "sense": null,
+        "cues": [],
+        "scores": null,
+        "gap": null
+      }
+    },
+    {
+      "id": "D064",
+      "kind": "sense",
+      "input": {
+        "sentence": "The football match between our schools ended in a draw.",
+        "word": "match"
+      },
+      "gold": "match.game",
+      "expected": {
+        "status": "answer",
+        "reason": null,
+        "sense": "match.game",
+        "cues": [
+          {
+            "word": "football",
+            "index": 1,
+            "delta": 0.80687290435
+          },
+          {
+            "word": "ended",
+            "index": 6,
+            "delta": 0.750010042455
+          }
+        ],
+        "scores": [
+          -45.782276701315,
+          -47.482266905726
+        ],
+        "gap": 1.699990204411,
+        "floor": 0.4
+      }
+    },
+    {
+      "id": "D065",
+      "kind": "sense",
+      "input": {
+        "sentence": "He struck a single match to light the candle.",
+        "word": "match"
+      },
+      "gold": "match.stick",
+      "expected": {
+        "status": "answer",
+        "reason": null,
+        "sense": "match.stick",
+        "cues": [
+          {
+            "word": "light",
+            "index": 6,
+            "delta": -2.188859369204
+          },
+          {
+            "word": "to",
+            "index": 5,
+            "delta": -1.495712188645
+          }
+        ],
+        "scores": [
+          -62.546729766533,
+          -55.137682802758
+        ],
+        "gap": -7.409046963775,
+        "floor": 0.4
+      }
+    },
+    {
+      "id": "D066",
+      "kind": "fragment",
+      "input": {
+        "sentence": "match.",
+        "word": "match"
+      },
+      "gold": null,
+      "expected": {
+        "status": "abstain",
+        "reason": "no-context",
+        "sense": null,
+        "cues": [],
+        "scores": null,
+        "gap": null
+      }
+    },
+    {
+      "id": "D067",
+      "kind": "sense",
+      "input": {
+        "sentence": "Biology was her favorite subject at secondary school.",
+        "word": "subject"
+      },
+      "gold": "subject.discipline",
+      "expected": {
+        "status": "answer",
+        "reason": null,
+        "sense": "subject.discipline",
+        "cues": [
+          {
+            "word": "her",
+            "index": 2,
+            "delta": 1.488519253538
+          },
+          {
+            "word": "favorite",
+            "index": 3,
+            "delta": 1.488519253538
+          }
+        ],
+        "scores": [
+          -34.426412106332,
+          -37.793357578278
+        ],
+        "gap": 3.366945471946,
+        "floor": 0.4
+      }
+    },
+    {
+      "id": "D068",
+      "kind": "sense",
+      "input": {
+        "sentence": "Each subject in the experiment completed a short memory test.",
+        "word": "subject"
+      },
+      "gold": "subject.participant",
+      "expected": {
+        "status": "answer",
+        "reason": null,
+        "sense": "subject.participant",
+        "cues": [
+          {
+            "word": "Each",
+            "index": 0,
+            "delta": -2.500464793026
+          },
+          {
+            "word": "the",
+            "index": 3,
+            "delta": -1.68953457681
+          }
+        ],
+        "scores": [
+          -43.789462120339,
+          -38.75409041084
+        ],
+        "gap": -5.035371709499,
+        "floor": 0.4
+      }
+    },
+    {
+      "id": "D069",
+      "kind": "fragment",
+      "input": {
+        "sentence": "subject.",
+        "word": "subject"
+      },
+      "gold": null,
+      "expected": {
+        "status": "abstain",
+        "reason": "no-context",
+        "sense": null,
+        "cues": [],
+        "scores": null,
+        "gap": null
+      }
+    },
+    {
+      "id": "D070",
+      "kind": "sense",
+      "input": {
+        "sentence": "Women constitute nearly half of our teaching staff.",
+        "word": "constitute"
+      },
+      "gold": "constitute.form",
+      "expected": {
+        "status": "answer",
+        "reason": null,
+        "sense": "constitute.form",
+        "cues": [
+          {
+            "word": "half",
+            "index": 3,
+            "delta": 2.531456462498
+          },
+          {
+            "word": "Women",
+            "index": 0,
+            "delta": 1.43284417383
+          }
+        ],
+        "scores": [
+          -49.521227017945,
+          -56.240959515663
+        ],
+        "gap": 6.719732497718,
+        "floor": 0.4
+      }
+    },
+    {
+      "id": "D071",
+      "kind": "sense",
+      "input": {
+        "sentence": "These actions could constitute a serious violation of the rules.",
+        "word": "constitute"
+      },
+      "gold": "constitute.qualify",
+      "expected": {
+        "status": "answer",
+        "reason": null,
+        "sense": "constitute.qualify",
+        "cues": [
+          {
+            "word": "a",
+            "index": 4,
+            "delta": -2.227047743412
+          },
+          {
+            "word": "could",
+            "index": 2,
+            "delta": -2.150674764626
+          }
+        ],
+        "scores": [
+          -49.788289803195,
+          -45.142096006026
+        ],
+        "gap": -4.646193797169,
+        "floor": 0.4
+      }
+    },
+    {
+      "id": "D072",
+      "kind": "fragment",
+      "input": {
+        "sentence": "constitute.",
+        "word": "constitute"
+      },
+      "gold": null,
+      "expected": {
+        "status": "abstain",
+        "reason": "no-context",
+        "sense": null,
+        "cues": [],
+        "scores": null,
+        "gap": null
+      }
+    },
+    {
+      "id": "D073",
+      "kind": "sense",
+      "input": {
+        "sentence": "I agree with your main point about student fees.",
+        "word": "point"
+      },
+      "gold": "point.idea",
+      "expected": {
+        "status": "answer",
+        "reason": null,
+        "sense": "point.idea",
+        "cues": [
+          {
+            "word": "about",
+            "index": 6,
+            "delta": 4.676722532318
+          },
+          {
+            "word": "main",
+            "index": 4,
+            "delta": 2.84414106857
+          }
+        ],
+        "scores": [
+          -41.078245953012,
+          -52.20795014936
+        ],
+        "gap": 11.129704196348,
+        "floor": 0.4
+      }
+    },
+    {
+      "id": "D074",
+      "kind": "sense",
+      "input": {
+        "sentence": "Hikers marked the highest point on the route with a flag.",
+        "word": "point"
+      },
+      "gold": "point.location",
+      "expected": {
+        "status": "answer",
+        "reason": null,
+        "sense": "point.location",
+        "cues": [
+          {
+            "word": "on",
+            "index": 5,
+            "delta": -2.70103637591
+          },
+          {
+            "word": "the",
+            "index": 6,
+            "delta": -2.246300218794
+          }
+        ],
+        "scores": [
+          -67.523336918269,
+          -57.818288437157
+        ],
+        "gap": -9.705048481112,
+        "floor": 0.4
+      }
+    },
+    {
+      "id": "D075",
+      "kind": "fragment",
+      "input": {
+        "sentence": "point.",
+        "word": "point"
+      },
+      "gold": null,
+      "expected": {
+        "status": "abstain",
+        "reason": "no-context",
+        "sense": null,
+        "cues": [],
+        "scores": null,
+        "gap": null
+      }
+    },
+    {
+      "id": "D076",
+      "kind": "sense",
+      "input": {
+        "sentence": "We found a small metal object beneath the carpet.",
+        "word": "object"
+      },
+      "gold": "object.thing",
+      "expected": {
+        "status": "answer",
+        "reason": null,
+        "sense": "object.thing",
+        "cues": [
+          {
+            "word": "a",
+            "index": 2,
+            "delta": 2.926301631189
+          },
+          {
+            "word": "found",
+            "index": 1,
+            "delta": 0.675009832583
+          }
+        ],
+        "scores": [
+          -41.11702088836,
+          -47.317558465372
+        ],
+        "gap": 6.200537577012,
+        "floor": 0.4
+      }
+    },
+    {
+      "id": "D077",
+      "kind": "sense",
+      "input": {
+        "sentence": "Parents may object to the proposed change in school hours.",
+        "word": "object"
+      },
+      "gold": "object.oppose",
+      "expected": {
+        "status": "answer",
+        "reason": null,
+        "sense": "object.oppose",
+        "cues": [
+          {
+            "word": "to",
+            "index": 3,
+            "delta": -6.513247058843
+          },
+          {
+            "word": "may",
+            "index": 1,
+            "delta": -2.23349927329
+          }
+        ],
+        "scores": [
+          -52.84531576417,
+          -43.250196990454
+        ],
+        "gap": -9.595118773716,
+        "floor": 0.4
+      }
+    },
+    {
+      "id": "D078",
+      "kind": "fragment",
+      "input": {
+        "sentence": "object.",
+        "word": "object"
+      },
+      "gold": null,
+      "expected": {
+        "status": "abstain",
+        "reason": "no-context",
+        "sense": null,
+        "cues": [],
+        "scores": null,
+        "gap": null
+      }
+    },
+    {
+      "id": "D079",
+      "kind": "sense",
+      "input": {
+        "sentence": "The university will establish a research center for languages.",
+        "word": "establish"
+      },
+      "gold": "establish.found",
+      "expected": {
+        "status": "answer",
+        "reason": null,
+        "sense": "establish.found",
+        "cues": [
+          {
+            "word": "a",
+            "index": 4,
+            "delta": 4.130826995242
+          },
+          {
+            "word": "for",
+            "index": 7,
+            "delta": 1.380140495545
+          }
+        ],
+        "scores": [
+          -50.142320148822,
+          -56.955682947184
+        ],
+        "gap": 6.813362798362,
+        "floor": 0.4
+      }
+    },
+    {
+      "id": "D080",
+      "kind": "sense",
+      "input": {
+        "sentence": "Scientists used several tests to establish the cause of the failure.",
+        "word": "establish"
+      },
+      "gold": "establish.verify",
+      "expected": {
+        "status": "answer",
+        "reason": null,
+        "sense": "establish.verify",
+        "cues": [
+          {
+            "word": "the",
+            "index": 6,
+            "delta": -2.497214380938
+          },
+          {
+            "word": "tests",
+            "index": 3,
+            "delta": -1.39860209227
+          }
+        ],
+        "scores": [
+          -60.270422170343,
+          -54.252087096431
+        ],
+        "gap": -6.018335073912,
+        "floor": 0.4
+      }
+    },
+    {
+      "id": "D081",
+      "kind": "fragment",
+      "input": {
+        "sentence": "establish.",
+        "word": "establish"
+      },
+      "gold": null,
+      "expected": {
+        "status": "abstain",
+        "reason": "no-context",
+        "sense": null,
+        "cues": [],
+        "scores": null,
+        "gap": null
+      }
+    },
+    {
+      "id": "D082",
+      "kind": "sense",
+      "input": {
+        "sentence": "Use a cloth to cover the wooden table before painting.",
+        "word": "cover"
+      },
+      "gold": "cover.place",
+      "expected": {
+        "status": "answer",
+        "reason": null,
+        "sense": "cover.place",
+        "cues": [
+          {
+            "word": "Use",
+            "index": 0,
+            "delta": 1.132623664077
+          },
+          {
+            "word": "before",
+            "index": 8,
+            "delta": 1.132623664077
+          }
+        ],
+        "scores": [
+          -42.51762164677,
+          -46.354823226142
+        ],
+        "gap": 3.837201579372,
+        "floor": 0.4
+      }
+    },
+    {
+      "id": "D083",
+      "kind": "sense",
+      "input": {
+        "sentence": "Two reporters will cover the election for a local newspaper.",
+        "word": "cover"
+      },
+      "gold": "cover.report",
+      "expected": {
+        "status": "answer",
+        "reason": null,
+        "sense": "cover.report",
+        "cues": [
+          {
+            "word": "will",
+            "index": 2,
+            "delta": -2.704565971424
+          },
+          {
+            "word": "reporters",
+            "index": 1,
+            "delta": -1.757748093819
+          }
+        ],
+        "scores": [
+          -43.356173440296,
+          -36.081904043286
+        ],
+        "gap": -7.27426939701,
+        "floor": 0.4
+      }
+    },
+    {
+      "id": "D084",
+      "kind": "fragment",
+      "input": {
+        "sentence": "cover.",
+        "word": "cover"
+      },
+      "gold": null,
+      "expected": {
+        "status": "abstain",
+        "reason": "no-context",
+        "sense": null,
+        "cues": [],
+        "scores": null,
+        "gap": null
+      }
+    },
+    {
+      "id": "D085",
+      "kind": "sense",
+      "input": {
+        "sentence": "Parents expressed deep concern about safety on campus.",
+        "word": "concern"
+      },
+      "gold": "concern.worry",
+      "expected": {
+        "status": "answer",
+        "reason": null,
+        "sense": "concern.worry",
+        "cues": [
+          {
+            "word": "about",
+            "index": 4,
+            "delta": 3.86174454338
+          },
+          {
+            "word": "expressed",
+            "index": 1,
+            "delta": 1.371256483755
+          }
+        ],
+        "scores": [
+          -38.193387785785,
+          -46.1388260257
+        ],
+        "gap": 7.945438239915,
+        "floor": 0.4
+      }
+    },
+    {
+      "id": "D086",
+      "kind": "sense",
+      "input": {
+        "sentence": "The final chapters concern the history of trade and travel.",
+        "word": "concern"
+      },
+      "gold": "concern.involve",
+      "expected": {
+        "status": "answer",
+        "reason": null,
+        "sense": "concern.involve",
+        "cues": [
+          {
+            "word": "final",
+            "index": 1,
+            "delta": -2.227300332066
+          },
+          {
+            "word": "the",
+            "index": 4,
+            "delta": -1.704052188301
+          }
+        ],
+        "scores": [
+          -59.985180788618,
+          -52.903330209374
+        ],
+        "gap": -7.081850579244,
+        "floor": 0.4
+      }
+    },
+    {
+      "id": "D087",
+      "kind": "fragment",
+      "input": {
+        "sentence": "concern.",
+        "word": "concern"
+      },
+      "gold": null,
+      "expected": {
+        "status": "abstain",
+        "reason": "no-context",
+        "sense": null,
+        "cues": [],
+        "scores": null,
+        "gap": null
+      }
+    },
+    {
+      "id": "D088",
+      "kind": "sense",
+      "input": {
+        "sentence": "Smooth mirrors reflect sunlight across the entire room.",
+        "word": "reflect"
+      },
+      "gold": "reflect.return",
+      "expected": {
+        "status": "answer",
+        "reason": null,
+        "sense": "reflect.return",
+        "cues": [
+          {
+            "word": "mirrors",
+            "index": 1,
+            "delta": 2.749467077436
+          },
+          {
+            "word": "sunlight",
+            "index": 3,
+            "delta": 2.056319896877
+          }
+        ],
+        "scores": [
+          -38.192828636182,
+          -44.637909576863
+        ],
+        "gap": 6.445080940681,
+        "floor": 0.4
+      }
+    },
+    {
+      "id": "D089",
+      "kind": "sense",
+      "input": {
+        "sentence": "The latest figures reflect a change in shopping habits.",
+        "word": "reflect"
+      },
+      "gold": "reflect.show",
+      "expected": {
+        "status": "answer",
+        "reason": null,
+        "sense": "reflect.show",
+        "cues": [
+          {
+            "word": "in",
+            "index": 6,
+            "delta": -1.803320291629
+          },
+          {
+            "word": "figures",
+            "index": 2,
+            "delta": -1.409416005922
+          }
+        ],
+        "scores": [
+          -41.540781503323,
+          -37.183189627499
+        ],
+        "gap": -4.357591875824,
+        "floor": 0.4
+      }
+    },
+    {
+      "id": "D090",
+      "kind": "fragment",
+      "input": {
+        "sentence": "reflect.",
+        "word": "reflect"
+      },
+      "gold": null,
+      "expected": {
+        "status": "abstain",
+        "reason": "no-context",
+        "sense": null,
+        "cues": [],
+        "scores": null,
+        "gap": null
+      }
+    },
+    {
+      "id": "D091",
+      "kind": "sense",
+      "input": {
+        "sentence": "Dropping the glass bowl on concrete could break it.",
+        "word": "break"
+      },
+      "gold": "break.damage",
+      "expected": {
+        "status": "answer",
+        "reason": null,
+        "sense": "break.damage",
+        "cues": [
+          {
+            "word": "could",
+            "index": 6,
+            "delta": 3.47049451793
+          },
+          {
+            "word": "Dropping",
+            "index": 0,
+            "delta": 0.636634970297
+          }
+        ],
+        "scores": [
+          -37.588516959813,
+          -42.604577539827
+        ],
+        "gap": 5.016060580014,
+        "floor": 0.4
+      }
+    },
+    {
+      "id": "D092",
+      "kind": "sense",
+      "input": {
+        "sentence": "The workers took a coffee break before their next shift.",
+        "word": "break"
+      },
+      "gold": "break.rest",
+      "expected": {
+        "status": "answer",
+        "reason": null,
+        "sense": "break.rest",
+        "cues": [
+          {
+            "word": "a",
+            "index": 3,
+            "delta": -3.003396178422
+          },
+          {
+            "word": "before",
+            "index": 6,
+            "delta": -2.597931070314
+          }
+        ],
+        "scores": [
+          -60.542344864985,
+          -51.172576096042
+        ],
+        "gap": -9.369768768943,
+        "floor": 0.4
+      }
+    },
+    {
+      "id": "D093",
+      "kind": "fragment",
+      "input": {
+        "sentence": "break.",
+        "word": "break"
+      },
+      "gold": null,
+      "expected": {
+        "status": "abstain",
+        "reason": "no-context",
+        "sense": null,
+        "cues": [],
+        "scores": null,
+        "gap": null
+      }
+    },
+    {
+      "id": "D094",
+      "kind": "sense",
+      "input": {
+        "sentence": "The monthly sales figure includes orders placed by phone.",
+        "word": "figure"
+      },
+      "gold": "figure.number",
+      "expected": {
+        "status": "answer",
+        "reason": null,
+        "sense": "figure.number",
+        "cues": [
+          {
+            "word": "includes",
+            "index": 4,
+            "delta": 1.409416005922
+          },
+          {
+            "word": "The",
+            "index": 0,
+            "delta": 0.550557323134
+          }
+        ],
+        "scores": [
+          -16.022718505579,
+          -17.982691834635
+        ],
+        "gap": 1.959973329056,
+        "floor": 0.4
+      }
+    },
+    {
+      "id": "D095",
+      "kind": "sense",
+      "input": {
+        "sentence": "The artist was an influential figure in modern dance.",
+        "word": "figure"
+      },
+      "gold": "figure.person",
+      "expected": {
+        "status": "answer",
+        "reason": null,
+        "sense": "figure.person",
+        "cues": [
+          {
+            "word": "in",
+            "index": 6,
+            "delta": -2.749467077438
+          },
+          {
+            "word": "influential",
+            "index": 4,
+            "delta": -2.174102932534
+          }
+        ],
+        "scores": [
+          -65.838483706931,
+          -57.375952871139
+        ],
+        "gap": -8.462530835792,
+        "floor": 0.4
+      }
+    },
+    {
+      "id": "D096",
+      "kind": "fragment",
+      "input": {
+        "sentence": "figure.",
+        "word": "figure"
+      },
+      "gold": null,
+      "expected": {
+        "status": "abstain",
+        "reason": "no-context",
+        "sense": null,
+        "cues": [],
+        "scores": null,
+        "gap": null
+      }
+    },
+    {
+      "id": "D097",
+      "kind": "sense",
+      "input": {
+        "sentence": "These survey results demonstrate the need for more teachers.",
+        "word": "demonstrate"
+      },
+      "gold": "demonstrate.prove",
+      "expected": {
+        "status": "answer",
+        "reason": null,
+        "sense": "demonstrate.prove",
+        "cues": [
+          {
+            "word": "need",
+            "index": 5,
+            "delta": 1.440778017048
+          },
+          {
+            "word": "the",
+            "index": 4,
+            "delta": 1.124925067629
+          }
+        ],
+        "scores": [
+          -45.536908811627,
+          -48.057428528332
+        ],
+        "gap": 2.520519716705,
+        "floor": 0.4
+      }
+    },
+    {
+      "id": "D098",
+      "kind": "sense",
+      "input": {
+        "sentence": "Crowds gathered outside parliament to demonstrate against higher taxes.",
+        "word": "demonstrate"
+      },
+      "gold": "demonstrate.protest",
+      "expected": {
+        "status": "answer",
+        "reason": null,
+        "sense": "demonstrate.protest",
+        "cues": [
+          {
+            "word": "to",
+            "index": 4,
+            "delta": -4.627647571198
+          },
+          {
+            "word": "against",
+            "index": 6,
+            "delta": -3.837336642184
+          }
+        ],
+        "scores": [
+          -45.331056757423,
+          -32.853453465709
+        ],
+        "gap": -12.477603291714,
+        "floor": 0.4
+      }
+    },
+    {
+      "id": "D099",
+      "kind": "fragment",
+      "input": {
+        "sentence": "demonstrate.",
+        "word": "demonstrate"
+      },
+      "gold": null,
+      "expected": {
+        "status": "abstain",
+        "reason": "no-context",
+        "sense": null,
+        "cues": [],
+        "scores": null,
+        "gap": null
+      }
+    },
+    {
+      "id": "D100",
+      "kind": "sense",
+      "input": {
+        "sentence": "Use a blue pencil to draw a map of our island.",
+        "word": "draw"
+      },
+      "gold": "draw.sketch",
+      "expected": {
+        "status": "answer",
+        "reason": null,
+        "sense": "draw.sketch",
+        "cues": [
+          {
+            "word": "a",
+            "index": 6,
+            "delta": 2.954273560307
+          },
+          {
+            "word": "to",
+            "index": 4,
+            "delta": 2.489967952176
+          }
+        ],
+        "scores": [
+          -57.819140281097,
+          -67.323305789686
+        ],
+        "gap": 9.504165508589,
+        "floor": 0.4
+      }
+    },
+    {
+      "id": "D101",
+      "kind": "sense",
+      "input": {
+        "sentence": "The summer festival will draw visitors from several cities.",
+        "word": "draw"
+      },
+      "gold": "draw.attract",
+      "expected": {
+        "status": "answer",
+        "reason": null,
+        "sense": "draw.attract",
+        "cues": [
+          {
+            "word": "visitors",
+            "index": 5,
+            "delta": -1.294221681742
+          },
+          {
+            "word": "summer",
+            "index": 1,
+            "delta": -0.647110840871
+          }
+        ],
+        "scores": [
+          -48.617802584596,
+          -46.464819008148
+        ],
+        "gap": -2.152983576448,
+        "floor": 0.4
+      }
+    },
+    {
+      "id": "D102",
+      "kind": "fragment",
+      "input": {
+        "sentence": "draw.",
+        "word": "draw"
+      },
+      "gold": null,
+      "expected": {
+        "status": "abstain",
+        "reason": "no-context",
+        "sense": null,
+        "cues": [],
+        "scores": null,
+        "gap": null
+      }
+    },
+    {
+      "id": "D103",
+      "kind": "sense",
+      "input": {
+        "sentence": "The current rules allow students to borrow six books.",
+        "word": "current"
+      },
+      "gold": "current.now",
+      "expected": {
+        "status": "answer",
+        "reason": null,
+        "sense": "current.now",
+        "cues": [
+          {
+            "word": "rules",
+            "index": 2,
+            "delta": 1.402104720134
+          },
+          {
+            "word": "students",
+            "index": 4,
+            "delta": 1.106517468176
+          }
+        ],
+        "scores": [
+          -31.488931900734,
+          -32.211491652834
+        ],
+        "gap": 0.7225597521,
+        "floor": 0.4
+      }
+    },
+    {
+      "id": "D104",
+      "kind": "sense",
+      "input": {
+        "sentence": "A powerful river current swept the little boat downstream.",
+        "word": "current"
+      },
+      "gold": "current.flow",
+      "expected": {
+        "status": "answer",
+        "reason": null,
+        "sense": "current.flow",
+        "cues": [
+          {
+            "word": "A",
+            "index": 0,
+            "delta": -2.389990093292
+          },
+          {
+            "word": "river",
+            "index": 2,
+            "delta": -1.370484002106
+          }
+        ],
+        "scores": [
+          -62.059302921061,
+          -54.801417802423
+        ],
+        "gap": -7.257885118638,
+        "floor": 0.4
+      }
+    },
+    {
+      "id": "D105",
+      "kind": "fragment",
+      "input": {
+        "sentence": "current.",
+        "word": "current"
+      },
+      "gold": null,
+      "expected": {
+        "status": "abstain",
+        "reason": "no-context",
+        "sense": null,
+        "cues": [],
+        "scores": null,
+        "gap": null
+      }
+    },
+    {
+      "id": "D106",
+      "kind": "sense",
+      "input": {
+        "sentence": "Scientists interpret these results as evidence of warmer winters.",
+        "word": "interpret"
+      },
+      "gold": "interpret.explain",
+      "expected": {
+        "status": "answer",
+        "reason": null,
+        "sense": "interpret.explain",
+        "cues": [
+          {
+            "word": "as",
+            "index": 4,
+            "delta": 1.648232536772
+          },
+          {
+            "word": "Scientists",
+            "index": 0,
+            "delta": 1.463883609796
+          }
+        ],
+        "scores": [
+          -27.051490119845,
+          -32.438420092425
+        ],
+        "gap": 5.38692997258,
+        "floor": 0.4
+      }
+    },
+    {
+      "id": "D107",
+      "kind": "sense",
+      "input": {
+        "sentence": "A bilingual guide will interpret for the visitors from Italy.",
+        "word": "interpret"
+      },
+      "gold": "interpret.translate",
+      "expected": {
+        "status": "answer",
+        "reason": null,
+        "sense": "interpret.translate",
+        "cues": [
+          {
+            "word": "for",
+            "index": 5,
+            "delta": -4.170905993374
+          },
+          {
+            "word": "will",
+            "index": 3,
+            "delta": -2.407317401112
+          }
+        ],
+        "scores": [
+          -73.920936826964,
+          -62.342330540635
+        ],
+        "gap": -11.578606286329,
+        "floor": 0.4
+      }
+    },
+    {
+      "id": "D108",
+      "kind": "fragment",
+      "input": {
+        "sentence": "interpret.",
+        "word": "interpret"
+      },
+      "gold": null,
+      "expected": {
+        "status": "abstain",
+        "reason": "no-context",
+        "sense": null,
+        "cues": [],
+        "scores": null,
+        "gap": null
+      }
+    },
+    {
+      "id": "D109",
+      "kind": "sense",
+      "input": {
+        "sentence": "Can you hold my heavy camera with both hands?",
+        "word": "hold"
+      },
+      "gold": "hold.grip",
+      "expected": {
+        "status": "answer",
+        "reason": null,
+        "sense": "hold.grip",
+        "cues": [
+          {
+            "word": "my",
+            "index": 3,
+            "delta": 2.817226581672
+          },
+          {
+            "word": "heavy",
+            "index": 4,
+            "delta": 1.900935849798
+          }
+        ],
+        "scores": [
+          -48.780083569617,
+          -54.56969464873
+        ],
+        "gap": 5.789611079113,
+        "floor": 0.4
+      }
+    },
+    {
+      "id": "D110",
+      "kind": "sense",
+      "input": {
+        "sentence": "Our department will hold a conference on student housing.",
+        "word": "hold"
+      },
+      "gold": "hold.organize",
+      "expected": {
+        "status": "answer",
+        "reason": null,
+        "sense": "hold.organize",
+        "cues": [
+          {
+            "word": "will",
+            "index": 2,
+            "delta": -3.782643917542
+          },
+          {
+            "word": "a",
+            "index": 4,
+            "delta": -2.684031628874
+          }
+        ],
+        "scores": [
+          -55.870160405393,
+          -45.112077618934
+        ],
+        "gap": -10.758082786459,
+        "floor": 0.4
+      }
+    },
+    {
+      "id": "D111",
+      "kind": "fragment",
+      "input": {
+        "sentence": "hold.",
+        "word": "hold"
+      },
+      "gold": null,
+      "expected": {
+        "status": "abstain",
+        "reason": "no-context",
+        "sense": null,
+        "cues": [],
+        "scores": null,
+        "gap": null
+      }
+    },
+    {
+      "id": "D112",
+      "kind": "sense",
+      "input": {
+        "sentence": "The dancer spread her arms to keep her balance on stage.",
+        "word": "balance"
+      },
+      "gold": "balance.steady",
+      "expected": {
+        "status": "answer",
+        "reason": null,
+        "sense": "balance.steady",
+        "cues": [
+          {
+            "word": "her",
+            "index": 7,
+            "delta": 2.16930391622
+          },
+          {
+            "word": "keep",
+            "index": 6,
+            "delta": 1.47615673566
+          }
+        ],
+        "scores": [
+          -44.630653086352,
+          -49.24521014953
+        ],
+        "gap": 4.614557063178,
+        "floor": 0.4
+      }
+    },
+    {
+      "id": "D113",
+      "kind": "sense",
+      "input": {
+        "sentence": "The app displays the remaining balance in your savings account.",
+        "word": "balance"
+      },
+      "gold": "balance.funds",
+      "expected": {
+        "status": "answer",
+        "reason": null,
+        "sense": "balance.funds",
+        "cues": [
+          {
+            "word": "the",
+            "index": 3,
+            "delta": -3.07772015594
+          },
+          {
+            "word": "remaining",
+            "index": 4,
+            "delta": -2.905869899014
+          }
+        ],
+        "scores": [
+          -39.933761644632,
+          -31.833673352882
+        ],
+        "gap": -8.10008829175,
+        "floor": 0.4
+      }
+    },
+    {
+      "id": "D114",
+      "kind": "fragment",
+      "input": {
+        "sentence": "balance.",
+        "word": "balance"
+      },
+      "gold": null,
+      "expected": {
+        "status": "abstain",
+        "reason": "no-context",
+        "sense": null,
+        "cues": [],
+        "scores": null,
+        "gap": null
+      }
+    },
+    {
+      "id": "D115",
+      "kind": "sense",
+      "input": {
+        "sentence": "My neighbors get regular exercise by walking to work.",
+        "word": "exercise"
+      },
+      "gold": "exercise.activity",
+      "expected": {
+        "status": "answer",
+        "reason": null,
+        "sense": "exercise.activity",
+        "cues": [
+          {
+            "word": "get",
+            "index": 2,
+            "delta": 1.931350993098
+          },
+          {
+            "word": "regular",
+            "index": 3,
+            "delta": 1.52588588499
+          }
+        ],
+        "scores": [
+          -55.905105546704,
+          -61.455093429975
+        ],
+        "gap": 5.549987883271,
+        "floor": 0.4
+      }
+    },
+    {
+      "id": "D116",
+      "kind": "sense",
+      "input": {
+        "sentence": "Every member may exercise the right to vote at meetings.",
+        "word": "exercise"
+      },
+      "gold": "exercise.use",
+      "expected": {
+        "status": "answer",
+        "reason": null,
+        "sense": "exercise.use",
+        "cues": [
+          {
+            "word": "right",
+            "index": 5,
+            "delta": -4.254857630802
+          },
+          {
+            "word": "may",
+            "index": 2,
+            "delta": -3.75222877424
+          }
+        ],
+        "scores": [
+          -54.980171718674,
+          -46.041130277848
+        ],
+        "gap": -8.939041440826,
+        "floor": 0.4
+      }
+    },
+    {
+      "id": "D117",
+      "kind": "fragment",
+      "input": {
+        "sentence": "exercise.",
+        "word": "exercise"
+      },
+      "gold": null,
+      "expected": {
+        "status": "abstain",
+        "reason": "no-context",
+        "sense": null,
+        "cues": [],
+        "scores": null,
+        "gap": null
+      }
+    },
+    {
+      "id": "D118",
+      "kind": "sense",
+      "input": {
+        "sentence": "Only the first answer to this math problem is right.",
+        "word": "right"
+      },
+      "gold": "right.correct",
+      "expected": {
+        "status": "answer",
+        "reason": null,
+        "sense": "right.correct",
+        "cues": [
+          {
+            "word": "to",
+            "index": 4,
+            "delta": 1.518374023511
+          },
+          {
+            "word": "Only",
+            "index": 0,
+            "delta": 1.23069195106
+          }
+        ],
+        "scores": [
+          -25.01763810447,
+          -29.03841180357
+        ],
+        "gap": 4.0207736991,
+        "floor": 0.4
+      }
+    },
+    {
+      "id": "D119",
+      "kind": "sense",
+      "input": {
+        "sentence": "She wore a tiny silver ring on her right hand.",
+        "word": "right"
+      },
+      "gold": "right.direction",
+      "expected": {
+        "status": "answer",
+        "reason": null,
+        "sense": "right.direction",
+        "cues": [
+          {
+            "word": "her",
+            "index": 7,
+            "delta": -1.933065252552
+          },
+          {
+            "word": "a",
+            "index": 2,
+            "delta": -1.659679806836
+          }
+        ],
+        "scores": [
+          -38.181404427608,
+          -32.905456813716
+        ],
+        "gap": -5.275947613892,
+        "floor": 0.4
+      }
+    },
+    {
+      "id": "D120",
+      "kind": "fragment",
+      "input": {
+        "sentence": "right.",
+        "word": "right"
+      },
+      "gold": null,
+      "expected": {
+        "status": "abstain",
+        "reason": "no-context",
+        "sense": null,
+        "cues": [],
+        "scores": null,
+        "gap": null
+      }
+    },
+    {
+      "id": "D121",
+      "kind": "sense",
+      "input": {
+        "sentence": "The library offers a wide range of books for children.",
+        "word": "range"
+      },
+      "gold": "range.variety",
+      "expected": {
+        "status": "answer",
+        "reason": null,
+        "sense": "range.variety",
+        "cues": [
+          {
+            "word": "a",
+            "index": 3,
+            "delta": 3.448742988465
+          },
+          {
+            "word": "wide",
+            "index": 4,
+            "delta": 2.61583386553
+          }
+        ],
+        "scores": [
+          -28.607431498349,
+          -35.484513989965
+        ],
+        "gap": 6.877082491616,
+        "floor": 0.4
+      }
+    },
+    {
+      "id": "D122",
+      "kind": "sense",
+      "input": {
+        "sentence": "Our boat drifted beyond radio range of the island.",
+        "word": "range"
+      },
+      "gold": "range.reach",
+      "expected": {
+        "status": "answer",
+        "reason": null,
+        "sense": "range.reach",
+        "cues": [
+          {
+            "word": "beyond",
+            "index": 3,
+            "delta": -2.92934357895
+          },
+          {
+            "word": "the",
+            "index": 7,
+            "delta": -1.766192769144
+          }
+        ],
+        "scores": [
+          -41.819165372592,
+          -38.4173730217
+        ],
+        "gap": -3.401792350892,
+        "floor": 0.4
+      }
+    },
+    {
+      "id": "D123",
+      "kind": "fragment",
+      "input": {
+        "sentence": "range.",
+        "word": "range"
+      },
+      "gold": null,
+      "expected": {
+        "status": "abstain",
+        "reason": "no-context",
+        "sense": null,
+        "cues": [],
+        "scores": null,
+        "gap": null
+      }
+    },
+    {
+      "id": "D124",
+      "kind": "sense",
+      "input": {
+        "sentence": "Regular investment can sustain growth in the local economy.",
+        "word": "sustain"
+      },
+      "gold": "sustain.continue",
+      "expected": {
+        "status": "answer",
+        "reason": null,
+        "sense": "sustain.continue",
+        "cues": [
+          {
+            "word": "growth",
+            "index": 4,
+            "delta": 1.86183518271
+          },
+          {
+            "word": "investment",
+            "index": 1,
+            "delta": 1.456370074602
+          }
+        ],
+        "scores": [
+          -59.207223865062,
+          -63.581624335777
+        ],
+        "gap": 4.374400470715,
+        "floor": 0.4
+      }
+    },
+    {
+      "id": "D125",
+      "kind": "sense",
+      "input": {
+        "sentence": "Coastal farms may sustain serious damage during winter storms.",
+        "word": "sustain"
+      },
+      "gold": "sustain.suffer",
+      "expected": {
+        "status": "answer",
+        "reason": null,
+        "sense": "sustain.suffer",
+        "cues": [
+          {
+            "word": "damage",
+            "index": 5,
+            "delta": -4.766206193471
+          },
+          {
+            "word": "during",
+            "index": 6,
+            "delta": -2.044403684939
+          }
+        ],
+        "scores": [
+          -48.758270260814,
+          -40.030985604429
+        ],
+        "gap": -8.727284656385,
+        "floor": 0.4
+      }
+    },
+    {
+      "id": "D126",
+      "kind": "fragment",
+      "input": {
+        "sentence": "sustain.",
+        "word": "sustain"
+      },
+      "gold": null,
+      "expected": {
+        "status": "abstain",
+        "reason": "no-context",
+        "sense": null,
+        "cues": [],
+        "scores": null,
+        "gap": null
+      }
+    },
+    {
+      "id": "D127",
+      "kind": "sense",
+      "input": {
+        "sentence": "A sudden change in the weather interrupted our picnic.",
+        "word": "change"
+      },
+      "gold": "change.shift",
+      "expected": {
+        "status": "answer",
+        "reason": null,
+        "sense": "change.shift",
+        "cues": [
+          {
+            "word": "A",
+            "index": 0,
+            "delta": 3.525865840767
+          },
+          {
+            "word": "sudden",
+            "index": 1,
+            "delta": 2.121222340978
+          }
+        ],
+        "scores": [
+          -47.209273519479,
+          -52.921971800123
+        ],
+        "gap": 5.712698280644,
+        "floor": 0.4
+      }
+    },
+    {
+      "id": "D128",
+      "kind": "sense",
+      "input": {
+        "sentence": "The cashier gave me my change and a paper receipt.",
+        "word": "change"
+      },
+      "gold": "change.money",
+      "expected": {
+        "status": "answer",
+        "reason": null,
+        "sense": "change.money",
+        "cues": [
+          {
+            "word": "my",
+            "index": 4,
+            "delta": -3.659521174814
+          },
+          {
+            "word": "The",
+            "index": 0,
+            "delta": -1.136613406847
+          }
+        ],
+        "scores": [
+          -45.965806479966,
+          -38.312438100828
+        ],
+        "gap": -7.653368379138,
+        "floor": 0.4
+      }
+    },
+    {
+      "id": "D129",
+      "kind": "fragment",
+      "input": {
+        "sentence": "change.",
+        "word": "change"
+      },
+      "gold": null,
+      "expected": {
+        "status": "abstain",
+        "reason": "no-context",
+        "sense": null,
+        "cues": [],
+        "scores": null,
+        "gap": null
+      }
+    },
+    {
+      "id": "D130",
+      "kind": "sense",
+      "input": {
+        "sentence": "The map shows the exact position of the boat at noon.",
+        "word": "position"
+      },
+      "gold": "position.place",
+      "expected": {
+        "status": "answer",
+        "reason": null,
+        "sense": "position.place",
+        "cues": [
+          {
+            "word": "of",
+            "index": 6,
+            "delta": 2.54218964258
+          },
+          {
+            "word": "the",
+            "index": 7,
+            "delta": 2.380739660272
+          }
+        ],
+        "scores": [
+          -46.376987914252,
+          -55.149144284048
+        ],
+        "gap": 8.772156369796,
+        "floor": 0.4
+      }
+    },
+    {
+      "id": "D131",
+      "kind": "sense",
+      "input": {
+        "sentence": "The mayor defended her position on new housing taxes.",
+        "word": "position"
+      },
+      "gold": "position.stance",
+      "expected": {
+        "status": "answer",
+        "reason": null,
+        "sense": "position.stance",
+        "cues": [
+          {
+            "word": "on",
+            "index": 5,
+            "delta": -3.097054310938
+          },
+          {
+            "word": "new",
+            "index": 6,
+            "delta": -0.684916681424
+          }
+        ],
+        "scores": [
+          -32.688367560376,
+          -29.28046370688
+        ],
+        "gap": -3.407903853496,
+        "floor": 0.4
+      }
+    },
+    {
+      "id": "D132",
+      "kind": "fragment",
+      "input": {
+        "sentence": "position.",
+        "word": "position"
+      },
+      "gold": null,
+      "expected": {
+        "status": "abstain",
+        "reason": "no-context",
+        "sense": null,
+        "cues": [],
+        "scores": null,
+        "gap": null
+      }
+    },
+    {
+      "id": "D133",
+      "kind": "sense",
+      "input": {
+        "sentence": "Our passports are safe in a secure hotel locker.",
+        "word": "secure"
+      },
+      "gold": "secure.safe",
+      "expected": {
+        "status": "answer",
+        "reason": null,
+        "sense": "secure.safe",
+        "cues": [
+          {
+            "word": "a",
+            "index": 5,
+            "delta": 2.659306478013
+          },
+          {
+            "word": "in",
+            "index": 4,
+            "delta": 2.17379866223
+          }
+        ],
+        "scores": [
+          -47.246124291154,
+          -55.598536578778
+        ],
+        "gap": 8.352412287624,
+        "floor": 0.4
+      }
+    },
+    {
+      "id": "D134",
+      "kind": "sense",
+      "input": {
+        "sentence": "The team hopes to secure funding for a research project.",
+        "word": "secure"
+      },
+      "gold": "secure.get",
+      "expected": {
+        "status": "answer",
+        "reason": null,
+        "sense": "secure.get",
+        "cues": [
+          {
+            "word": "to",
+            "index": 3,
+            "delta": -4.878922387003
+          },
+          {
+            "word": "hopes",
+            "index": 2,
+            "delta": -2.102867456786
+          }
+        ],
+        "scores": [
+          -62.678434333259,
+          -54.230436421389
+        ],
+        "gap": -8.44799791187,
+        "floor": 0.4
+      }
+    },
+    {
+      "id": "D135",
+      "kind": "fragment",
+      "input": {
+        "sentence": "secure.",
+        "word": "secure"
+      },
+      "gold": null,
+      "expected": {
+        "status": "abstain",
+        "reason": "no-context",
+        "sense": null,
+        "cues": [],
+        "scores": null,
+        "gap": null
+      }
+    },
+    {
+      "id": "D136",
+      "kind": "sense",
+      "input": {
+        "sentence": "My silver watch stopped working during the train ride.",
+        "word": "watch"
+      },
+      "gold": "watch.clock",
+      "expected": {
+        "status": "answer",
+        "reason": null,
+        "sense": "watch.clock",
+        "cues": [
+          {
+            "word": "My",
+            "index": 0,
+            "delta": 2.658826848079
+          },
+          {
+            "word": "silver",
+            "index": 1,
+            "delta": 1.406063879584
+          }
+        ],
+        "scores": [
+          -38.853757545755,
+          -41.9237982346
+        ],
+        "gap": 3.070040688845,
+        "floor": 0.4
+      }
+    },
+    {
+      "id": "D137",
+      "kind": "sense",
+      "input": {
+        "sentence": "Families often watch football games on television together.",
+        "word": "watch"
+      },
+      "gold": "watch.look",
+      "expected": {
+        "status": "answer",
+        "reason": null,
+        "sense": "watch.look",
+        "cues": [
+          {
+            "word": "football",
+            "index": 3,
+            "delta": -1.366524842656
+          },
+          {
+            "word": "together",
+            "index": 7,
+            "delta": -0.683262421328
+          }
+        ],
+        "scores": [
+          -25.61429679174,
+          -24.267541467548
+        ],
+        "gap": -1.346755324192,
+        "floor": 0.4
+      }
+    },
+    {
+      "id": "D138",
+      "kind": "fragment",
+      "input": {
+        "sentence": "watch.",
+        "word": "watch"
+      },
+      "gold": null,
+      "expected": {
+        "status": "abstain",
+        "reason": "no-context",
+        "sense": null,
+        "cues": [],
+        "scores": null,
+        "gap": null
+      }
+    },
+    {
+      "id": "D139",
+      "kind": "sense",
+      "input": {
+        "sentence": "The apartment was in a poor state after the storm.",
+        "word": "state"
+      },
+      "gold": "state.condition",
+      "expected": {
+        "status": "answer",
+        "reason": null,
+        "sense": "state.condition",
+        "cues": [
+          {
+            "word": "a",
+            "index": 4,
+            "delta": 5.206180039554
+          },
+          {
+            "word": "the",
+            "index": 8,
+            "delta": 2.193205959566
+          }
+        ],
+        "scores": [
+          -34.963900548286,
+          -45.732866505442
+        ],
+        "gap": 10.768965957156,
+        "floor": 1
+      }
+    },
+    {
+      "id": "D140",
+      "kind": "sense",
+      "input": {
+        "sentence": "Please state your full name and date of arrival.",
+        "word": "state"
+      },
+      "gold": "state.say",
+      "expected": {
+        "status": "answer",
+        "reason": null,
+        "sense": "state.say",
+        "cues": [
+          {
+            "word": "your",
+            "index": 2,
+            "delta": -2.877148569232
+          },
+          {
+            "word": "Please",
+            "index": 0,
+            "delta": -2.759365533574
+          }
+        ],
+        "scores": [
+          -55.314669677549,
+          -48.548062736602
+        ],
+        "gap": -6.766606940947,
+        "floor": 0.4
+      }
+    },
+    {
+      "id": "D141",
+      "kind": "fragment",
+      "input": {
+        "sentence": "state.",
+        "word": "state"
+      },
+      "gold": null,
+      "expected": {
+        "status": "abstain",
+        "reason": "no-context",
+        "sense": null,
+        "cues": [],
+        "scores": null,
+        "gap": null
+      }
+    },
+    {
+      "id": "D142",
+      "kind": "sense",
+      "input": {
+        "sentence": "Teachers use stories to engage students in class discussions.",
+        "word": "engage"
+      },
+      "gold": "engage.involve",
+      "expected": {
+        "status": "answer",
+        "reason": null,
+        "sense": "engage.involve",
+        "cues": [
+          {
+            "word": "in",
+            "index": 6,
+            "delta": 6.248601510895
+          },
+          {
+            "word": "students",
+            "index": 5,
+            "delta": 2.794653563848
+          }
+        ],
+        "scores": [
+          -60.050778792245,
+          -72.846099049983
+        ],
+        "gap": 12.795320257738,
+        "floor": 0.4
+      }
+    },
+    {
+      "id": "D143",
+      "kind": "sense",
+      "input": {
+        "sentence": "Our firm decided to engage an independent lawyer for the deal.",
+        "word": "engage"
+      },
+      "gold": "engage.hire",
+      "expected": {
+        "status": "answer",
+        "reason": null,
+        "sense": "engage.hire",
+        "cues": [
+          {
+            "word": "an",
+            "index": 5,
+            "delta": -3.19681098326
+          },
+          {
+            "word": "the",
+            "index": 9,
+            "delta": -2.29155267219
+          }
+        ],
+        "scores": [
+          -53.461404571401,
+          -43.67295716307
+        ],
+        "gap": -9.788447408331,
+        "floor": 0.4
+      }
+    },
+    {
+      "id": "D144",
+      "kind": "fragment",
+      "input": {
+        "sentence": "engage.",
+        "word": "engage"
+      },
+      "gold": null,
+      "expected": {
+        "status": "abstain",
+        "reason": "no-context",
+        "sense": null,
+        "cues": [],
+        "scores": null,
+        "gap": null
+      }
+    },
+    {
+      "id": "D145",
+      "kind": "sense",
+      "input": {
+        "sentence": "The carpenter cut a long wooden board for the shelf.",
+        "word": "board"
+      },
+      "gold": "board.panel",
+      "expected": {
+        "status": "answer",
+        "reason": null,
+        "sense": "board.panel",
+        "cues": [
+          {
+            "word": "wooden",
+            "index": 5,
+            "delta": 2.738746967264
+          },
+          {
+            "word": "the",
+            "index": 8,
+            "delta": 2.168202108795
+          }
+        ],
+        "scores": [
+          -52.91315682335,
+          -60.369793350689
+        ],
+        "gap": 7.456636527339,
+        "floor": 0.4
+      }
+    },
+    {
+      "id": "D146",
+      "kind": "sense",
+      "input": {
+        "sentence": "The company board voted to appoint a new director.",
+        "word": "board"
+      },
+      "gold": "board.committee",
+      "expected": {
+        "status": "answer",
+        "reason": null,
+        "sense": "board.committee",
+        "cues": [
+          {
+            "word": "company",
+            "index": 1,
+            "delta": -2.518748404764
+          },
+          {
+            "word": "voted",
+            "index": 3,
+            "delta": -2.231066332312
+          }
+        ],
+        "scores": [
+          -55.865186639518,
+          -51.233441225593
+        ],
+        "gap": -4.631745413925,
+        "floor": 0.4
+      }
+    },
+    {
+      "id": "D147",
+      "kind": "fragment",
+      "input": {
+        "sentence": "board.",
+        "word": "board"
+      },
+      "gold": null,
+      "expected": {
+        "status": "abstain",
+        "reason": "no-context",
+        "sense": null,
+        "cues": [],
+        "scores": null,
+        "gap": null
+      }
+    },
+    {
+      "id": "D148",
+      "kind": "sense",
+      "input": {
+        "sentence": "The summer term begins after the school holidays.",
+        "word": "term"
+      },
+      "gold": "term.semester",
+      "expected": {
+        "status": "answer",
+        "reason": null,
+        "sense": "term.semester",
+        "cues": [
+          {
+            "word": "school",
+            "index": 6,
+            "delta": 1.438511443102
+          },
+          {
+            "word": "begins",
+            "index": 3,
+            "delta": 0.745364262542
+          }
+        ],
+        "scores": [
+          -23.004993169135,
+          -25.756919964353
+        ],
+        "gap": 2.751926795218,
+        "floor": 0.4
+      }
+    },
+    {
+      "id": "D149",
+      "kind": "sense",
+      "input": {
+        "sentence": "A dictionary explains the meaning of each scientific term.",
+        "word": "term"
+      },
+      "gold": "term.expression",
+      "expected": {
+        "status": "answer",
+        "reason": null,
+        "sense": "term.expression",
+        "cues": [
+          {
+            "word": "each",
+            "index": 6,
+            "delta": -1.399643232813
+          },
+          {
+            "word": "A",
+            "index": 0,
+            "delta": -1.334077279138
+          }
+        ],
+        "scores": [
+          -57.191189600653,
+          -51.570826860078
+        ],
+        "gap": -5.620362740575,
+        "floor": 0.4
+      }
+    },
+    {
+      "id": "D150",
+      "kind": "fragment",
+      "input": {
+        "sentence": "term.",
+        "word": "term"
+      },
+      "gold": null,
+      "expected": {
+        "status": "abstain",
+        "reason": "no-context",
+        "sense": null,
+        "cues": [],
+        "scores": null,
+        "gap": null
+      }
+    },
+    {
+      "id": "D151",
+      "kind": "sense",
+      "input": {
+        "sentence": "Students acquire useful language skills through regular reading.",
+        "word": "acquire"
+      },
+      "gold": "acquire.learn",
+      "expected": {
+        "status": "answer",
+        "reason": null,
+        "sense": "acquire.learn",
+        "cues": [
+          {
+            "word": "Students",
+            "index": 0,
+            "delta": 3.201965514949
+          },
+          {
+            "word": "skills",
+            "index": 4,
+            "delta": 2.668065978159
+          }
+        ],
+        "scores": [
+          -29.151751087429,
+          -38.796868345428
+        ],
+        "gap": 9.645117257999,
+        "floor": 0.4
+      }
+    },
+    {
+      "id": "D152",
+      "kind": "sense",
+      "input": {
+        "sentence": "The company hopes to acquire a smaller business abroad.",
+        "word": "acquire"
+      },
+      "gold": "acquire.purchase",
+      "expected": {
+        "status": "answer",
+        "reason": null,
+        "sense": "acquire.purchase",
+        "cues": [
+          {
+            "word": "to",
+            "index": 3,
+            "delta": -3.685587056716
+          },
+          {
+            "word": "a",
+            "index": 5,
+            "delta": -3.638581014342
+          }
+        ],
+        "scores": [
+          -65.716643019928,
+          -51.351269984734
+        ],
+        "gap": -14.365373035194,
+        "floor": 0.4
+      }
+    },
+    {
+      "id": "D153",
+      "kind": "fragment",
+      "input": {
+        "sentence": "acquire.",
+        "word": "acquire"
+      },
+      "gold": null,
+      "expected": {
+        "status": "abstain",
+        "reason": "no-context",
+        "sense": null,
+        "cues": [],
+        "scores": null,
+        "gap": null
+      }
+    },
+    {
+      "id": "D154",
+      "kind": "sense",
+      "input": {
+        "sentence": "The last train pulled into the station before midnight.",
+        "word": "train"
+      },
+      "gold": "train.rail",
+      "expected": {
+        "status": "answer",
+        "reason": null,
+        "sense": "train.rail",
+        "cues": [
+          {
+            "word": "The",
+            "index": 0,
+            "delta": 2.919569356738
+          },
+          {
+            "word": "pulled",
+            "index": 3,
+            "delta": 2.226422176178
+          }
+        ],
+        "scores": [
+          -57.636273714928,
+          -66.755657854699
+        ],
+        "gap": 9.119384139771,
+        "floor": 0.4
+      }
+    },
+    {
+      "id": "D155",
+      "kind": "sense",
+      "input": {
+        "sentence": "Senior staff train new employees to serve customers.",
+        "word": "train"
+      },
+      "gold": "train.teach",
+      "expected": {
+        "status": "answer",
+        "reason": null,
+        "sense": "train.teach",
+        "cues": [
+          {
+            "word": "staff",
+            "index": 1,
+            "delta": -1.762561870385
+          },
+          {
+            "word": "new",
+            "index": 3,
+            "delta": -1.762561870385
+          }
+        ],
+        "scores": [
+          -49.724420347662,
+          -44.203568070882
+        ],
+        "gap": -5.52085227678,
+        "floor": 0.4
+      }
+    },
+    {
+      "id": "D156",
+      "kind": "fragment",
+      "input": {
+        "sentence": "train.",
+        "word": "train"
+      },
+      "gold": null,
+      "expected": {
+        "status": "abstain",
+        "reason": "no-context",
+        "sense": null,
+        "cues": [],
+        "scores": null,
+        "gap": null
+      }
+    },
+    {
+      "id": "D157",
+      "kind": "sense",
+      "input": {
+        "sentence": "Officials claim that the new bridge will reduce traffic.",
+        "word": "claim"
+      },
+      "gold": "claim.assert",
+      "expected": {
+        "status": "answer",
+        "reason": null,
+        "sense": "claim.assert",
+        "cues": [
+          {
+            "word": "that",
+            "index": 2,
+            "delta": 3.307218261494
+          },
+          {
+            "word": "the",
+            "index": 3,
+            "delta": 1.554679505419
+          }
+        ],
+        "scores": [
+          -36.739304514156,
+          -43.525475405236
+        ],
+        "gap": 6.78617089108,
+        "floor": 0.4
+      }
+    },
+    {
+      "id": "D158",
+      "kind": "sense",
+      "input": {
+        "sentence": "Passengers may claim a refund for long delays.",
+        "word": "claim"
+      },
+      "gold": "claim.request",
+      "expected": {
+        "status": "answer",
+        "reason": null,
+        "sense": "claim.request",
+        "cues": [
+          {
+            "word": "may",
+            "index": 1,
+            "delta": -2.80202932127
+          },
+          {
+            "word": "a",
+            "index": 3,
+            "delta": -1.744239027122
+          }
+        ],
+        "scores": [
+          -37.192022507114,
+          -30.654655053668
+        ],
+        "gap": -6.537367453446,
+        "floor": 0.4
+      }
+    },
+    {
+      "id": "D159",
+      "kind": "fragment",
+      "input": {
+        "sentence": "claim.",
+        "word": "claim"
+      },
+      "gold": null,
+      "expected": {
+        "status": "abstain",
+        "reason": "no-context",
+        "sense": null,
+        "cues": [],
+        "scores": null,
+        "gap": null
+      }
+    },
+    {
+      "id": "D160",
+      "kind": "sense",
+      "input": {
+        "sentence": "Local drivers deliver fresh bread to our office every morning.",
+        "word": "deliver"
+      },
+      "gold": "deliver.bring",
+      "expected": {
+        "status": "answer",
+        "reason": null,
+        "sense": "deliver.bring",
+        "cues": [
+          {
+            "word": "Local",
+            "index": 0,
+            "delta": 1.901287640048
+          },
+          {
+            "word": "drivers",
+            "index": 1,
+            "delta": 1.49582253194
+          }
+        ],
+        "scores": [
+          -66.94100410405,
+          -74.322005569792
+        ],
+        "gap": 7.381001465742,
+        "floor": 0.4
+      }
+    },
+    {
+      "id": "D161",
+      "kind": "sense",
+      "input": {
+        "sentence": "The professor will deliver a speech at our graduation ceremony.",
+        "word": "deliver"
+      },
+      "gold": "deliver.speak",
+      "expected": {
+        "status": "answer",
+        "reason": null,
+        "sense": "deliver.speak",
+        "cues": [
+          {
+            "word": "a",
+            "index": 4,
+            "delta": -2.773874917761
+          },
+          {
+            "word": "speech",
+            "index": 5,
+            "delta": -2.375378478968
+          }
+        ],
+        "scores": [
+          -57.120018530719,
+          -47.986315883261
+        ],
+        "gap": -9.133702647458,
+        "floor": 0.4
+      }
+    },
+    {
+      "id": "D162",
+      "kind": "fragment",
+      "input": {
+        "sentence": "deliver.",
+        "word": "deliver"
+      },
+      "gold": null,
+      "expected": {
+        "status": "abstain",
+        "reason": "no-context",
+        "sense": null,
+        "cues": [],
+        "scores": null,
+        "gap": null
+      }
+    },
+    {
+      "id": "D163",
+      "kind": "sense",
+      "input": {
+        "sentence": "I borrowed a history book from the college library.",
+        "word": "book"
+      },
+      "gold": "book.volume",
+      "expected": {
+        "status": "answer",
+        "reason": null,
+        "sense": "book.volume",
+        "cues": [
+          {
+            "word": "a",
+            "index": 2,
+            "delta": 2.316472353764
+          },
+          {
+            "word": "history",
+            "index": 3,
+            "delta": 1.446701637526
+          }
+        ],
+        "scores": [
+          -35.694547269623,
+          -41.185940964923
+        ],
+        "gap": 5.4913936953,
+        "floor": 0.4
+      }
+    },
+    {
+      "id": "D164",
+      "kind": "sense",
+      "input": {
+        "sentence": "We should book two hotel rooms for the coming weekend.",
+        "word": "book"
+      },
+      "gold": "book.reserve",
+      "expected": {
+        "status": "answer",
+        "reason": null,
+        "sense": "book.reserve",
+        "cues": [
+          {
+            "word": "should",
+            "index": 1,
+            "delta": -2.424499373382
+          },
+          {
+            "word": "for",
+            "index": 6,
+            "delta": -0.886087093671
+          }
+        ],
+        "scores": [
+          -29.677899521804,
+          -25.985887578878
+        ],
+        "gap": -3.692011942926,
+        "floor": 0.4
+      }
+    },
+    {
+      "id": "D165",
+      "kind": "fragment",
+      "input": {
+        "sentence": "book.",
+        "word": "book"
+      },
+      "gold": null,
+      "expected": {
+        "status": "abstain",
+        "reason": "no-context",
+        "sense": null,
+        "cues": [],
+        "scores": null,
+        "gap": null
+      }
+    },
+    {
+      "id": "D166",
+      "kind": "sense",
+      "input": {
+        "sentence": "Use this ruler to measure the length of the desk.",
+        "word": "measure"
+      },
+      "gold": "measure.quantify",
+      "expected": {
+        "status": "answer",
+        "reason": null,
+        "sense": "measure.quantify",
+        "cues": [
+          {
+            "word": "the",
+            "index": 5,
+            "delta": 2.793862039462
+          },
+          {
+            "word": "of",
+            "index": 7,
+            "delta": 2.102737104283
+          }
+        ],
+        "scores": [
+          -54.610783054013,
+          -64.297315603204
+        ],
+        "gap": 9.686532549191,
+        "floor": 0.4
+      }
+    },
+    {
+      "id": "D167",
+      "kind": "sense",
+      "input": {
+        "sentence": "The council introduced a new safety measure near schools.",
+        "word": "measure"
+      },
+      "gold": "measure.action",
+      "expected": {
+        "status": "answer",
+        "reason": null,
+        "sense": "measure.action",
+        "cues": [
+          {
+            "word": "safety",
+            "index": 5,
+            "delta": -3.172284699662
+          },
+          {
+            "word": "new",
+            "index": 4,
+            "delta": -2.661459075896
+          }
+        ],
+        "scores": [
+          -60.610696655608,
+          -49.860970526292
+        ],
+        "gap": -10.749726129316,
+        "floor": 0.4
+      }
+    },
+    {
+      "id": "D168",
+      "kind": "fragment",
+      "input": {
+        "sentence": "measure.",
+        "word": "measure"
+      },
+      "gold": null,
+      "expected": {
+        "status": "abstain",
+        "reason": "no-context",
+        "sense": null,
+        "cues": [],
+        "scores": null,
+        "gap": null
+      }
+    },
+    {
+      "id": "D169",
+      "kind": "sense",
+      "input": {
+        "sentence": "Officials may impose a fine on companies that break the law.",
+        "word": "impose"
+      },
+      "gold": "impose.enforce",
+      "expected": {
+        "status": "answer",
+        "reason": null,
+        "sense": "impose.enforce",
+        "cues": [
+          {
+            "word": "Officials",
+            "index": 0,
+            "delta": 3.229256626826
+          },
+          {
+            "word": "a",
+            "index": 3,
+            "delta": 2.823791518716
+          }
+        ],
+        "scores": [
+          -47.982980424821,
+          -59.289768463831
+        ],
+        "gap": 11.30678803901,
+        "floor": 0.4
+      }
+    },
+    {
+      "id": "D170",
+      "kind": "sense",
+      "input": {
+        "sentence": "I hate to impose on my friends by asking for another ride.",
+        "word": "impose"
+      },
+      "gold": "impose.burden",
+      "expected": {
+        "status": "answer",
+        "reason": null,
+        "sense": "impose.burden",
+        "cues": [
+          {
+            "word": "on",
+            "index": 4,
+            "delta": -3.821890362582
+          },
+          {
+            "word": "hate",
+            "index": 1,
+            "delta": -2.146021780858
+          }
+        ],
+        "scores": [
+          -70.56536645732,
+          -56.615177656715
+        ],
+        "gap": -13.950188800605,
+        "floor": 0.4
+      }
+    },
+    {
+      "id": "D171",
+      "kind": "fragment",
+      "input": {
+        "sentence": "impose.",
+        "word": "impose"
+      },
+      "gold": null,
+      "expected": {
+        "status": "abstain",
+        "reason": "no-context",
+        "sense": null,
+        "cues": [],
+        "scores": null,
+        "gap": null
+      }
+    },
+    {
+      "id": "D172",
+      "kind": "sense",
+      "input": {
+        "sentence": "Our office keeps a written record of every payment.",
+        "word": "record"
+      },
+      "gold": "record.entry",
+      "expected": {
+        "status": "answer",
+        "reason": null,
+        "sense": "record.entry",
+        "cues": [
+          {
+            "word": "of",
+            "index": 6,
+            "delta": 5.284275138251
+          },
+          {
+            "word": "every",
+            "index": 7,
+            "delta": 2.709756329772
+          }
+        ],
+        "scores": [
+          -47.867144723678,
+          -58.226578535577
+        ],
+        "gap": 10.359433811899,
+        "floor": 0.4
+      }
+    },
+    {
+      "id": "D173",
+      "kind": "sense",
+      "input": {
+        "sentence": "The runner broke the world record during the final race.",
+        "word": "record"
+      },
+      "gold": "record.best",
+      "expected": {
+        "status": "answer",
+        "reason": null,
+        "sense": "record.best",
+        "cues": [
+          {
+            "word": "world",
+            "index": 4,
+            "delta": -2.260056969802
+          },
+          {
+            "word": "broke",
+            "index": 2,
+            "delta": -2.228640773569
+          }
+        ],
+        "scores": [
+          -59.629096286409,
+          -50.872346202405
+        ],
+        "gap": -8.756750084004,
+        "floor": 0.4
+      }
+    },
+    {
+      "id": "D174",
+      "kind": "fragment",
+      "input": {
+        "sentence": "record.",
+        "word": "record"
+      },
+      "gold": null,
+      "expected": {
+        "status": "abstain",
+        "reason": "no-context",
+        "sense": null,
+        "cues": [],
+        "scores": null,
+        "gap": null
+      }
+    },
+    {
+      "id": "D175",
+      "kind": "sense",
+      "input": {
+        "sentence": "The speaker made a brief reference to the election.",
+        "word": "reference"
+      },
+      "gold": "reference.mention",
+      "expected": {
+        "status": "answer",
+        "reason": null,
+        "sense": "reference.mention",
+        "cues": [
+          {
+            "word": "to",
+            "index": 6,
+            "delta": 5.130097311068
+          },
+          {
+            "word": "brief",
+            "index": 4,
+            "delta": 2.068785391868
+          }
+        ],
+        "scores": [
+          -52.346361649417,
+          -62.978991984105
+        ],
+        "gap": 10.632630334688,
+        "floor": 0.4
+      }
+    },
+    {
+      "id": "D176",
+      "kind": "sense",
+      "input": {
+        "sentence": "This book reference needs both the author and the publication date.",
+        "word": "reference"
+      },
+      "gold": "reference.source",
+      "expected": {
+        "status": "answer",
+        "reason": null,
+        "sense": "reference.source",
+        "cues": [
+          {
+            "word": "book",
+            "index": 1,
+            "delta": -3.306493015816
+          },
+          {
+            "word": "author",
+            "index": 6,
+            "delta": -1.855979061962
+          }
+        ],
+        "scores": [
+          -65.762815611731,
+          -54.499106967909
+        ],
+        "gap": -11.263708643822,
+        "floor": 0.4
+      }
+    },
+    {
+      "id": "D177",
+      "kind": "fragment",
+      "input": {
+        "sentence": "reference.",
+        "word": "reference"
+      },
+      "gold": null,
+      "expected": {
+        "status": "abstain",
+        "reason": "no-context",
+        "sense": null,
+        "cues": [],
+        "scores": null,
+        "gap": null
+      }
+    },
+    {
+      "id": "D178",
+      "kind": "sense",
+      "input": {
+        "sentence": "Both companies signed a contract for the new factory.",
+        "word": "contract"
+      },
+      "gold": "contract.agreement",
+      "expected": {
+        "status": "answer",
+        "reason": null,
+        "sense": "contract.agreement",
+        "cues": [
+          {
+            "word": "a",
+            "index": 3,
+            "delta": 2.936362516061
+          },
+          {
+            "word": "for",
+            "index": 5,
+            "delta": 2.782211836234
+          }
+        ],
+        "scores": [
+          -44.989272838912,
+          -54.356245909169
+        ],
+        "gap": 9.366973070257,
+        "floor": 0.4
+      }
+    },
+    {
+      "id": "D179",
+      "kind": "sense",
+      "input": {
+        "sentence": "Metal wires contract slightly when the air turns cold.",
+        "word": "contract"
+      },
+      "gold": "contract.shrink",
+      "expected": {
+        "status": "answer",
+        "reason": null,
+        "sense": "contract.shrink",
+        "cues": [
+          {
+            "word": "slightly",
+            "index": 3,
+            "delta": -2.187601463342
+          },
+          {
+            "word": "when",
+            "index": 4,
+            "delta": -1.786947912231
+          }
+        ],
+        "scores": [
+          -55.593875741657,
+          -48.405603356582
+        ],
+        "gap": -7.188272385075,
+        "floor": 0.4
+      }
+    },
+    {
+      "id": "D180",
+      "kind": "fragment",
+      "input": {
+        "sentence": "contract.",
+        "word": "contract"
+      },
+      "gold": null,
+      "expected": {
+        "status": "abstain",
+        "reason": "no-context",
+        "sense": null,
+        "cues": [],
+        "scores": null,
+        "gap": null
+      }
+    },
+    {
+      "id": "D181",
+      "kind": "challenge",
+      "input": {
+        "sentence": "I subscribed after reading the July issue of that magazine.",
+        "word": "issue"
+      },
+      "gold": "issue.edition",
+      "expected": {
+        "status": "abstain",
+        "reason": "low-margin",
+        "sense": null,
+        "cues": [],
+        "scores": [
+          -31.179205138333,
+          -31.210766087214
+        ],
+        "gap": 0.031560948881,
+        "floor": 1
+      }
+    },
+    {
+      "id": "D182",
+      "kind": "challenge",
+      "input": {
+        "sentence": "The new survey may yield valuable information about readers.",
+        "word": "yield"
+      },
+      "gold": "yield.produce",
+      "expected": {
+        "status": "abstain",
+        "reason": "low-margin",
+        "sense": null,
+        "cues": [],
+        "scores": [
+          -22.305866239548,
+          -21.91203546951
+        ],
+        "gap": -0.393830770038,
+        "floor": 1
+      }
+    },
+    {
+      "id": "D183",
+      "kind": "challenge",
+      "input": {
+        "sentence": "She made a strong point during the debate on tuition.",
+        "word": "point"
+      },
+      "gold": "point.idea",
+      "expected": {
+        "status": "answer",
+        "reason": null,
+        "sense": "point.location",
+        "cues": [
+          {
+            "word": "the",
+            "index": 6,
+            "delta": -2.246300218794
+          },
+          {
+            "word": "on",
+            "index": 8,
+            "delta": -1.350518187955
+          }
+        ],
+        "scores": [
+          -47.139894063643,
+          -45.734414503606
+        ],
+        "gap": -1.405479560037,
+        "floor": 1
+      }
+    },
+    {
+      "id": "D184",
+      "kind": "challenge",
+      "input": {
+        "sentence": "These new rules concern only visitors to the library.",
+        "word": "concern"
+      },
+      "gold": "concern.involve",
+      "expected": {
+        "status": "abstain",
+        "reason": "low-margin",
+        "sense": null,
+        "cues": [],
+        "scores": [
+          -29.240551695921,
+          -29.283145344754
+        ],
+        "gap": 0.042593648833,
+        "floor": 0.4
+      }
+    },
+    {
+      "id": "D185",
+      "kind": "guard",
+      "input": {
+        "sentence": "There was interest.",
+        "word": "interest"
+      },
+      "gold": null,
+      "expected": {
+        "status": "abstain",
+        "reason": "no-context",
+        "sense": null,
+        "cues": [],
+        "scores": null,
+        "gap": null
+      }
+    },
+    {
+      "id": "D186",
+      "kind": "guard",
+      "input": {
+        "sentence": "The plant.",
+        "word": "plant"
+      },
+      "gold": null,
+      "expected": {
+        "status": "abstain",
+        "reason": "no-context",
+        "sense": null,
+        "cues": [],
+        "scores": null,
+        "gap": null
+      }
+    },
+    {
+      "id": "D187",
+      "kind": "guard",
+      "input": {
+        "sentence": "That issue?",
+        "word": "issue"
+      },
+      "gold": null,
+      "expected": {
+        "status": "abstain",
+        "reason": "no-context",
+        "sense": null,
+        "cues": [],
+        "scores": null,
+        "gap": null
+      }
+    },
+    {
+      "id": "D188",
+      "kind": "guard",
+      "input": {
+        "sentence": "They acted in the public interest yesterday.",
+        "word": "interest"
+      },
+      "gold": null,
+      "expected": {
+        "status": "abstain",
+        "reason": "outside-senses",
+        "sense": null,
+        "cues": [],
+        "scores": null,
+        "gap": null
+      }
+    },
+    {
+      "id": "D189",
+      "kind": "guard",
+      "input": {
+        "sentence": "The electric current stopped when they unplugged the lamp.",
+        "word": "current"
+      },
+      "gold": null,
+      "expected": {
+        "status": "abstain",
+        "reason": "outside-senses",
+        "sense": null,
+        "cues": [],
+        "scores": null,
+        "gap": null
+      }
+    },
+    {
+      "id": "D190",
+      "kind": "guard",
+      "input": {
+        "sentence": "Start each sentence with a capital letter please.",
+        "word": "capital"
+      },
+      "gold": null,
+      "expected": {
+        "status": "abstain",
+        "reason": "outside-senses",
+        "sense": null,
+        "cues": [],
+        "scores": null,
+        "gap": null
+      }
+    },
+    {
+      "id": "D191",
+      "kind": "guard",
+      "input": {
+        "sentence": "Our hospital opened a blood bank last spring.",
+        "word": "bank"
+      },
+      "gold": null,
+      "expected": {
+        "status": "abstain",
+        "reason": "outside-senses",
+        "sense": null,
+        "cues": [],
+        "scores": null,
+        "gap": null
+      }
+    },
+    {
+      "id": "D192",
+      "kind": "guard",
+      "input": {
+        "sentence": "They might charge him with theft at the station.",
+        "word": "charge"
+      },
+      "gold": null,
+      "expected": {
+        "status": "abstain",
+        "reason": "outside-senses",
+        "sense": null,
+        "cues": [],
+        "scores": null,
+        "gap": null
+      }
+    },
+    {
+      "id": "D193",
+      "kind": "guard",
+      "input": {
+        "sentence": "The camera needs new batteries.",
+        "word": "camera"
+      },
+      "gold": null,
+      "expected": {
+        "status": "abstain",
+        "reason": "unsupported",
+        "sense": null,
+        "cues": [],
+        "scores": null,
+        "gap": null
+      }
+    },
+    {
+      "id": "D194",
+      "kind": "guard",
+      "input": {
+        "sentence": "An apple fell from the tree.",
+        "word": "apple"
+      },
+      "gold": null,
+      "expected": {
+        "status": "abstain",
+        "reason": "unsupported",
+        "sense": null,
+        "cues": [],
+        "scores": null,
+        "gap": null
+      }
+    },
+    {
+      "id": "D195",
+      "kind": "guard",
+      "input": {
+        "sentence": "We read three stories at school.",
+        "word": "interest"
+      },
+      "gold": null,
+      "expected": {
+        "status": "abstain",
+        "reason": "missing-target",
+        "sense": null,
+        "cues": [],
+        "scores": null,
+        "gap": null
+      }
+    },
+    {
+      "id": "D196",
+      "kind": "guard",
+      "input": {
+        "sentence": "Interest in interest rates has grown.",
+        "word": "interest"
+      },
+      "gold": null,
+      "expected": {
+        "status": "abstain",
+        "reason": "ambiguous-target",
+        "sense": null,
+        "cues": [],
+        "scores": null,
+        "gap": null
+      }
+    },
+    {
+      "id": "D197",
+      "kind": "guard",
+      "input": {
+        "sentence": "Zorvax bank quolent.",
+        "word": "bank"
+      },
+      "gold": null,
+      "expected": {
+        "status": "abstain",
+        "reason": "no-match",
+        "sense": null,
+        "cues": [],
+        "scores": [
+          -0.69314718056,
+          -0.69314718056
+        ],
+        "gap": 0
+      }
+    }
+  ]
+}

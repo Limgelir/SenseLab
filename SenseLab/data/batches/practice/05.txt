@@ -1,0 +1,96 @@
+@bank.finance 金融服务|谁在做什么，动作在哪里发生？|提供存取款或信贷服务的是金融机构
+Q1.1 The bank approved my *loan.|银行批准了我的贷款。
+Q1.2 I opened an *account at the bank.|我在银行开了户。
+Q1.3 Our bank offers low *rates.|我们的银行利率低。
+Q1.4 She withdrew *cash from the bank.|她从银行取了现金。
+Q1.5 This bank accepts *deposits.|这家银行接受存款。
+Q2.1 The bank refused to *lend us more.|银行拒绝再借钱给我们。
+Q2.2 We contacted the bank about a stolen *card.|我们就卡片失窃联系了银行。
+Q2.3 A bank *clerk checked my signature.|银行职员核对了我的签名。
+Q2.4 Our local bank merged with another *lender.|本地银行和另一家贷款机构合并了。
+Q2.5 The bank froze all *payments.|银行冻结了所有付款。
+Q3.1 A bank *financed the ~river project.|一家银行资助了河道工程。
+Q3.2 The ~fisherman owes the bank *money.|渔民欠银行钱。
+Q3.3 Near the ~bridge a bank exchanges *currency.|桥边有家银行可以兑换货币。
+Q3.4 After the ~flood the bank reduced *interest.|洪水过后银行降低了利息。
+Q3.5 The ~boat owner asked his bank for *credit.|船主向银行申请信贷。
+@bank.shore 河边活动|留意动作需要怎样的环境。|这里指河水旁边的陆地
+Q1.1 We sat on the *river bank to *fish.|我们坐在河岸钓鱼。
+Q1.2 The boat reached the far bank of the *river.|船到了河对岸。
+Q1.3 Ducks *swam back to the *grassy bank.|鸭子游回了长草的河岸。
+Q1.4 A *stream flowed past a steep *grassy bank.|小溪从陡峭的草坡岸边流过。
+Q1.5 Willows lined the *river bank.|河岸柳树成行。
+Q2.1 He pulled the *canoe onto the bank.|他把独木舟拖上岸。
+Q2.2 The *current wore away the *muddy bank.|水流冲蚀了泥泞的河岸。
+Q2.3 A path follows the bank *upstream.|一条小路沿着河岸通向上游。
+Q2.4 We waved to *rowers from the bank.|我们在岸上朝划船的人挥手。
+Q2.5 The *ferry left us on the opposite bank.|渡船把我们送到对岸。
+Q3.1 A ~cashier fed *ducks on the river bank.|收银员在河岸喂鸭子。
+Q3.2 The ~money fell into the *water at the foot of the *river bank.|钱掉进了河岸脚下的水里。
+Q3.3 A new ~loan funded repairs to the *eroded bank.|新贷款资助了受侵蚀河岸的修复。
+Q3.4 The ~manager climbed the steep bank after *swimming.|经理游完泳爬上陡峭的河岸。
+Q3.5 We found a ~wallet on the bank beside a *boat.|我们在船边的河岸上捡到钱包。
+@account.banking 个人理财|检查目标词和动词能否搭配。|这个对象能存入、转出或管理钱款
+Q1.1 My savings account earns *interest.|我的储蓄账户有利息。
+Q1.2 She opened a *bank account.|她开了银行账户。
+Q1.3 Please *deposit this in my account.|请把这笔钱存入我的账户。
+Q1.4 Your account *balance is low.|你的账户余额不多。
+Q1.5 Money left our account by bank *transfer.|钱从我们的账户转走了。
+Q2.1 Her *salary goes straight into a *joint account.|她的工资直接打进联名账户。
+Q2.2 I noticed a strange *payment on my account.|我发现账户上有笔奇怪的付款。
+Q2.3 The *bank *closed an inactive account.|银行注销了一个闲置账户。
+Q2.4 There was barely enough in the account for *rent.|账户里的钱刚够交房租。
+Q2.5 The charity set up an account to receive *donations.|慈善机构开设账户接收捐款。
+Q3.1 The ~witness had a secret *savings account.|证人有个秘密储蓄账户。
+Q3.2 Her ~story earned a fee that went into her *bank account.|她的故事赚得的稿费进了银行账户。
+Q3.3 A ~report revealed *withdrawals from his account.|报告披露了他的账户取款情况。
+Q3.4 In his ~diary he noted the account *balance.|他在日记里记下了账户余额。
+Q3.5 The ~author used a separate account for book *royalties.|作者用单独的账户收版税。
+@account.report 事件回顾|看后文是在讲经历还是数据。|这里指对经过的讲述或描述
+Q1.1 She *gave a detailed account of the *trip.|她详细讲述了旅行经过。
+Q1.2 We read an *eyewitness account.|我们读了目击者的叙述。
+Q1.3 His account of the *accident was brief.|他简述了事故经过。
+Q1.4 The book offers a *personal account of *exile.|书中讲述了个人流亡经历。
+Q1.5 I heard her account of the *rescue.|我听她讲述了救援过程。
+Q2.1 The two witnesses gave a similar account of *events.|两名证人对事件的叙述相似。
+Q2.2 Her account differs from the police *version.|她的讲述与警方说法不同。
+Q2.3 A child wrote a moving account of the *journey.|一个孩子写下了感人的旅途见闻。
+Q2.4 No account of that night *mentions the *rain.|关于那晚的叙述都没提到雨。
+Q2.5 Details in his account *contradicted the *video.|他的叙述细节与录像矛盾。
+Q3.1 The ~bank manager gave a vivid account of the *robbery.|银行经理生动讲述了抢劫经过。
+Q3.2 I read her *firsthand account of the ~financial crisis.|我读了她对金融危机的亲历记述。
+Q3.3 His account of the missing ~cash *sounds *unlikely.|他对现金失踪经过的描述听起来不可信。
+Q3.4 The ~investor wrote an account of her *childhood.|投资者写下了童年往事。
+Q3.5 A ~loan officer questioned my account of the *crash.|信贷员质疑我对车祸的叙述。
+@observe.watch 自然观察|想想动作需要用到什么。|主语在仔细观看或留意现象
+Q1.1 We observe *birds at dawn.|我们黎明时观察鸟类。
+Q1.2 Scientists observe cells through a *microscope.|科学家用显微镜观察细胞。
+Q1.3 Use this *telescope to observe Mars.|用这架望远镜观察火星。
+Q1.4 Students observe the *reaction.|学生观察反应。
+Q1.5 Can you observe any *movement?|你能观察到动静吗？
+Q2.1 Sit still to observe shy *animals.|静坐观察胆小的动物。
+Q2.2 A hidden *camera lets us observe the nest.|隐藏的摄像头让我们能观察鸟巢。
+Q2.3 From here we can observe the changing *tide.|从这里能观察潮汐变化。
+Q2.4 Doctors will observe the patient for *symptoms.|医生将观察病人有无症状。
+Q2.5 We returned daily to observe *growth.|我们每天回来观察生长情况。
+Q3.1 Park ~rules allow visitors to observe *seals.|公园规定允许游客观察海豹。
+Q3.2 For ~safety we observe the *volcano from a *distance.|为安全起见我们远观火山。
+Q3.3 Under this ~policy teachers may observe a *lesson.|根据这项政策教师可以观摩课堂。
+Q3.4 The ~law lets researchers observe *whales from shore.|法律允许研究人员在岸上观察鲸鱼。
+Q3.5 Follow the ~instructions to observe the *eclipse.|按说明观察日食。
+@observe.obey 遵守规范|看宾语对行为提出了什么要求。|主语按要求或约定行事
+Q1.1 Drivers must observe speed *limits.|司机必须遵守限速。
+Q1.2 Please observe the *rules.|请遵守规则。
+Q1.3 We observe safety *regulations.|我们遵守安全规定。
+Q1.4 All firms must observe the *law.|所有企业都必须守法。
+Q1.5 Players must observe a strict *ban on betting.|球员必须遵守严格的禁赌令。
+Q2.1 The treaty requires both sides to observe a *ceasefire.|条约要求双方遵守停火协议。
+Q2.2 Staff must observe strict *confidentiality.|员工必须严格保密。
+Q2.3 Cyclists who fail to observe traffic *signals risk fines.|骑车人不遵守交通信号可能受罚。
+Q2.4 Please observe the *deadline for registration.|请遵守报名期限。
+Q2.5 Visitors must observe the dress *code.|参观者须遵守着装规定。
+Q3.1 While ~watching birds observe the park *rules.|观鸟时请遵守公园规定。
+Q3.2 ~Scientists must observe ethical *standards.|科学家必须遵守伦理标准。
+Q3.3 Even behind the ~camera we observe privacy *laws.|即使在镜头后我们也遵守隐私法。
+Q3.4 Before using the ~microscope observe all safety *precautions.|使用显微镜前请遵守所有安全注意事项。
+Q3.5 Those ~viewing the stars must observe the noise *restrictions.|观星者必须遵守噪声限制。

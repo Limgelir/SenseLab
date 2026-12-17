@@ -1,0 +1,96 @@
+@capital.city 城市地理|看周围的动词允许什么对象。|对象是一国政府所在的城市
+Q1.1 Paris is the capital of *France.|巴黎是法国首都。
+Q1.2 We toured the capital by *bus.|我们乘公交游览首都。
+Q1.3 Our *national capital lies beside a *river.|我国首都坐落在河边。
+Q1.4 The *embassy stands in the capital.|大使馆位于首都。
+Q1.5 Tokyo became the capital of *Japan.|东京成为日本的首都。
+Q2.1 An overnight *train took us to the capital.|我们坐夜车到了首都。
+Q2.2 Most ministries moved to the new *administrative capital.|大多数部委迁至新行政首都。
+Q2.3 Fog closed both *airports serving the capital.|大雾使首都两座机场关闭。
+Q2.4 Thousands marched through the *streets of the capital.|数千人走上首都街头游行。
+Q2.5 The capital is two hours *north of here.|首都在这里以北两小时路程处。
+Q3.1 Foreign ~investors *landed in the capital at dawn.|外国投资者黎明时抵达首都。
+Q3.2 A major ~bank opened ten *branches across the capital.|一家大银行在首都各地开了十家分行。
+Q3.3 The ~finance minister left the capital by *plane.|财政部长乘飞机离开了首都。
+Q3.4 Rising ~costs drove families into the *suburbs of the capital.|开销上涨迫使许多家庭搬到首都郊区。
+Q3.5 The ~company moved its headquarters *downtown in the capital.|公司把总部搬到了首都市中心。
+@capital.funds 企业融资|观察对象如何被获取、移动或使用。|这里指可投入经营的钱
+Q1.1 We need capital to *start a *business.|我们需要创业资金。
+Q1.2 The company hopes to *raise capital.|公司希望筹集资金。
+Q1.3 *Investors supplied the *initial capital.|投资者提供了启动资金。
+Q1.4 The bank *lent us *working capital.|银行借给我们周转资金。
+Q1.5 They put more capital into *equipment.|他们在设备上投入了更多资金。
+Q2.1 Without fresh capital the firm may go *bankrupt.|没有新资金这家公司可能破产。
+Q2.2 Most of our capital is tied up in *stock.|大部分资金都压在存货上。
+Q2.3 She used her *savings as start-up capital.|她用积蓄做创业资金。
+Q2.4 The venture needs twice as much capital as we *budgeted.|这个项目需要的资金是预算的两倍。
+Q2.5 Small farms often lack access to *investment capital.|小农场往往难以获得投资资金。
+Q3.1 The ~city hopes to *attract private capital.|市政府希望吸引民间资本。
+Q3.2 A new ~airport requires enormous *amounts of capital.|新机场需要大量资金。
+Q3.3 Banks in ~Paris provided the *loan capital.|巴黎的银行提供了贷款资金。
+Q3.4 Local ~streets were repaired with capital *raised abroad.|当地街道用在国外筹集的资金修缮。
+Q3.5 Even in ~London the *firm struggled to find *enough capital.|即使在伦敦，这家公司也很难筹到足够的资金。
+@address.location 通信与投递|判断它在句子中充当名词还是动词。|这里指可以寄送或联系到某人的具体地点
+Q1.1 Write your *home address here.|在这里写下你的家庭住址。
+Q1.2 The *parcel bears the wrong address.|包裹上写错了地址。
+Q1.3 What is your *mailing address?|你的邮寄地址是什么？
+Q1.4 I forgot her *street address.|我忘了她的街道地址。
+Q1.5 Please *send it to this address.|请把它寄到这个地址。
+Q2.1 We found the address on an old *envelope.|我们在旧信封上找到了地址。
+Q2.2 The *taxi *stopped at the address on my card.|出租车在我卡片所写的地址停下了。
+Q2.3 He left no *forwarding address.|他没留下转寄地址。
+Q2.4 One digit was missing from the *house number in the address.|地址里的门牌号少了一位数字。
+Q2.5 The courier could not *locate that address.|快递员找不到那个地址。
+Q3.1 A ~problem with the *postcode made the address invalid.|邮编有问题，导致地址无效。
+Q3.2 To ~resolve the dispute we checked the *billing address.|为了解决争议，我们核对了账单地址。
+Q3.3 The ~complaint *listed the address of the *shop.|投诉信列出了商店地址。
+Q3.4 Despite the ~delay the *letter reached the correct address.|尽管延误了，信还是寄到了正确地址。
+Q3.5 We ~fixed the label by adding the *return address.|我们补上寄件人地址，改好了标签。
+@address.tackle 解决难题|看看前后有没有需要采取行动的对象。|行动针对一个需要解决的问题
+Q1.1 We must address this *problem.|我们必须处理这个问题。
+Q1.2 How will you address the *shortage?|你将如何应对短缺？
+Q1.3 The plan aims to address *poverty.|计划旨在应对贫困。
+Q1.4 Teachers address student *concerns.|老师回应学生的顾虑。
+Q1.5 New rules address *pollution.|新规治理污染。
+Q2.1 One meeting cannot address years of *neglect.|一次会议解决不了多年的疏忽。
+Q2.2 We hired more staff to address long *delays.|我们增聘人员应对长时间延误。
+Q2.3 The report fails to address the root *cause.|报告没有处理根本原因。
+Q2.4 A pilot scheme will address *gaps in *training.|试点方案将弥补培训缺口。
+Q2.5 Both sides agreed to address the *dispute privately.|双方同意私下处理争议。
+Q3.1 The ~post office must address customer *complaints.|邮局必须处理顾客投诉。
+Q3.2 A new ~mail system will address *delays.|新邮件系统将解决延误问题。
+Q3.3 We need to address *errors in the ~postcode list.|我们需要处理邮编表里的错误。
+Q3.4 A ~letter alone cannot address these *concerns.|光靠一封信无法消除这些顾虑。
+Q3.5 Can the ~courier address the *risk of theft?|快递员能应对失窃风险吗？
+@appreciate.value 艺术品评|注意说话者对事物的态度。|重点在于品味某物的美感或优点
+Q1.1 I appreciate fine *art.|我欣赏精美的艺术品。
+Q1.2 She taught me to appreciate classical *music.|她教我欣赏古典音乐。
+Q1.3 We paused to appreciate the *view.|我们停下来欣赏风景。
+Q1.4 He can appreciate the *beauty of verse.|他能欣赏诗歌之美。
+Q1.5 Few people appreciate abstract *paintings.|很少有人欣赏抽象画。
+Q2.1 It took years to appreciate the *humor in his plays.|我花了多年才懂得欣赏他戏剧中的幽默。
+Q2.2 From the balcony we could appreciate the intricate *design.|从阳台上我们能欣赏到精巧的设计。
+Q2.3 Listen twice to appreciate the subtle *rhythm.|多听一遍，品味细腻的节奏。
+Q2.4 Even children appreciate the *charm of this tale.|连孩子也能欣赏这个故事的魅力。
+Q2.5 You need patience to appreciate *slow *cinema.|欣赏慢节奏电影需要耐心。
+Q3.1 Despite the ~danger we stopped to appreciate the *scenery.|尽管有危险，我们还是停下来欣赏景色。
+Q3.2 I know the ~cost but still appreciate the *craftsmanship.|我知道成本，但依然欣赏这门手艺。
+Q3.3 Critics who see the ~flaws can appreciate the poetic *style.|看出缺陷的评论家也能欣赏诗意的风格。
+Q3.4 Even under ~pressure she could appreciate a good *joke.|即使有压力她也能欣赏好笑话。
+Q3.5 Knowing the ~risks helped me appreciate the *grace of the dancers.|了解风险后我更能欣赏舞者的优雅。
+@appreciate.realize 认识情况|留心后面是被品味的事物还是要弄清的事实。|这里强调理解某种处境或事实
+Q1.1 I appreciate how *serious this is.|我意识到这事有多严重。
+Q1.2 Few appreciate the *risks involved.|很少有人意识到其中的风险。
+Q1.3 We now appreciate that time is *limited.|我们现在意识到时间有限。
+Q1.4 Do you appreciate the *danger?|你意识到危险了吗？
+Q1.5 They fail to appreciate our *difficulties.|他们没能体会到我们的困难。
+Q2.1 Only then did I appreciate how much was at *stake.|直到那时我才意识到利害有多大。
+Q2.2 Visitors rarely appreciate how *fragile the site is.|游客很少意识到这处遗址有多脆弱。
+Q2.3 It took a crisis to appreciate our *dependence on imports.|一场危机才让我们意识到对进口的依赖。
+Q2.4 You may not appreciate what the *loss means.|你可能没意识到这次损失意味着什么。
+Q2.5 Few outsiders appreciate how *hard the job is.|外人很少明白这份工作有多难。
+Q3.1 The ~artist failed to appreciate that the paint was *toxic.|画家没意识到颜料有毒。
+Q3.2 Fans of the ~music rarely appreciate the *strain of touring.|乐迷很少体会到巡演的压力。
+Q3.3 We appreciate how *costly the ~exhibition will be.|我们知道办这场展览会多么昂贵。
+Q3.4 Behind the ~beauty lies a *threat few appreciate until it *strikes.|美景背后潜藏着一种鲜有人在事发前意识到的威胁。
+Q3.5 Even ~poets must appreciate that paper is in short *supply.|连诗人也得意识到纸张紧缺。

@@ -1,0 +1,532 @@
+{
+  "version": 1,
+  "seed": "SenseLab-corpus-v1-20261214",
+  "method": "AI 按词义分主题撰写，逐批核对词性和语境，按全局规则筛查并改写命中项。未进行人工全审。",
+  "started": "2026-12-14T04:24:19Z",
+  "reviewedAt": "2026-12-14T05:13:21Z",
+  "totalSeconds": 2942,
+  "batchSeconds": 2318,
+  "excluded": 1980,
+  "byFirstSource": {
+    "practice.v2": 1800,
+    "retired-or-revised": 25,
+    "fixtures/invalid-practice": 2,
+    "fixtures/corpus": 3,
+    "plan-and-appendix": 13,
+    "development-and-browser": 6,
+    "earlier-drafts": 12,
+    "catalog-pattern": 119
+  },
+  "rules": [
+    "EXACT",
+    "TEMPLATE",
+    "CONTAINS",
+    "EDIT",
+    "PHRASE",
+    "OVERLAP"
+  ],
+  "openReview": {
+    "previousManifestSha256": "20cbbe02242b7f059cd06b0620d058f066ed4d79c628428b3068e262dc83ce3b",
+    "previousGroupsSha256": "acd12b3caccfeba8dca229837a297f204ff60f738eba6a1003a49af260369949",
+    "previousTestSha256": "cc6c46235d05bd1e4f0afcb1b6c8e0b1a6b2b70b4c1c3211d6e65560886eb2ef",
+    "initialCheck": "2026-12-14T05:05:11Z",
+    "completed": "2026-12-14T05:13:21Z",
+    "coverage": {
+      "train": 120,
+      "validation": 120,
+      "test": 0
+    },
+    "edits": [
+      {
+        "batch": "01",
+        "sentenceId": "C-a3eccac3d3ad75687df4"
+      },
+      {
+        "batch": "03",
+        "sentenceId": "C-fbafe177670b40e598d4"
+      },
+      {
+        "batch": "12",
+        "sentenceId": "C-75ab021fe4b7cf89b916"
+      },
+      {
+        "batch": "12",
+        "sentenceId": "C-af41188ab32b22dd5fbd"
+      },
+      {
+        "batch": "12",
+        "sentenceId": "C-94630486c0b535e38356"
+      },
+      {
+        "batch": "12",
+        "sentenceId": "C-bbcf1fac9071c12045ee"
+      },
+      {
+        "batch": "19",
+        "sentenceId": "C-61caf64fdb8ee0d307ff"
+      },
+      {
+        "batch": "20",
+        "sentenceId": "C-3b4aa609682dfeb52d74"
+      },
+      {
+        "batch": "20",
+        "sentenceId": "C-ed6836c4d814adf36fa4"
+      },
+      {
+        "batch": "20",
+        "sentenceId": "C-c84674b338850d9f7de1"
+      }
+    ]
+  },
+  "changes": 151,
+  "changedIds": 148,
+  "reasons": {
+    "REVIEW": 56,
+    "PHRASE": 57,
+    "EDIT": 26,
+    "CONTAINS": 6,
+    "TEMPLATE": 3,
+    "OVERLAP": 1,
+    "EXACT": 2
+  },
+  "unresolved": [],
+  "remaining": 0,
+  "batches": [
+    {
+      "batch": "01",
+      "catalogVersion": 1,
+      "sourceSha256": "a9a88a52bcdec17ba4336effc73e125dcdba796bf452e422ecb881199b13c64f",
+      "outputSha256": "7037930974d0717521567dba41b9e31415c8600073ec978999b8f2de32f4fc13",
+      "target": 240,
+      "accepted": 240,
+      "pending": 0,
+      "groups": 48,
+      "counts": {
+        "train": 180,
+        "validation": 30,
+        "test": 30
+      },
+      "changes": 1,
+      "reasons": {
+        "REVIEW": 1
+      },
+      "seconds": 183
+    },
+    {
+      "batch": "02",
+      "catalogVersion": 1,
+      "sourceSha256": "1145407ae2dfdb76bfdad3e69b223e13f3ea3478705592c818d825013dbe5998",
+      "outputSha256": "7a90e3868b99e2d7b34a94ed42dad6d3c67cc47f6dab9598de9dec4645f36431",
+      "target": 240,
+      "accepted": 240,
+      "pending": 0,
+      "groups": 48,
+      "counts": {
+        "train": 180,
+        "validation": 30,
+        "test": 30
+      },
+      "changes": 0,
+      "reasons": {},
+      "seconds": 110
+    },
+    {
+      "batch": "03",
+      "catalogVersion": 1,
+      "sourceSha256": "fd8f5ba2a4820d94f113ee25e19f81dbb2b03e4acb62a1568b8f201381e18388",
+      "outputSha256": "8de3abfa56dceab50e61026726bf744e3c13c02c9d39b28df0f5e3308edcf3d8",
+      "target": 240,
+      "accepted": 240,
+      "pending": 0,
+      "groups": 48,
+      "counts": {
+        "train": 180,
+        "validation": 30,
+        "test": 30
+      },
+      "changes": 6,
+      "reasons": {
+        "PHRASE": 2,
+        "REVIEW": 4
+      },
+      "seconds": 99
+    },
+    {
+      "batch": "04",
+      "catalogVersion": 1,
+      "sourceSha256": "7287ff0d88d47b5d949706a952fc3e369809f78206a378598557c141eeb43ee9",
+      "outputSha256": "1011ddfb2590548d95edeb2db6bc3a8a15796f4f022d67fe747d09532be8f403",
+      "target": 240,
+      "accepted": 240,
+      "pending": 0,
+      "groups": 48,
+      "counts": {
+        "train": 180,
+        "validation": 30,
+        "test": 30
+      },
+      "changes": 2,
+      "reasons": {
+        "EDIT": 1,
+        "REVIEW": 1
+      },
+      "seconds": 131
+    },
+    {
+      "batch": "05",
+      "catalogVersion": 1,
+      "sourceSha256": "12b3d281fb89008d4419ac52459d14dc62289c8d1a311488968256b27d8d8e6c",
+      "outputSha256": "a406f0392b03be31c97859017fc8664d320507f36fe7f321c8e49f56f46f9cf2",
+      "target": 240,
+      "accepted": 240,
+      "pending": 0,
+      "groups": 48,
+      "counts": {
+        "train": 180,
+        "validation": 30,
+        "test": 30
+      },
+      "changes": 4,
+      "reasons": {
+        "CONTAINS": 1,
+        "PHRASE": 3
+      },
+      "seconds": 104
+    },
+    {
+      "batch": "06",
+      "catalogVersion": 1,
+      "sourceSha256": "4bba3c58d2c116a0d7659ba1137539c9422953839e4a498ab5962e220f636676",
+      "outputSha256": "8eaf74227708a3a0486b4afa2bf49830d7c0724df45b728d0e41744656f55c81",
+      "target": 240,
+      "accepted": 240,
+      "pending": 0,
+      "groups": 48,
+      "counts": {
+        "train": 180,
+        "validation": 30,
+        "test": 30
+      },
+      "changes": 8,
+      "reasons": {
+        "EDIT": 2,
+        "CONTAINS": 1,
+        "PHRASE": 4,
+        "REVIEW": 1
+      },
+      "seconds": 98
+    },
+    {
+      "batch": "07",
+      "catalogVersion": 1,
+      "sourceSha256": "6cbe78e623321fa3aeeca245fc13d457e322c7b6593f84792b36e85d49dcfdbe",
+      "outputSha256": "7d89d7d53206ee5e4e30e94c4417d1fe19f1748a751e5fd5938a8d297713cf70",
+      "target": 240,
+      "accepted": 240,
+      "pending": 0,
+      "groups": 48,
+      "counts": {
+        "train": 180,
+        "validation": 30,
+        "test": 30
+      },
+      "changes": 4,
+      "reasons": {
+        "PHRASE": 2,
+        "REVIEW": 2
+      },
+      "seconds": 109
+    },
+    {
+      "batch": "08",
+      "catalogVersion": 1,
+      "sourceSha256": "c8fb43b7b0c66242e996fd7a80e5d9c0b1e89611355f1d5349847e5840683c60",
+      "outputSha256": "492f14c967e4081ac9e83cd5387b531209965cc5163c7d555fe1716756a251fe",
+      "target": 240,
+      "accepted": 240,
+      "pending": 0,
+      "groups": 48,
+      "counts": {
+        "train": 180,
+        "validation": 30,
+        "test": 30
+      },
+      "changes": 4,
+      "reasons": {
+        "PHRASE": 2,
+        "REVIEW": 2
+      },
+      "seconds": 100
+    },
+    {
+      "batch": "09",
+      "catalogVersion": 1,
+      "sourceSha256": "6e4a42589c9f1621e0433d2e8eda857be7a05c2e78b5e2aed55cffb065252e37",
+      "outputSha256": "e0c4439a0dce7230f6a85dc7ce5b8fbaa0101ff40b380e5aa25e667da0129334",
+      "target": 240,
+      "accepted": 240,
+      "pending": 0,
+      "groups": 48,
+      "counts": {
+        "train": 180,
+        "validation": 30,
+        "test": 30
+      },
+      "changes": 7,
+      "reasons": {
+        "PHRASE": 6,
+        "REVIEW": 1
+      },
+      "seconds": 106
+    },
+    {
+      "batch": "10",
+      "catalogVersion": 1,
+      "sourceSha256": "88dddf2cafb1f67fc10684060e38b9a6a1d6ab2ee22bef0709a4311fac754b9a",
+      "outputSha256": "c6580e1b665dace3ff5aff3d42db282ca9ebccca5c0234850f5d3e3f6b6c8eef",
+      "target": 240,
+      "accepted": 240,
+      "pending": 0,
+      "groups": 48,
+      "counts": {
+        "train": 180,
+        "validation": 30,
+        "test": 30
+      },
+      "changes": 3,
+      "reasons": {
+        "REVIEW": 3
+      },
+      "seconds": 98
+    },
+    {
+      "batch": "11",
+      "catalogVersion": 1,
+      "sourceSha256": "e88d949f86129520b6efe64e22f30de73c31395d69cdfad93e8ca5938aa06c4b",
+      "outputSha256": "35232c71fb08f106c2340134f242ae30bcc1d6cd6d09804c54fc4a0b1ba096c3",
+      "target": 240,
+      "accepted": 240,
+      "pending": 0,
+      "groups": 48,
+      "counts": {
+        "train": 180,
+        "validation": 30,
+        "test": 30
+      },
+      "changes": 6,
+      "reasons": {
+        "PHRASE": 4,
+        "REVIEW": 2
+      },
+      "seconds": 264
+    },
+    {
+      "batch": "12",
+      "catalogVersion": 1,
+      "sourceSha256": "9cc4b667ddf40969d846ba25854657d90978cfd1c38beb7d9c6e512f29db14b8",
+      "outputSha256": "413b08f761005952e8f3acd24f36cb05578190c2b115e5f24dda8b707add231f",
+      "target": 240,
+      "accepted": 240,
+      "pending": 0,
+      "groups": 48,
+      "counts": {
+        "train": 180,
+        "validation": 30,
+        "test": 30
+      },
+      "changes": 10,
+      "reasons": {
+        "EDIT": 1,
+        "PHRASE": 4,
+        "REVIEW": 5
+      },
+      "seconds": 104
+    },
+    {
+      "batch": "13",
+      "catalogVersion": 1,
+      "sourceSha256": "5592c0de2c4ec2a7380ec94899cc5bea8c798fc07eee22dcaf03892affdcd717",
+      "outputSha256": "be2eb6a159004b2b86ee77560462f48db908aa0511fe78773b12472003a1049b",
+      "target": 240,
+      "accepted": 240,
+      "pending": 0,
+      "groups": 48,
+      "counts": {
+        "train": 180,
+        "validation": 30,
+        "test": 30
+      },
+      "changes": 8,
+      "reasons": {
+        "EDIT": 3,
+        "CONTAINS": 1,
+        "PHRASE": 1,
+        "REVIEW": 3
+      },
+      "seconds": 94
+    },
+    {
+      "batch": "14",
+      "catalogVersion": 1,
+      "sourceSha256": "d2cb6a3c76535c8b1615b2e4afca6fe14d70e0fdf0419c04351f616e68330c08",
+      "outputSha256": "980374363a47562a01a084289c5773e1546a94351abe25db7cf786a4003618c7",
+      "target": 240,
+      "accepted": 240,
+      "pending": 0,
+      "groups": 48,
+      "counts": {
+        "train": 180,
+        "validation": 30,
+        "test": 30
+      },
+      "changes": 24,
+      "reasons": {
+        "TEMPLATE": 1,
+        "EDIT": 2,
+        "PHRASE": 3,
+        "REVIEW": 18
+      },
+      "seconds": 95
+    },
+    {
+      "batch": "15",
+      "catalogVersion": 1,
+      "sourceSha256": "c1507d455b78f6001f57836b7072a75a8a1546f80b5953b917fe632a61785e82",
+      "outputSha256": "2bc8f5300f2b97efdf30f62e3ae5517e6ca879183f8976b67e8b68ca6f7732a8",
+      "target": 240,
+      "accepted": 240,
+      "pending": 0,
+      "groups": 48,
+      "counts": {
+        "train": 180,
+        "validation": 30,
+        "test": 30
+      },
+      "changes": 7,
+      "reasons": {
+        "TEMPLATE": 1,
+        "EDIT": 1,
+        "PHRASE": 3,
+        "REVIEW": 2
+      },
+      "seconds": 132
+    },
+    {
+      "batch": "16",
+      "catalogVersion": 1,
+      "sourceSha256": "c75f9b14512bdbdddf8d002b4ec9d6112ebcfb6098a3ef79bde99a53c41ac720",
+      "outputSha256": "6fcac19caab6a06128a5792cc25acc91cf4293328c44c945d7d3bbf49b80222d",
+      "target": 240,
+      "accepted": 240,
+      "pending": 0,
+      "groups": 48,
+      "counts": {
+        "train": 180,
+        "validation": 30,
+        "test": 30
+      },
+      "changes": 8,
+      "reasons": {
+        "EDIT": 2,
+        "CONTAINS": 1,
+        "PHRASE": 3,
+        "OVERLAP": 1,
+        "REVIEW": 1
+      },
+      "seconds": 108
+    },
+    {
+      "batch": "17",
+      "catalogVersion": 1,
+      "sourceSha256": "02c3dddf746303575f64aa2ee668261774b79ea3ca9d4e88f70eaa23ad7578de",
+      "outputSha256": "2f3cb26af03749a9c989d43465f32852328ece3a7fb00b03df9725ac65f19cb0",
+      "target": 240,
+      "accepted": 240,
+      "pending": 0,
+      "groups": 48,
+      "counts": {
+        "train": 180,
+        "validation": 30,
+        "test": 30
+      },
+      "changes": 9,
+      "reasons": {
+        "EDIT": 1,
+        "PHRASE": 6,
+        "REVIEW": 2
+      },
+      "seconds": 90
+    },
+    {
+      "batch": "18",
+      "catalogVersion": 1,
+      "sourceSha256": "bdf48b39bcfc46c08dfa53919e174e87a5d0b559fe203b72db86b616c5c58378",
+      "outputSha256": "3402d4541359d20a9a8e4f7e8cfac37f27f2e35833fe8d1238d414a31c2cb77c",
+      "target": 240,
+      "accepted": 240,
+      "pending": 0,
+      "groups": 48,
+      "counts": {
+        "train": 180,
+        "validation": 30,
+        "test": 30
+      },
+      "changes": 9,
+      "reasons": {
+        "TEMPLATE": 1,
+        "EDIT": 5,
+        "PHRASE": 2,
+        "REVIEW": 1
+      },
+      "seconds": 104
+    },
+    {
+      "batch": "19",
+      "catalogVersion": 1,
+      "sourceSha256": "b74cbfaf94fd161c7c5fa76010c7a0c8d126f4469b2831f07e67d71ff4a68c63",
+      "outputSha256": "f4676b6084f62ecd50268c6d878f3b6501ab4fcafd7d790426c2f6558cf95ba9",
+      "target": 240,
+      "accepted": 240,
+      "pending": 0,
+      "groups": 48,
+      "counts": {
+        "train": 180,
+        "validation": 30,
+        "test": 30
+      },
+      "changes": 19,
+      "reasons": {
+        "EXACT": 2,
+        "EDIT": 5,
+        "CONTAINS": 1,
+        "PHRASE": 9,
+        "REVIEW": 2
+      },
+      "seconds": 88
+    },
+    {
+      "batch": "20",
+      "catalogVersion": 1,
+      "sourceSha256": "b2c6e55bac1ba08f9a3eaf662d8bdbf853041afcd4436cc19e8b4c50ca390f58",
+      "outputSha256": "d3f6570df3178710c415879bf53935eb771db87435bbd5b3ed9c98cd9f9b4b50",
+      "target": 240,
+      "accepted": 240,
+      "pending": 0,
+      "groups": 48,
+      "counts": {
+        "train": 180,
+        "validation": 30,
+        "test": 30
+      },
+      "changes": 12,
+      "reasons": {
+        "CONTAINS": 1,
+        "EDIT": 3,
+        "PHRASE": 3,
+        "REVIEW": 5
+      },
+      "seconds": 101
+    }
+  ]
+}

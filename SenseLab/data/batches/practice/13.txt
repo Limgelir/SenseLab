@@ -1,0 +1,96 @@
+@hold.grip 手持物品|动作是否需要用手？|手在抓握或托住具体物品
+Q1.1 Hold my *hand.|牵着我的手。
+Q1.2 Please hold this *cup.|请拿着这个杯子。
+Q1.3 I can hold both *bags.|我能拿两个袋子。
+Q1.4 Hold the *rope *tightly.|抓紧绳子。
+Q1.5 Can you hold the *umbrella?|你能撑着伞吗？
+Q2.1 Use both hands to hold the *tray.|双手端住托盘。
+Q2.2 She taught me to hold a *violin.|她教我怎样持小提琴。
+Q2.3 My fingers were too cold to hold a *pen.|我手指冻得握不住笔。
+Q2.4 Would you hold the *baby while I cook?|我做饭时你能抱着宝宝吗？
+Q2.5 The twins took turns to hold the *kitten.|双胞胎轮流抱小猫。
+Q3.1 During the ~meeting hold the *microphone close.|开会时把话筒拿近些。
+Q3.2 The ~host asked me to hold the *trophy.|主持人让我拿着奖杯。
+Q3.3 At the ~festival I helped hold a *banner.|节庆时我帮忙举横幅。
+Q3.4 ~Conference guests should hold their *badges up.|参会者请举起胸牌。
+Q3.5 The ~organizer could barely hold all the *flowers.|组织者差点抱不住这么多花。
+@hold.organize 活动安排|看看宾语有没有明确的日期。|这里指组织某项活动
+Q1.1 We hold weekly *meetings.|我们每周开会。
+Q1.2 They will hold a *concert.|他们要举办音乐会。
+Q1.3 Let us hold a *party.|我们办场聚会吧。
+Q1.4 The town will hold an *election.|镇上将举行选举。
+Q1.5 Can we hold the *ceremony outdoors?|我们能在户外举行仪式吗？
+Q2.1 We rented a hall to hold our annual *conference.|我们租了个大厅举行年会。
+Q2.2 We plan to hold a *workshop next month.|我们计划下个月办工作坊。
+Q2.3 They voted to hold a second *round of *talks.|他们投票决定举行第二轮会谈。
+Q2.4 The committee will hold a public *hearing.|委员会将举行公开听证会。
+Q2.5 Which city will hold the next *games?|下届运动会将在哪座城市举办？
+Q3.1 Local ~hand surgeons hold an annual *forum.|当地手外科医生每年举办论坛。
+Q3.2 We hold a charity *sale of ~bags.|我们举办包袋义卖。
+Q3.3 Put down your ~cups before we hold the *vote.|投票前请放下杯子。
+Q3.4 The ~rope makers hold a yearly *fair.|制绳商每年办一次集市。
+Q3.5 They will hold a *contest for ~grip strength.|他们将举办握力比赛。
+@balance.steady 身体稳定|想想它能否用具体金额表示。|这里指身体或物体保持稳定的能力
+Q1.1 I lost my balance and *fell.|我失去平衡摔倒了。
+Q1.2 Stand on one *foot to test your balance.|单脚站立测试平衡。
+Q1.3 The dancer kept her balance on *tiptoe.|舞者踮脚保持平衡。
+Q1.4 *Yoga improves *body balance.|瑜伽能改善身体平衡能力。
+Q1.5 My balance is poor on *skates.|我穿冰鞋时平衡性差。
+Q2.1 The *rail helped her *regain her balance.|扶手帮她恢复平衡。
+Q2.2 A sudden *wave threw us off balance.|一个浪头把我们冲得失去平衡。
+Q2.3 Birds use their *tails for balance.|鸟用尾巴保持平衡。
+Q2.4 He spread his *arms to keep his balance.|他张开双臂保持平衡。
+Q2.5 The cyclist struggled for balance on loose *gravel.|骑车人在松散的碎石上努力稳住身体。
+Q3.1 The ~bank clerk lost his balance on the *stairs.|银行职员在楼梯上失去平衡。
+Q3.2 Carrying heavy ~coins upset my balance on the *ladder.|提着沉甸甸的硬币，我在梯子上失去了平衡。
+Q3.3 The ~cashier *regained her balance after *slipping.|收银员脚下一滑又站稳了。
+Q3.4 I dropped my ~wallet trying to keep my balance on the *ice.|我在冰面上努力站稳时掉了钱包。
+Q3.5 A ~customer lost her balance as the bus *turned.|公交车转弯时一位顾客没站稳。
+@balance.funds 账户金额|看看它因为什么增加或减少。|这里指账户中剩余或未付的金额
+Q1.1 Check your *bank balance.|查看银行余额。
+Q1.2 My *account balance is *zero.|我的账户余额为零。
+Q1.3 The *ATM shows your balance.|自动取款机显示余额。
+Q1.4 She *paid the remaining balance.|她付清了余款。
+Q1.5 My balance fell below ten *dollars.|我的余额降到了十美元以下。
+Q2.1 Each purchase reduces the *card balance.|每次消费都会扣减卡内余额。
+Q2.2 *Interest is calculated on your daily balance.|利息按每日余额计算。
+Q2.3 A new *deposit raised my balance.|新存入的钱增加了余额。
+Q2.4 The *statement lists the closing balance.|对账单列出期末余额。
+Q2.5 The balance was too low for a cash *withdrawal.|余额太低，无法取现。
+Q3.1 Despite ~falling sales my *account still showed a positive balance.|尽管销售下滑，我的账户仍有正余额。
+Q3.2 The ~dancer checked her balance at the *bank.|舞者在银行查余额。
+Q3.3 After ~skating I checked the balance on my travel *card.|滑冰后我看了交通卡余额。
+Q3.4 The ~yoga studio sent a *bill for the outstanding balance.|瑜伽馆发来未付余额的账单。
+Q3.5 Even a ~steady income left him with a tiny *bank balance.|即使收入稳定，他的银行余额仍很少。
+@exercise.activity 日常运动|找出句中有没有身体活动。|这里指让身体活动起来的运动
+Q1.1 *Walking is good exercise.|散步是很好的锻炼。
+Q1.2 I need more *physical exercise.|我需要更多体育锻炼。
+Q1.3 She *takes exercise every *morning.|她每天早晨锻炼。
+Q1.4 *Swimming is my favorite exercise.|游泳是我最喜欢的运动。
+Q1.5 We get exercise by *cycling.|我们靠骑车锻炼。
+Q2.1 The *dog gets plenty of exercise in the *park.|狗在公园里运动量很足。
+Q2.2 A short burst of exercise made me *sweat.|短暂运动让我出了汗。
+Q2.3 I use the *stairs for exercise.|我爬楼梯锻炼。
+Q2.4 *Stretching is part of her exercise *routine.|拉伸是她日常锻炼的一部分。
+Q2.5 After an hour of exercise we felt *tired.|运动一小时后我们累了。
+Q3.1 The ~judge goes *jogging for exercise.|法官慢跑锻炼。
+Q3.2 The ~lawyer gets most of her exercise by *swimming.|律师主要通过游泳来锻炼。
+Q3.3 Our ~voting hall doubles as an exercise *studio.|投票大厅兼作健身室。
+Q3.4 The ~officer does light exercise before his *run.|警官跑步前做轻度运动。
+Q3.5 The ~council built a *track for outdoor exercise.|市议会修了跑道供人户外锻炼。
+@exercise.use 权力运用|观察动作指向的对象是不是一种权限。|主体使用自己拥有的权利或权力
+Q1.1 Citizens exercise their *rights.|公民行使权利。
+Q1.2 Courts exercise judicial *power.|法院行使司法权。
+Q1.3 Managers exercise *authority.|经理行使职权。
+Q1.4 You may exercise your right to *vote.|你可以行使投票权。
+Q1.5 Parents exercise legal *control.|父母行使法定管控权。
+Q2.1 Only directors may exercise this *option.|只有董事能行使这项选择权。
+Q2.2 The panel can exercise its *veto.|委员会可以行使否决权。
+Q2.3 Who can exercise *jurisdiction here?|谁能在此行使管辖权？
+Q2.4 The law allows local officials to exercise *discretion.|法律允许地方官员行使裁量权。
+Q2.5 Members rarely exercise their *privilege to *speak.|会员很少行使发言特权。
+Q3.1 ~Athletes can exercise their right to *appeal.|运动员可行使申诉权。
+Q3.2 The ~gym owner cannot exercise this *power.|健身房老板不能行使这项权力。
+Q3.3 Our ~coach may exercise his *authority.|教练可以行使职权。
+Q3.4 The ~running club lets all members exercise *voting rights.|跑步社允许全体成员行使投票权。
+Q3.5 After ~training officers can exercise new *powers.|培训后警官可以行使新职权。

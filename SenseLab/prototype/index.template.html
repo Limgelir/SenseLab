@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src data:; base-uri 'none'; form-action 'none'">
+<title>词境 SenseLab · 交互原型</title>
+<style>/*__CSS__*/</style>
+</head>
+<body>
+<main class="stage">
+  <section class="device" aria-label="词境手机原型">
+    <div class="surface">
+      <div class="status" aria-hidden="true">
+        <b>9:41</b><span class="island"></span>
+        <svg width="64" height="14" viewBox="0 0 64 14" fill="currentColor">
+          <path d="M1 12V9h3v3zm4 0V7h3v5zm4 0V5h3v7zm4 0V2h3v10z"/>
+          <path d="M21 5Q29-2 37 5l-1.8 1.8Q29 1.4 22.8 6.8zm3 3Q29 3 34 8l-1.9 1.8Q29 7 25.9 9.8zm3 3Q29 9 31 11l-2 2z"/>
+          <rect x="42" y="2.5" width="19" height="10" rx="3" stroke="currentColor" fill="none"/>
+          <rect x="43.5" y="4" width="16" height="7" rx="1.7"/><path d="M62 5v5q3-2.5 0-5"/>
+        </svg>
+      </div>
+      <div id="screen" tabindex="-1"></div>
+      <nav id="tabs" aria-label="主导航"></nav>
+      <div class="homebar" aria-hidden="true"></div>
+      <div id="notice" role="status"></div>
+    </div>
+  </section>
+  <aside class="desk" aria-label="原型控制台">
+    <header class="lockup">
+      <svg width="48" height="48" viewBox="0 0 48 48" aria-hidden="true">
+        <rect width="48" height="48" rx="15" fill="#105c4b"/>
+        <path d="M8 15l14.5 5.5V36L8 29.8z" fill="#c2ead0"/>
+        <path d="M25 21l15-6v14.5L25 36z" fill="#fffdf0"/>
+        <path d="M24 18q1-10 12-10-1 9-12 10" fill="#ffc47b"/>
+      </svg>
+      <strong>词境</strong><i lang="en">SenseLab</i><span>交互原型</span>
+    </header>
+    <div id="proctor"></div>
+    <p class="scope">使用内置样图与人工标注。刷新后重置档案。</p>
+  </aside>
+</main>
+<dialog id="overlay" aria-labelledby="modalTitle"></dialog>
+<template id="scene"><!--__SCENE__--></template>
+<script type="application/json" id="pack">/*__PACK__*/</script>
+<script type="module">
+/*__RULES__*/
+/*__APP__*/
+</script>
+</body>
+</html>

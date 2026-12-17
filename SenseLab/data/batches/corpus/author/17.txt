@@ -1,0 +1,294 @@
+@board.panel
+#fence
+A loose board fell from the fence.
+We nailed each board to a post.
+One rotten board left a wide gap.
+Replace this broken fence board tomorrow.
+Rain darkened the rough wooden board.
+#floor
+The floor creaked under a loose board.
+A damaged board needs replacing near the door.
+Nails held each floor board in place.
+He lifted a board to inspect the floor.
+My ring slipped beneath a wooden board.
+#craft
+Cut the pine board into squares.
+She painted a small board for her project.
+We sanded the board until smooth.
+Drill two holes through this board.
+The carpenter measured each board before cutting.
+#shelf
+A thick board supports my books.
+Turn this old board into a shelf.
+They fixed the board across two brackets.
+The shelf needs a longer board.
+Heavy books bent the thin board.
+#kitchen
+Chop the onions on a wooden board.
+He washed the cutting board after dinner.
+Bread crumbs covered the oak board.
+Place your knife beside the chopping board.
+We served cheese on a polished board.
+#bridge
+Each board formed part of the footbridge.
+A cracked board broke beneath his foot.
+Workers laid another board across the stream.
+Hold the board steady while I hammer.
+One narrow board connected the two platforms.
+#garden
+We placed a board across the mud.
+One board formed the side of our garden box.
+A short board kept soil inside the box.
+He cut a cedar board for the gate.
+Carry that long board into the yard.
+#boat
+They repaired the deck with a fresh board.
+One board came loose during the storm.
+Salt water had damaged the wooden board.
+A worker nailed the last board down.
+The builder bent a thin board around the frame.
+@board.committee
+#leadership
+Our chief executive was appointed by the board.
+Shareholders elected her to the board.
+Our company board meets every quarter.
+Directors joined the board last year.
+The board chairman resigned yesterday.
+#finance
+The board approved our annual budget.
+Investors urged the board to raise dividends.
+Company profits worried several board members.
+Directors presented financial results to the board.
+The board voted against further borrowing.
+#merger
+Directors called a board meeting about the merger.
+The board rejected the takeover offer.
+Both companies need board approval before merging.
+Shareholders questioned the board about negotiations.
+The board agreed to sell the firm.
+#expansion
+The board backed plans for overseas expansion.
+Directors asked the board to authorize construction.
+Our board approved a new factory.
+The board delayed opening another branch.
+Company managers requested board support for expansion.
+#strategy
+The chief executive outlined her strategy to the board.
+The board demanded a new business plan.
+Senior managers report directly to the board.
+Our board sets long term company goals.
+Directors debated strategy at yesterday's board meeting.
+#dispute
+Investors criticized the board for poor management.
+Two directors left the board in protest.
+The board defended its decision to close stores.
+Shareholders demanded changes to the board.
+A company statement confirmed the board dispute.
+#pay
+The board discussed executive salaries on Monday.
+Directors sought board approval for bonuses.
+The board voted to cut management pay.
+Investors challenged the board over generous rewards.
+Our board reviews executive benefits each year.
+#audit
+The board hired an independent auditor.
+Company directors submitted accounts to the board.
+The board ordered a review of spending.
+Auditors will brief board members next month.
+The board questioned managers about missing funds.
+@term.semester
+#calendar
+The school term begins in early September.
+How many weeks remain this term?
+Our winter term ends before Christmas.
+Classes resume next term in March.
+Students receive a calendar each term.
+#exams
+Final exams close the spring term.
+We have two tests per term.
+My grades improved throughout the school term.
+Next term brings another round of exams.
+Students revise during the last week of term.
+#courses
+I study chemistry this term.
+Which classes will you take next term?
+Our writing course lasts one term.
+Tutors teach three subjects each term.
+She took extra physics lessons last term.
+#housing
+Students pay rent at the start of term.
+Our dormitory closes when term ends.
+I lived on campus for one term.
+Room assignments change every academic term.
+Can I keep this room next term?
+#projects
+We completed two projects during the summer term.
+The class writes a report each term.
+My research began last term at college.
+Groups will present their work next term.
+The project took a whole term to finish.
+#teachers
+Our teacher is away this term.
+A new tutor arrives next term.
+We changed instructors halfway through the term.
+Teachers prepare lessons before term starts.
+Her first term of teaching went well.
+#sports
+Football practice starts early in the autumn term.
+The team trains twice weekly during term.
+We played six school matches last term.
+Next term our class will try swimming.
+Sports clubs recruit students every term.
+#holidays
+Our holiday begins when the term finishes.
+Students return before the new term starts.
+We left campus once the autumn term ended.
+A short break divides the school term.
+Exams marked the close of a busy term.
+@term.expression
+#math
+The teacher defined a new mathematical term.
+What does this geometry term mean?
+A fraction is a familiar term in mathematics.
+Students explained the algebraic term in words.
+We looked up a technical term in statistics.
+#science
+Biologists use the term cell in class.
+Photosynthesis is a scientific term for a process.
+Our glossary explains each physics term.
+She introduced a chemical term for this reaction.
+Can you define the term gravity?
+#language
+Noun is a common grammatical term.
+The term metaphor describes a comparison.
+I learned a linguistic term for this sound.
+That literary term appears in several dictionaries.
+Our teacher explained the meaning of the term irony.
+#computer
+Software engineers use the term browser.
+This computing term refers to stored information.
+The glossary defines a technical term for networks.
+He asked what the term database meant.
+Algorithm is a standard term in computer science.
+#trade
+Economists define the term inflation precisely.
+We learned a financial term for rising prices.
+Revenue is a common business term.
+This banking term means money owed.
+Her textbook explains the economic term demand.
+#law
+A lawyer explained this legal term.
+How do lawyers define the term negligence?
+The court used a technical term for ownership.
+Students found the unfamiliar legal term in a dictionary.
+That term has a specific meaning in law.
+#art
+The term portrait refers to an image of someone.
+Our guide defined an architectural term.
+Perspective is a useful term in drawing.
+He explained the musical term for speed.
+This art term comes from Italian.
+#translation
+Translators discussed the correct technical term.
+Can you find an English term for this concept?
+The dictionary gives two meanings for that term.
+A local term describes this fishing method.
+Each specialist term includes a short definition.
+@acquire.learn
+#language
+Children acquire language through daily conversation.
+How do babies acquire new words?
+Students gradually acquire a larger vocabulary.
+Readers acquire expressions from stories.
+We acquire grammar through practice and observation.
+#trade
+Apprentices acquire practical skills at work.
+Young builders acquire knowledge from experienced workers.
+Beginners can acquire basic cooking skills quickly.
+Training helps mechanics acquire technical expertise.
+She hopes to acquire skills in furniture making.
+#college
+Students acquire knowledge through independent reading.
+Lectures help beginners acquire scientific understanding.
+Graduates should acquire strong research skills.
+We acquire critical thinking skills through debate.
+College helps students acquire new ways of thinking.
+#music
+Musicians acquire technique through regular practice.
+Singers gradually acquire better breath control.
+Drumming helped us acquire a steady rhythm.
+Pupils acquire listening skills in music class.
+Years of study helped him acquire keyboard skills.
+#social
+Children acquire social skills through play.
+Travel helps people acquire cultural knowledge.
+Volunteers acquire valuable communication skills.
+We acquire good manners by watching others.
+Young people acquire habits from friends.
+#computer
+Workers acquire digital skills through online courses.
+Beginners can acquire programming knowledge at home.
+Teachers acquire new computer skills each year.
+Practice helped me acquire typing skills.
+Our interns acquire experience in software design.
+#sport
+Athletes acquire new skills through training.
+Players gradually acquire better control of the ball.
+Swimmers acquire technique by observing experts.
+Young runners acquire good habits from coaches.
+Practice helps children acquire physical coordination.
+#reading
+Readers acquire background knowledge from books.
+Students acquire reading skills at different rates.
+I hope to acquire better study habits.
+Libraries help people acquire knowledge independently.
+Children acquire spelling skills through frequent reading.
+@acquire.purchase
+#company
+The firm plans to acquire a smaller competitor.
+Investors agreed to acquire the entire company.
+Our group could acquire a local business.
+Who will acquire the struggling manufacturer?
+The buyer offered millions to acquire its rival.
+#tech
+A software giant may acquire the startup.
+They borrowed money to acquire a technology firm.
+Our company hopes to acquire a chip maker.
+The deal allows investors to acquire a software business.
+Two internet companies hope to acquire our startup.
+#bank
+A large bank wants to acquire its rival.
+Regulators approved plans to acquire the lender.
+The merger would allow us to acquire another bank.
+Foreign investors may acquire the entire banking group.
+A competitor offered cash to acquire our finance company.
+#media
+Publishers compete to acquire smaller newspapers.
+The group agreed to acquire a television network.
+Our firm wants to acquire a publishing house.
+They paid millions to acquire the radio company.
+Plans to acquire the magazine business failed.
+#retail
+A retail group offered to acquire the supermarket chain.
+The company will acquire three regional retailers.
+Buyers hope to acquire the entire grocery chain.
+Our rival tried to acquire a clothing business.
+Executives approved funding to acquire the bookstore chain.
+#control
+Will investors acquire a majority stake in the bank?
+New owners will acquire most company shares.
+The group may acquire majority ownership of the firm.
+Investors plan to acquire control through a share purchase.
+A buyer wants to acquire all remaining shares.
+#travel
+One airline may acquire another carrier.
+The company decided to acquire a hotel chain.
+A buyer emerged to acquire the travel agency.
+Shareholders supported a bid to acquire the resort operator.
+Both groups want to acquire the tour company.
+#factory
+We need capital to acquire the factory operator.
+The manufacturer will acquire a major supplier.
+They negotiated to acquire a steel company.
+Local investors might acquire the clothing manufacturer.
+Directors approved the deal to acquire a car maker.

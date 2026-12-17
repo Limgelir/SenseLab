@@ -1,0 +1,294 @@
+@hold.grip
+#drinks
+My little sister can hold her own mug.
+May I hold your coffee for you?
+Children sometimes hold cups by the rim.
+Please hold this glass very carefully.
+I cannot hold a hot bowl without gloves.
+#walking
+Hold my hand while crossing.
+Parents hold their children by the hand.
+Can you hold this umbrella higher?
+She reached out to hold his arm.
+We watched them hold hands in silence.
+#travel
+Could you hold my bag for a minute?
+Hold your ticket between two fingers.
+I can barely hold both suitcases.
+Travelers often hold passports in one hand.
+Let me hold that heavy backpack.
+#tools
+Hold the hammer near its end.
+You should hold this brush lightly.
+Carpenters hold the board with one hand.
+Grip the handle to hold it steady.
+Please hold my flashlight above the sink.
+#photo
+How should I hold the camera?
+Hold your phone sideways for this photo.
+My fingers cannot hold that tiny lens.
+Photographers hold heavy equipment for hours.
+Could someone hold the light behind me?
+#writing
+Hold the pencil between thumb and finger.
+Some children hold a pen too tightly.
+The artist helped me hold the charcoal.
+I use my left hand to hold paper.
+Try to hold your brush like this.
+#animals
+We learned to hold a rabbit gently.
+Can I hold the kitten now?
+Hold the dog firmly by its collar.
+She let us hold her pet bird.
+He wore gloves to hold the turtle.
+#sport
+Players hold their rackets at different angles.
+Hold the ball above your head.
+Each player must hold one end of the rope.
+Can you hold this bat comfortably?
+Beginners often hold their sticks too low.
+@hold.organize
+#academic
+Our department will hold a research seminar.
+Professors plan to hold weekly discussions.
+We hope to hold the lecture outdoors.
+Several colleges jointly hold an annual conference.
+Shall we hold a workshop for beginners?
+#civic
+Residents want to hold a public meeting.
+The council will hold hearings in July.
+When can we hold the next election?
+Local officials hold regular talks with voters.
+They agreed to hold a debate downtown.
+#celebration
+We decided to hold a birthday party.
+Her parents will hold a wedding reception.
+Friends offered to hold a farewell dinner.
+Can we hold our celebration here?
+Families hold street parties every spring.
+#sports
+Organizers hope to hold the games in June.
+Our club hopes to hold a swimming competition.
+Schools often hold races in April.
+We could hold another tournament next winter.
+Coaches plan to hold trials on Friday.
+#arts
+Galleries hold exhibitions throughout the year.
+Our orchestra will hold a summer concert.
+The theater may hold auditions tomorrow.
+They intend to hold a film festival.
+Why hold the poetry reading so late?
+#work
+Companies hold job fairs on campus.
+Managers prefer to hold interviews online.
+We might hold a staff meeting after lunch.
+Both firms will hold training sessions abroad.
+Does your office hold weekly briefings?
+#charity
+Volunteers hold sales to raise money.
+The shelter plans to hold an open day.
+Churches sometimes hold dinners for local families.
+Students will hold a charity walk.
+Who can hold a fundraiser this month?
+#press
+The mayor will hold a press conference.
+Reporters asked organizers to hold another briefing.
+Officials rarely hold press events after midnight.
+The team intends to hold a media event.
+Both leaders may hold a joint news conference.
+@balance.steady
+#bike
+Practice helps young riders keep their balance.
+His bicycle shook as he lost his balance.
+Can you maintain your balance while turning?
+She regained her balance before falling.
+Slow cycling requires excellent balance.
+#dance
+Dancers need balance as well as strength.
+Her perfect balance impressed the judges.
+One wrong step upset my balance.
+We practiced balance on one foot.
+The final turn tested his balance.
+#hiking
+Walking sticks improve balance on steep paths.
+My heavy backpack affected my balance.
+Hikers spread their arms for balance.
+Loose rocks made me lose my balance.
+I recovered my balance near the edge.
+#boats
+The sailor struggled to regain his balance.
+Waves threw the passengers off balance.
+Standing on deck takes good balance.
+His sense of balance improved at sea.
+A sudden turn disturbed our balance.
+#skating
+Skaters develop balance through regular practice.
+She bent her knees for better balance.
+A patch of ice upset his balance.
+I nearly lost my balance on skates.
+Without balance every jump becomes difficult.
+#stage
+The acrobat showed remarkable balance.
+His long pole helped him maintain balance.
+A gust of wind threatened her balance.
+Tightrope walkers rely on a keen sense of balance.
+He shifted his weight to restore balance.
+#gym
+This move challenges your balance.
+Gymnasts train for flexibility and balance.
+Beginners can use the wall for balance.
+Her balance improved after weeks of practice.
+He stumbled but found his balance again.
+#bus
+I grabbed a rail for balance.
+A sudden stop cost me my balance.
+Standing passengers struggled to keep their balance.
+The bus lurched and upset her balance.
+He leaned forward to recover his balance.
+@balance.funds
+#bank
+I checked my bank balance online.
+My account shows a positive balance.
+Interest increased her savings balance slightly.
+A teller confirmed the available balance.
+Do you know your checking account balance?
+#card
+What balance remains on my travel card?
+The screen displayed a low card balance.
+Adding money increased the balance immediately.
+My bus pass has a small balance left.
+A single trip used the remaining balance.
+#payments
+Please pay the outstanding balance by Friday.
+The deposit reduced our unpaid balance.
+When is the final balance due?
+I paid off my credit card balance.
+Her statement still shows a balance owing.
+#phone
+A message warned me about my low balance.
+He added credit to his phone balance.
+Calls abroad quickly consumed the prepaid balance.
+Where can I see my mobile balance?
+Your balance updates after every call.
+#budget
+We spent the remaining balance on books.
+The project account has no balance left.
+Our treasurer reported a healthy cash balance.
+The club carried its balance into July.
+Donations raised the fund balance considerably.
+#app
+Open the app to view your balance.
+A refund appeared in my wallet balance.
+Enter your code to display the balance.
+Transfers may change the available balance.
+She refreshed the page after checking her balance.
+#gift
+This gift card still has a balance.
+The cashier checked its balance for me.
+Use the remaining balance before December.
+My receipt lists the gift certificate balance.
+Your purchase exceeds the balance on this voucher.
+#loans
+Each payment lowers the loan balance.
+Our mortgage balance fell below ten thousand dollars.
+Interest charges depend on your remaining loan balance.
+What is the balance of her student loan?
+He cleared the entire balance last month.
+@exercise.activity
+#walking
+A daily walk provides gentle exercise.
+Walking uphill gives us plenty of exercise.
+She walks to work for exercise.
+Is a short stroll enough exercise?
+Weekend walks are my favorite form of exercise.
+#campus
+Students get exercise by playing basketball.
+Our campus offers several outdoor exercise areas.
+I enjoy morning exercise before lectures.
+Friends often meet for exercise after class.
+Cycling across campus gives me some exercise.
+#pool
+Swimming is excellent physical exercise.
+The pool offers exercise classes for adults.
+Water exercise is popular among older swimmers.
+Laps before work provide regular exercise.
+She chose swimming as her main exercise.
+#routine
+Regular exercise fits into my weekly routine.
+He sets aside an hour for exercise.
+Do you prefer indoor or outdoor exercise?
+Daily exercise became a family habit.
+We combine light exercise with music.
+#gym
+The gym has new exercise equipment.
+I enjoy physical exercise with friends.
+Members can join group exercise sessions.
+A trainer introduced several forms of exercise.
+My exercise routine includes lifting weights.
+#office
+Desk workers often get little exercise.
+I take the stairs for extra exercise.
+Colleagues arrange a lunch hour exercise group.
+Work leaves her little time for exercise.
+Short walks provide exercise between meetings.
+#leisure
+Gardening gives my parents useful exercise.
+Some people dance for fun and exercise.
+Even a casual game offers exercise.
+He gets most of his exercise outdoors.
+Hiking combines exercise with beautiful scenery.
+#research
+Researchers recorded hours of physical exercise.
+The survey asked about weekly exercise habits.
+Participants reported more exercise during summer.
+The study compares running with moderate exercise.
+Volunteers kept a record of daily exercise.
+@exercise.use
+#vote
+Citizens can exercise their voting rights freely.
+Students exercise their right to vote in elections.
+All members may exercise voting privileges.
+Many graduates exercise this right by mail.
+Voters came early to exercise their democratic rights.
+#authority
+Managers exercise authority over daily operations.
+The director can exercise considerable power.
+Local councils exercise control over spending.
+Who may exercise these official powers?
+Judges exercise authority within legal limits.
+#speech
+Writers exercise their freedom of expression.
+Protesters exercise a right to speak openly.
+Students may exercise free speech on campus.
+Reporters exercise their right to ask questions.
+We exercise this freedom through public debate.
+#ownership
+Owners can exercise control over their property.
+Investors exercise voting rights at annual meetings.
+Partners exercise equal power in the company.
+Shareholders may exercise an option to sell.
+Trustees exercise authority over the fund.
+#choice
+Consumers exercise their right to choose.
+Adults may exercise personal freedom in private matters.
+Families exercise choice when selecting schools.
+Customers exercise their right to cancel orders.
+Members can exercise this privilege once yearly.
+#governance
+Parliament can exercise oversight of public spending.
+Leaders should exercise power responsibly.
+Elected officials exercise powers defined by law.
+Governors may exercise a veto in certain cases.
+Regional bodies exercise limited legislative powers.
+#privacy
+Individuals exercise control over personal information.
+Online users exercise privacy rights through account settings.
+Employees may exercise a right of access.
+How can customers exercise their legal rights?
+Parents exercise these rights for young children.
+#union
+Workers exercise their right to organize.
+Unions exercise influence through collective bargaining.
+Labor groups exercise the freedom to assemble.
+Delegates may exercise powers granted by members.
+Employees exercise their rights through elected representatives.

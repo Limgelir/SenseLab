@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "catalogVersion": 1,
+  "catalogMappingSha256": "b20d58b540c49c1586bc7586c017ea8454d31f67de9fa8d0acb7ba42e40e6761",
+  "batches": 20,
+  "wordLevels": ["L1", "L2", "L3"],
+  "partsOfSpeech": ["n", "v", "adj"],
+  "roles": ["start", "contrast", "guided", "transfer", "retry", "extra"],
+  "perSense": {
+    "practice": { "Q1": 5, "Q2": 5, "Q3": 5 },
+    "corpus": { "train": 30, "validation": 5, "test": 5 }
+  },
+  "commonFields": [
+    "schemaVersion", "catalogVersion", "batch", "sentenceId", "purpose",
+    "groupId", "sentence", "wordId", "targetIndex", "correctSense"
+  ],
+  "practiceFields": [
+    "questionId", "choiceIds", "questionLevel", "roles", "scene",
+    "cueIndices", "cueWords", "translation", "explanation", "hint"
+  ]
+}

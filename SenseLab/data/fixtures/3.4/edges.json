@@ -1,0 +1,104 @@
+[
+  {
+    "word": "issue",
+    "sentence": "I subscribed after reading the July issue of that magazine.",
+    "kind": "challenge",
+    "gold": "issue.edition"
+  },
+  {
+    "word": "yield",
+    "sentence": "The new survey may yield valuable information about readers.",
+    "kind": "challenge",
+    "gold": "yield.produce"
+  },
+  {
+    "word": "point",
+    "sentence": "She made a strong point during the debate on tuition.",
+    "kind": "challenge",
+    "gold": "point.idea"
+  },
+  {
+    "word": "concern",
+    "sentence": "These new rules concern only visitors to the library.",
+    "kind": "challenge",
+    "gold": "concern.involve"
+  },
+  {
+    "word": "interest",
+    "sentence": "There was interest.",
+    "kind": "guard",
+    "reason": "no-context"
+  },
+  {
+    "word": "plant",
+    "sentence": "The plant.",
+    "kind": "guard",
+    "reason": "no-context"
+  },
+  {
+    "word": "issue",
+    "sentence": "That issue?",
+    "kind": "guard",
+    "reason": "no-context"
+  },
+  {
+    "word": "interest",
+    "sentence": "They acted in the public interest yesterday.",
+    "kind": "guard",
+    "reason": "outside-senses"
+  },
+  {
+    "word": "current",
+    "sentence": "The electric current stopped when they unplugged the lamp.",
+    "kind": "guard",
+    "reason": "outside-senses"
+  },
+  {
+    "word": "capital",
+    "sentence": "Start each sentence with a capital letter please.",
+    "kind": "guard",
+    "reason": "outside-senses"
+  },
+  {
+    "word": "bank",
+    "sentence": "Our hospital opened a blood bank last spring.",
+    "kind": "guard",
+    "reason": "outside-senses"
+  },
+  {
+    "word": "charge",
+    "sentence": "They might charge him with theft at the station.",
+    "kind": "guard",
+    "reason": "outside-senses"
+  },
+  {
+    "word": "camera",
+    "sentence": "The camera needs new batteries.",
+    "kind": "guard",
+    "reason": "unsupported"
+  },
+  {
+    "word": "apple",
+    "sentence": "An apple fell from the tree.",
+    "kind": "guard",
+    "reason": "unsupported"
+  },
+  {
+    "word": "interest",
+    "sentence": "We read three stories at school.",
+    "kind": "guard",
+    "reason": "missing-target"
+  },
+  {
+    "word": "interest",
+    "sentence": "Interest in interest rates has grown.",
+    "kind": "guard",
+    "reason": "ambiguous-target"
+  },
+  {
+    "word": "bank",
+    "sentence": "Zorvax bank quolent.",
+    "kind": "guard",
+    "reason": "no-match"
+  }
+]

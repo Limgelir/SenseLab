@@ -1,0 +1,294 @@
+@book.volume
+#library
+I borrowed a book about space.
+This library book is due tomorrow.
+Please return the book before noon.
+Our librarian recommended a fascinating book.
+She found the book on a high shelf.
+#reading
+His favorite book has twenty chapters.
+I read a book before bed.
+What book are you reading now?
+She finished the last page of her book.
+That book kept me awake all night.
+#writing
+My brother wrote a book about farming.
+The author signed my copy of the book.
+Her first book sold well abroad.
+He spent years researching his latest book.
+Publishers liked the ending of our book.
+#gift
+Grandma sent me a picture book.
+We bought a book for his birthday.
+A rare book makes a thoughtful gift.
+She wrapped the poetry book in paper.
+My present was a book of fairy tales.
+#study
+Our history book includes detailed maps.
+Open your book at chapter three.
+Each student needs a grammar book.
+This science book explains how stars form.
+I highlighted several passages in my book.
+#store
+The book costs less online.
+A colorful book caught my eye.
+They sell a popular travel book here.
+I ordered a secondhand book yesterday.
+That book is currently out of print.
+#club
+Our club discusses a book each month.
+Everyone enjoyed the book except me.
+Which book should our group discuss next?
+We shared our opinions about the book.
+Members voted for a mystery book.
+#objects
+A thick book lay on the desk.
+He put a bookmark inside his book.
+The book had a worn leather cover.
+I packed one paperback book for vacation.
+Several pages fell from the old book.
+@book.reserve
+#hotel
+We need to book accommodation tonight.
+Can I book a double room online?
+Tourists should book hotels before summer.
+They called to book three rooms upstairs.
+Please book a suite with a balcony.
+#flight
+Book your flight before prices rise.
+She helped me book an airline ticket.
+Travelers can book seats through our website.
+Which airline did you book with?
+We hope to book a direct flight.
+#food
+Should we book a table for dinner?
+I called ahead to book lunch.
+Couples often book window seats here.
+Please book a private dining room.
+Guests must book brunch in advance.
+#tickets
+Fans rushed to book concert tickets.
+How can I book seats for the play?
+Students may book theater tickets at school.
+We decided to book the evening show.
+Book early for the opening performance.
+#sport
+Members book tennis courts online.
+Can we book the gym for Saturday?
+Players should book practice sessions early.
+I forgot to book a swimming lane.
+Teams must book the field through reception.
+#meetings
+Please book the conference room for Friday.
+She offered to book a meeting space.
+Staff can book desks using this app.
+We should book a hall for graduation.
+Did you book the lecture room yesterday?
+#travel
+Visitors can book a guided tour.
+I want to book a rental car.
+Let us book a cruise next spring.
+Families usually book holiday packages in January.
+Our guide helped book the airport shuttle.
+#services
+Call to book an appointment today.
+Clients book lessons through my website.
+How far ahead should I book a haircut?
+We can book a photographer for June.
+Parents may book individual sessions with teachers.
+@measure.quantify
+#length
+Use a ruler to measure the line.
+We need to measure each wooden plank.
+Tailors measure sleeves with a tape.
+Can you measure the doorway in centimeters?
+Students measure the length of their desks.
+#temperature
+Scientists measure temperature at different depths.
+A thermometer helps us measure water temperature.
+We measure indoor air temperature every hour.
+Sensors measure how hot the engine gets.
+They measure soil temperature before planting.
+#time
+We use a stopwatch to measure speed.
+Clocks measure time in seconds.
+Researchers measure how long each task takes.
+Can we measure reaction time accurately?
+Coaches measure the time between laps.
+#weight
+Scales measure the mass of each sample.
+Bakers measure flour in grams.
+Students measure the weight of stones.
+How do engineers measure heavy loads?
+We can measure each package with digital scales.
+#water
+Farmers measure rainfall with simple instruments.
+Markings help us measure liquid volume.
+Divers measure the depth of the lake.
+Sensors measure river levels during storms.
+We measure water flow in liters per second.
+#weather
+Instruments measure wind speed at sea.
+Experts measure air pressure every morning.
+This device can measure humidity accurately.
+Weather stations measure the amount of sunshine.
+Researchers measure how much snow falls overnight.
+#progress
+Teachers measure progress with weekly tests.
+Surveys measure student satisfaction on a numerical scale.
+We measure sales growth in percentages.
+How can researchers measure changes in income?
+Analysts measure productivity by counting completed tasks.
+#space
+Astronomers measure the distance between stars.
+Satellites measure the height of ocean waves.
+Pilots measure altitude using special instruments.
+Engineers measure angles with precise tools.
+Scientists measure the size of distant planets.
+@measure.action
+#traffic
+A new safety measure limits traffic near schools.
+Officials proposed a measure to reduce congestion.
+The bridge closure was an emergency safety measure.
+Drivers welcomed the latest road safety measure.
+The council adopted this measure after several delays.
+#environment
+Recycling is one measure to reduce waste.
+A new measure restricts plastic packaging.
+The city introduced a measure to protect wetlands.
+Officials defended this pollution control measure.
+Planting trees was an effective cooling measure.
+#budget
+The company adopted a cost saving measure.
+A temporary measure froze executive pay.
+Managers announced another measure to cut expenses.
+This budget measure reduced travel spending.
+Shorter opening hours were an emergency measure.
+#school
+Extra classes are a measure to improve reading.
+Teachers proposed a measure against cheating.
+The school introduced a new safety measure.
+Parents supported this measure to reduce homework.
+Smaller classes were a popular reform measure.
+#weather
+Officials announced a measure to prevent flooding.
+Sandbags served as a temporary protective measure.
+This emergency measure kept streets clear.
+Canceling flights was a precautionary measure.
+The city adopted another measure against drought.
+#access
+A new measure improves access for disabled visitors.
+The library approved a measure extending opening hours.
+Students welcomed this measure to lower fees.
+Free tickets were an important support measure.
+The council proposed another measure to improve transport.
+#farm
+Water limits became a necessary measure.
+Farmers adopted a measure to protect crops.
+The government introduced a relief measure for growers.
+Each conservation measure saves valuable soil.
+Crop rotation is a useful measure against pests.
+#work
+Flexible hours were one measure to retain staff.
+Managers introduced a measure to improve communication.
+Workers requested a measure to reduce overtime.
+The new training measure improved service.
+Employers agreed to this measure after talks.
+@impose.enforce
+#tax
+Governments sometimes impose taxes on imports.
+The council may impose a tourist tax.
+Lawmakers voted to impose higher fuel duties.
+Will officials impose a tax on sugar?
+Several cities impose fees on empty homes.
+#fine
+Courts can impose heavy fines for pollution.
+Officials may impose penalties on dishonest sellers.
+The league will impose a fine for misconduct.
+Regulators often impose financial penalties.
+Schools sometimes impose fines for lost books.
+#limit
+Cities impose speed limits near parks.
+Schools may impose limits on screen time.
+Authorities could impose water restrictions this summer.
+Some banks impose limits on cash withdrawals.
+Some events impose strict age restrictions.
+#rules
+Colleges impose strict rules during exams.
+The company may impose a dress code.
+Local officials impose new building standards.
+Can schools impose attendance requirements?
+The board decided to impose stricter regulations.
+#trade
+Nations may impose tariffs on foreign goods.
+The government plans to impose export controls.
+Several countries impose restrictions on imports.
+Officials could impose a temporary trade ban.
+Will they impose quotas on steel imports?
+#travel
+Authorities impose travel restrictions during storms.
+The airport may impose baggage limits.
+Airlines impose charges for extra bags.
+Officials decided to impose a parking ban.
+Cities impose restrictions on tourist buses.
+#hours
+Teachers sometimes impose strict deadlines.
+Managers can impose limits on working hours.
+The library will impose shorter borrowing periods.
+Schools impose time limits during tests.
+Organizers may impose a deadline for applications.
+#sports
+Referees can impose penalties during matches.
+Sports bodies impose rules on equipment.
+The club voted to impose a smoking ban.
+Officials may impose a suspension for misconduct.
+Coaches sometimes impose strict training schedules.
+@impose.burden
+#visit
+We seldom impose on anyone for overnight accommodation.
+Would another night impose too much on you?
+I left early because I feared I might impose.
+Guests should never impose on a host's generosity.
+I hope our visit will not impose on anyone.
+#ride
+I hate to impose but could you drive me home?
+Would it be unfair to impose on him for transport?
+We took a taxi rather than impose on neighbors.
+Asking for another lift might impose on her.
+They did not want to impose on our driver.
+#meal
+I hope joining you for lunch will not impose on your family.
+I would hate to impose by staying for dinner.
+We brought food so we would not impose.
+Unexpected dinner guests may impose on busy families.
+She declined supper because she feared she might impose.
+#help
+Do I impose too often by asking for help?
+Am I starting to impose by asking for help every day?
+I hesitate to impose when everyone is busy.
+Please tell me if my requests impose on you.
+Asking again would impose on his kindness.
+#family
+Students sometimes impose on relatives for free housing.
+He refused to impose on his elderly parents.
+I never meant to impose on your family.
+I hired a sitter so I would not impose on Grandma.
+Staying longer might impose on my sister.
+#time
+I dislike having to impose on your time.
+Would a longer call impose on your time?
+I ended our conversation before I could impose.
+Please forgive me if I impose on your patience.
+She fears her frequent visits impose on others.
+#moving
+Would it impose on you to help us move?
+They paid movers because they hated to impose.
+Even generous neighbors mind when we impose too often.
+Asking him to carry everything would really impose on him.
+I try never to impose on people for free labor.
+#study
+Can I impose on you to check my essay?
+Students should not impose on tutors after hours.
+She worried extra questions might impose on her teacher.
+I hesitate to impose on classmates for notes.
+We try not to impose on professors outside class.

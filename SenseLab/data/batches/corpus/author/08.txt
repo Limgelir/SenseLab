@@ -1,0 +1,294 @@
+@match.game
+#tennis
+The tennis match lasted three hours.
+Rain interrupted play during our match.
+Both players shook hands after the match.
+Her first singles match drew a crowd.
+He served well throughout the match.
+#football
+Two late goals settled the match.
+Our football match attracted local fans.
+The striker missed an important league match.
+Supporters celebrated a dramatic match victory.
+The match referee awarded a penalty.
+#chess
+Experts analyzed every move of the match.
+Our chess team lost its opening match.
+A young master won the final match.
+The match ended after forty moves.
+Who played white in yesterday's match?
+#tickets
+Fans queued for match tickets.
+We bought seats for the championship match.
+Admission to the match costs extra.
+Thousands watched the match from packed stands.
+Tickets sold out before match day.
+#broadcast
+Radio stations broadcast the match live.
+I recorded last night's match.
+Commentators discussed the match at halftime.
+The televised match began after the news.
+Fans followed match scores online.
+#school
+The school arranged a friendly match.
+Our team trained before the volleyball match.
+The coach selected twelve players for Saturday's match.
+Classmates cheered throughout our basketball match.
+A knee injury forced him out of the match.
+#result
+The match finished without a winner.
+One point separated the teams after the match.
+Nobody expected the visitors to win this match.
+A drawn match earned both teams points.
+A win in this match means qualification.
+#fire
+Fireworks followed an exciting match.
+Stadium lights failed during the match.
+Smoke delayed a local baseball match.
+Volunteers lit torches before the international match.
+Television cameras caught the fire alarm interrupting play during a match.
+@match.stick
+#candles
+She lit three candles with one match.
+A match flared beside the birthday cake.
+Bring a match for this candle.
+One match was enough to light the room.
+He held the match against the wick.
+#camp
+We struck a match beside the campfire.
+One dry match saved our camping trip.
+He used his last match to ignite leaves.
+The match flame caught the dry grass.
+Campers packed a waterproof match container.
+#rain
+The wet match would not burn.
+Water ruined our last match.
+I dried a match near the heater.
+Damp wood resisted the burning match.
+Not a single match stayed dry.
+#wind
+A breeze blew my match out.
+Shield the match flame with your hand.
+The match went dark in the wind.
+A sudden gust extinguished his burning match.
+My trembling fingers dropped the lit match.
+#box
+Take another match from that box.
+Strike the match against the rough edge.
+The match head was bright red.
+A broken match lay inside the matchbox.
+The box contained one unused match.
+#stove
+The stove caught fire with the first match.
+A match burned near the stove door.
+He touched a match to the paper.
+The kitchen drawer held a spare match.
+Mother dropped the spent match into water.
+#light
+Darkness returned when our match died.
+The match gave just enough light to read.
+A tiny match flame lit her face.
+His match burned for several seconds.
+By the light of a match I found my keys.
+#sport
+A football fan borrowed a match for his lantern.
+The coach found a charred match under a seat.
+Before kickoff a match lit the ceremonial torch.
+We struck one match to light the grill after practice.
+A chess player dropped a burning match outdoors.
+@subject.discipline
+#science
+Chemistry became my best subject.
+Each science subject includes laboratory work.
+Students chose physics as an extra subject.
+Biology is a required subject here.
+Her favorite subject involves studying stars.
+#arts
+Music is a popular school subject.
+Drawing became a separate subject last year.
+Art was the only subject I passed.
+The college introduced drama as a subject.
+Dance is an optional subject for seniors.
+#assessment
+The exam covers one subject per day.
+Which subject earned you the highest grade?
+He failed a compulsory subject twice.
+I received marks for every subject.
+A subject teacher checks the final papers.
+#choice
+I chose history as my main subject.
+Students may select one additional subject.
+French was an optional subject at college.
+Her adviser recommended a second subject.
+Picking a university subject takes time.
+#teaching
+Our teacher specializes in one subject.
+Subject teachers design their own lessons.
+The textbook makes a difficult subject easier.
+I trained to teach a new subject.
+Every subject needs a clear syllabus.
+#math
+Mathematics is a core subject.
+Geometry is my hardest subject this term.
+My tutor makes this subject less frightening.
+The subject requires strong number skills.
+I study my weakest subject every evening.
+#reform
+Coding became a compulsory subject for beginners.
+The new curriculum dropped one subject.
+Schools offer economics as a separate subject.
+The board added a language subject.
+Each subject gets three lessons weekly.
+#trials
+The pilot class voted science its favorite subject.
+Psychology is a subject taught through experiments.
+A study ranked English as the easiest subject.
+Volunteers taught this school subject online.
+The research team examined exam marks by subject.
+@subject.participant
+#consent
+Every subject agreed to the experiment.
+The subject signed before testing began.
+No subject joined without written consent.
+Researchers explained the risks to each subject.
+One subject refused permission for recording.
+#memory
+A subject memorized ten words.
+We asked each subject to recall names.
+The subject recognized only familiar faces.
+Each subject viewed pictures before the memory test.
+Our youngest subject remembered every detail.
+#sleep
+The subject slept for seven hours.
+Sensors recorded each subject during sleep.
+One subject woke before the alarm.
+We monitored breathing while the subject slept.
+Every subject spent a night in the lab.
+#health
+The nurse weighed the subject twice.
+Each subject provided a urine sample.
+Doctors examined the subject after treatment.
+One subject reported feeling tired.
+Researchers checked each subject for fever.
+#controls
+A computer assigned each subject to a group.
+One subject received an inactive tablet.
+Neither subject knew which treatment was real.
+Researchers gave the control subject plain water.
+Each subject followed the same trial schedule.
+#behavior
+The subject pressed a green button.
+We recorded how quickly each subject reacted.
+One subject stopped answering questions.
+The camera followed the subject across the room.
+Researchers asked the subject to smile.
+#recruiting
+We recruited a volunteer as our first subject.
+Each subject earned a small payment.
+A subject may leave the study freely.
+The oldest subject was eighty years old.
+One subject withdrew for personal reasons.
+#education
+A subject read aloud from a school textbook.
+Researchers observed each subject solving math problems.
+The teacher volunteered as a research subject.
+One subject answered all the history questions correctly.
+A school pupil became our youngest test subject.
+@constitute.form
+#work
+Women constitute a majority of employees.
+Part time workers constitute nearly half our staff.
+Engineers constitute the largest professional group.
+Young graduates constitute a third of recruits.
+Volunteers constitute most of the workforce here.
+#budget
+Housing costs constitute half our monthly expenses.
+Fees constitute a small portion of income.
+Salaries constitute the largest budget item.
+Donations constitute most of our funding.
+Food and travel constitute major expenses.
+#territory
+Small islands constitute much of the country.
+Three villages constitute one administrative district.
+These regions constitute the northern half of the province.
+Several valleys together constitute this national park.
+Two towns constitute its main population centers.
+#parts
+These bones constitute the human hand.
+Bricks constitute the outer wall.
+Three layers constitute the protective coating.
+Several organs constitute the digestive system.
+These pieces constitute a complete set.
+#students
+Foreign students constitute a quarter of enrollment.
+Adults constitute most evening learners.
+Local students constitute the largest group on campus.
+First year students constitute nearly half the club.
+Women constitute sixty percent of graduates.
+#diet
+Grains constitute the bulk of their diet.
+Vegetables constitute half this meal.
+Nuts constitute a major source of protein.
+Carbohydrates constitute most of its calories.
+Water and fiber constitute much of this fruit.
+#texts
+Two chapters constitute the introduction.
+These essays constitute a single volume.
+Short stories constitute most of the collection.
+Five reports together constitute the annual review.
+Eight units constitute our course.
+#rules
+Legal fees constitute a large budget share.
+Safety violations constitute only a tenth of reported cases.
+Five clauses constitute the final section.
+Criminal cases constitute half the workload.
+Written complaints constitute the majority of reports.
+@constitute.qualify
+#contract
+Late deliveries may constitute a breach of contract.
+False statements can constitute grounds for dismissal.
+Does a payment constitute acceptance?
+These changes would constitute a new agreement.
+Repeated delays constitute default under our terms.
+#proof
+Rumors alone cannot constitute evidence.
+Do these results constitute sufficient proof?
+Small differences may not constitute a meaningful finding.
+Two examples hardly constitute a reliable sample.
+Personal opinions do not constitute scientific facts.
+#health
+Such symptoms may constitute an emergency.
+Missed meals alone rarely constitute a serious problem.
+These conditions could constitute a health risk.
+Does this injury constitute a disability?
+The findings constitute a warning for staff.
+#ethics
+Uncredited quotations can constitute plagiarism.
+Such gifts may constitute a conflict of interest.
+Insults in writing can constitute bullying.
+Would copying a chart constitute misconduct?
+Minor mistakes need not constitute dishonesty.
+#politics
+A promise does not constitute political action.
+Do the changes constitute real reform?
+These steps constitute a major victory for voters.
+Peaceful protests hardly constitute a threat.
+The vote may constitute a turning point.
+#success
+What would constitute success for this team?
+Improved scores constitute a genuine achievement.
+Two losses hardly constitute a crisis.
+Small savings can constitute significant progress.
+These results might constitute a breakthrough.
+#privacy
+Sharing passwords may constitute a security violation.
+Would storing names constitute a privacy risk?
+Such behavior can constitute an invasion of privacy.
+Hidden fees may constitute unfair practice.
+Sending this information could constitute a serious offense.
+#quantity
+Even a small amount can constitute waste.
+Three missed sessions constitute a failing grade.
+A single error does not constitute a pattern.
+Does a narrow majority constitute public approval?
+A tiny share may constitute a financial interest.

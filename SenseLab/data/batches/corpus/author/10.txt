@@ -1,0 +1,294 @@
+@cover.place
+#kitchen
+Cover leftovers before putting them away.
+Please cover the soup with this plate.
+I use foil to cover hot dishes.
+A clean towel can cover rising dough.
+Cover the cake to keep flies away.
+#weather
+Gray clouds cover the mountains.
+Fresh snow will cover the path.
+Fog began to cover our valley.
+Fallen leaves cover the wet road.
+Thick ice can cover shallow lakes.
+#body
+Cover your mouth when coughing.
+She used gloves to cover her hands.
+A warm hat should cover both ears.
+Pull the blanket up to cover your shoulders.
+She raised an arm to cover her eyes.
+#repair
+We used paint to cover old marks.
+A rug can cover damaged flooring.
+Cover cracks with a thin layer of plaster.
+These tiles cover the entire wall.
+Workers used plastic to cover the roof.
+#garden
+Farmers cover young plants during cold nights.
+Roots spread to cover bare ground.
+Cover the seeds lightly with soil.
+Vines cover the wooden gate.
+Leaves will soon cover that fence.
+#home
+Sheets cover the furniture upstairs.
+Close the curtains to cover both windows.
+A picture could cover the stain.
+Please cover the table before painting.
+Books and papers cover my desk.
+#travel
+Use a towel to cover the seat.
+Cover your backpack when it rains.
+Dust began to cover our luggage.
+Thick blankets cover each hotel bed.
+We found branches to cover the tent.
+#media
+Newspapers cover the freshly painted floor.
+The reporter had to cover her camera with plastic.
+Tape can cover the logo during filming.
+A journalist used notes to cover a coffee stain.
+Posters advertising the news channel cover the windows.
+@cover.report
+#politics
+Our correspondent will cover the election tonight.
+Newspapers cover debates between candidates.
+She joined a television team to cover parliament.
+Several reporters cover city politics daily.
+Local media cover every council meeting.
+#sports
+He writes for a magazine and will cover tennis.
+Sports reporters cover games across the country.
+Our station plans to cover the finals live.
+We sent a journalist to cover the marathon.
+Which channel will cover the opening match?
+#weather
+News teams rushed south to cover the storm.
+A reporter arrived to cover flood recovery.
+Radio crews cover local weather events.
+Reporters cover changing conditions from the coast.
+Two journalists stayed behind to cover the snowfall.
+#culture
+The arts editor will cover the festival.
+Newspapers rarely cover student concerts.
+Our critics cover new theater productions.
+Reporters flew overseas to cover the awards.
+Local channels cover the parade each spring.
+#business
+I cover financial news for a website.
+Business journalists cover changes in banking.
+The editor sent him to cover trade talks.
+Several newspapers cover the annual budget announcement.
+Radio reporters cover factory closures.
+#court
+Our paper will cover the hearing.
+Reporters need permission to cover the trial.
+I cover court news every afternoon.
+The network sent journalists to cover the ruling.
+News agencies cover high profile cases abroad.
+#community
+Student journalists cover campus events.
+Local papers cover neighborhood meetings.
+Volunteers cover school sports for our newsletter.
+We need a reporter to cover education.
+The radio station will cover the charity fair.
+#surfaces
+News crews will cover the bridge repairs.
+Reporters cover the debate about roof materials.
+A journalist came to cover the art exhibition.
+Despite thick fog broadcasters will cover the race.
+Cameras are ready to cover the snow festival.
+@concern.worry
+#safety
+The broken gate caused concern about safety.
+Parents expressed deep concern for injured children.
+Growing concern about traffic prompted protests.
+Officials listened with concern to accident reports.
+Risk of injury remains a serious concern.
+#health
+His declining health caused concern at home.
+We watched with concern as her fever rose.
+Mothers voiced concern over air quality.
+The doctor noticed concern in my voice.
+Fear of infection sparked public concern.
+#money
+Rising rent is a source of concern.
+Investors showed concern about falling profits.
+Budget cuts caused concern among teachers.
+She expressed concern over her debt.
+Families shared a growing concern about food prices.
+#environment
+Scientists voiced concern about melting ice.
+The pollution figures gave us cause for concern.
+Local concern grew as fish disappeared.
+Farmers reported increasing concern about drought.
+Smoke from the factory sparked immediate concern.
+#school
+Poor results raised concern among parents.
+The teacher expressed concern for a missing student.
+His absences were a growing concern.
+I could hear concern in the principal's voice.
+The school tried to calm public concern.
+#family
+My family called out of genuine concern.
+Her face showed concern rather than anger.
+He hid his concern behind a smile.
+Our letters expressed concern for his welfare.
+Please forgive my excessive concern about your safety.
+#public
+A new report stirred widespread concern.
+Concern spread through the village after the announcement.
+Ministers sought to calm growing concern.
+Public concern over crime has increased.
+A survey showed deep concern about unemployment.
+#documents
+Those clauses caused concern among applicants.
+A note of concern appears in the final report.
+The timetable raised concern about long shifts.
+New regulations prompted concern over privacy.
+Readers expressed concern about missing data.
+@concern.involve
+#books
+These articles concern modern architecture.
+Three essays concern the history of transport.
+Most chapters concern trade between countries.
+The closing paragraphs concern literary style.
+Her latest books concern farming methods.
+#contracts
+The final clauses concern insurance payments.
+Some provisions concern delivery dates alone.
+These terms concern property rights.
+Two sections concern cancellation procedures.
+Several articles of the treaty concern fishing rights.
+#research
+Our questions concern diet and sleep.
+Current studies concern soil temperature.
+Both experiments concern the behavior of light.
+The findings concern only adult language learning.
+Their main theories concern climate change.
+#agendas
+Today's discussions concern school fees.
+These meetings concern summer schedules.
+The remaining agenda items concern office supplies.
+Negotiations concern the distribution of costs.
+Friday's talks will concern regional trade.
+#records
+Most documents concern factory inspections.
+The earliest records concern local taxes.
+Several entries concern land sales.
+Letters in this box concern travel arrangements.
+These papers mainly concern medical history.
+#training
+The examples concern classroom management.
+Our first exercises concern verb endings.
+Two lessons concern basic geometry.
+The exam questions concern river systems.
+Final assignments concern business writing.
+#news
+Both news stories concern the same election.
+Recent headlines concern changes in education.
+The reports concern oil prices abroad.
+Several interviews concern film production.
+Radio programs this week concern rural life.
+#risk
+The first two warnings concern road closures.
+Our safety questions concern the emergency exits.
+The guidelines concern fire prevention.
+The complaints concern noise after midnight.
+Those anxious messages concern a train delay.
+@reflect.return
+#mirrors
+Flat mirrors reflect objects without distortion.
+A mirror can reflect a beam sideways.
+Angled mirrors reflect light around corners.
+Both surfaces reflect my face clearly.
+These mirrors reflect the stage lights.
+#water
+Quiet lakes reflect distant mountains.
+Puddles reflect shop lights at night.
+The water began to reflect the rising sun.
+Pools reflect the shapes of passing clouds.
+Smooth waves reflect pale moonlight.
+#sun
+White roofs reflect solar energy.
+Snow can reflect bright sunlight upward.
+Painted walls reflect the morning sun.
+Bright colors reflect more sunlight than dark colors.
+Clouds reflect part of the incoming light.
+#sound
+Hard surfaces reflect sound waves.
+The canyon walls reflect our voices.
+Ceilings reflect music back toward listeners.
+Across the lake cliffs reflect every shout.
+Empty rooms reflect sound more strongly.
+#glass
+Office windows reflect the street below.
+His glasses reflect bright computer screens.
+Glass doors reflect the setting sun.
+Curved windows reflect distorted images.
+Tall buildings reflect light into neighboring homes.
+#road
+Bicycle strips reflect light at night.
+Yellow signs reflect approaching headlights.
+Safety jackets reflect beams from cars.
+Wet roads reflect street lamps.
+Road markers reflect a driver's lights.
+#lab
+Silver coatings reflect heat away from instruments.
+Metal sheets reflect radio waves.
+Our experiment shows how prisms reflect light.
+These panels reflect radiation into a detector.
+Scientists measured how crystals reflect different colors.
+#data
+Charts show which surfaces reflect visible light.
+A survey found that windows reflect traffic noise.
+Results indicate which materials reflect heat best.
+The new designs reflect sunlight onto panels.
+Models predict how clouds reflect energy.
+@reflect.show
+#opinion
+Poll results reflect voter preferences.
+Her comments reflect popular beliefs.
+Surveys rarely reflect every opinion.
+These letters reflect growing public anger.
+Our decisions should reflect community wishes.
+#market
+Falling sales reflect lower demand.
+Rent increases reflect a housing shortage.
+Stock prices often reflect investor confidence.
+These figures reflect changes in spending.
+Local wages reflect the cost of living.
+#culture
+Traditional songs reflect local values.
+The stories reflect village customs.
+Festivals reflect the history of each region.
+Language can reflect social attitudes.
+These paintings reflect everyday family life.
+#feelings
+His eyes reflect deep sadness.
+My words reflect genuine gratitude.
+Her poems reflect a lonely childhood.
+The letters reflect his changing mood.
+Their smiles reflect quiet confidence.
+#school
+Grades sometimes reflect effort rather than ability.
+The test results reflect better study habits.
+Exam scores may reflect teaching quality.
+Course changes reflect student needs.
+These records reflect progress in reading.
+#research
+The figures reflect a limited sample.
+Results may reflect errors in measurement.
+Our findings reflect differences in age.
+Updated maps reflect recent population shifts.
+The data reflect only reported incidents.
+#policy
+Laws often reflect changing social values.
+Budget decisions reflect political priorities.
+Regulations reflect public concern over pollution.
+These reforms reflect a demand for fairness.
+Funding levels reflect national interest in science.
+#light
+High electricity costs reflect longer lighting hours.
+The mirror designs reflect changing tastes.
+Glass buildings reflect a desire for modernity.
+His bright clothes reflect a cheerful personality.
+Music sales reflect trends in popular culture.

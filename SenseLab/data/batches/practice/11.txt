@@ -1,0 +1,96 @@
+@break.damage 物品破损|找出会受动作影响的物品。|外力使物品碎裂或损坏
+Q1.1 Do not break the *glass.|别打碎玻璃。
+Q1.2 A fall could break this *vase.|摔一下可能打碎这个花瓶。
+Q1.3 Did you break the *window?|你打破窗户了吗？
+Q1.4 I might break a *plate.|我可能会打碎盘子。
+Q1.5 These *cups break easily.|这些杯子容易碎。
+Q2.1 One more blow will break the *lock.|再敲一下就能砸坏锁。
+Q2.2 Be careful or you will break a *string.|小心弄断琴弦。
+Q2.3 The weight could break the wooden *shelf.|这么重可能压断木架。
+Q2.4 It takes force to break a *brick.|打碎砖块需要力气。
+Q2.5 A sudden pull might break the *chain.|猛拉可能弄断链条。
+Q3.1 During ~lunch I saw him break a *bowl.|午饭时我看见他打破一个碗。
+Q3.2 A ~sleepy child might break the *glass door by accident.|困倦的孩子可能不小心打破玻璃门。
+Q3.3 A ~holiday visitor could easily break this *ornament.|假期来访的客人很容易打碎这件装饰品。
+Q3.4 The ~pause gave us time to break the *ice on the steps.|暂停时我们有时间敲碎台阶上的冰。
+Q3.5 One careless move at ~tea can break the *teapot.|茶歇时一不小心就可能打碎茶壶。
+@break.rest 短时休整|判断句中有没有一段可计时的空隙。|这里指暂时停下活动以放松
+Q1.1 *Take a *short break.|稍微休息一下吧。
+Q1.2 Our *lunch break lasts an *hour.|午休有一小时。
+Q1.3 I *need a break from *work.|我工作累了需要休息。
+Q1.4 It is time for a *coffee break.|到喝咖啡休息的时候了。
+Q1.5 The *students enjoyed their break.|学生们很享受课间休息。
+Q2.1 We walked outside *during the *morning break.|上午休息时我们出去走了走。
+Q2.2 A ten-minute break *restored my energy.|休息十分钟让我恢复了精力。
+Q2.3 Can we *stop for a break after this *chapter?|读完这章我们能歇会儿吗？
+Q2.4 She returned from her break *refreshed.|她休息回来精神焕发。
+Q2.5 Nobody *took a break until *noon.|直到中午才有人休息。
+Q3.1 The ~glass workers *took a well-*earned break.|玻璃工人们好好休息了一会儿。
+Q3.2 We stopped for a *tea break after repairing the ~window.|修好窗户后我们停下来喝茶休息。
+Q3.3 The ~damage assessment team needed a break to *rest.|损失评估小组需要歇一歇。
+Q3.4 A ~cracked cup sat on my desk throughout the *lunch break.|整个午休期间桌上放着有裂纹的杯子。
+Q3.5 After the plate ~fell we took a break from *washing up.|盘子掉落后我们暂停洗碗歇了一会儿。
+@figure.number 统计数量|观察修饰语是描述数量还是身份。|这里指表示大小或多少的数值
+Q1.1 The sales figure *doubled.|销售数字翻了一番。
+Q1.2 Enter the exact figure in *dollars.|输入准确的美元金额。
+Q1.3 This figure exceeds a *million.|这个数字超过一百万。
+Q1.4 Check the figure with a *calculator.|用计算器核对这个数字。
+Q1.5 The final figure was *zero.|最终数字为零。
+Q2.1 We rounded the figure to two *decimal *places.|我们把数字四舍五入到两位小数。
+Q2.2 The true figure may be *twice as high.|实际数字也许高出一倍。
+Q2.3 The figure includes *tax.|这个金额含税。
+Q2.4 Nobody could supply a precise figure for *unemployment.|没人能提供准确的失业数字。
+Q2.5 Compare this figure with last year's *total.|将这个数字与去年的总数比较。
+Q3.1 The ~mayor quoted a lower figure for *spending.|市长引用了更低的支出数额。
+Q3.2 A ~celebrity raised the donation figure to a *million.|一位名人把捐款数额提高到一百万。
+Q3.3 The ~historian disputed the official figure for *deaths.|历史学家质疑官方死亡数字。
+Q3.4 The ~leader hopes to cut this figure by *half.|领导希望把这个数字减半。
+Q3.5 An ~artist *wrote the figure on a *bill.|艺术家把金额写在账单上。
+@figure.person 社会人物|试着判断谁具有句中说的特征。|这里指某个有身份或影响的人
+Q1.1 He is a leading figure in *politics.|他是政界领军人物。
+Q1.2 A public figure spoke at the *rally.|一位公众人物在集会上讲话。
+Q1.3 She became a *national figure.|她成了全国知名人物。
+Q1.4 Who is this *historical figure?|这位历史人物是谁？
+Q1.5 The poet was a *respected figure.|这位诗人是个受人尊敬的人物。
+Q2.1 A key figure in the movement was *arrested.|运动中的关键人物被捕了。
+Q2.2 Each town honored a local figure with a *statue.|每个镇都立像纪念当地名人。
+Q2.3 At school he was a popular figure among *students.|在学校他是受学生欢迎的人物。
+Q2.4 A controversial figure won the *election.|一位有争议的人物赢得选举。
+Q2.5 The novel centers on a *mysterious figure *named Rose.|小说围绕一位叫罗斯的神秘人物展开。
+Q3.1 She was a leading figure in ~statistics and *taught abroad.|她是统计学界领军人物，曾在国外任教。
+Q3.2 A senior figure at the ~bank *resigned.|银行的一位高层人物辞职了。
+Q3.3 The ~budget debate made him a prominent *political figure.|预算辩论使他成为知名政治人物。
+Q3.4 A famous figure in ~finance *addressed the class.|金融界名人给全班讲话。
+Q3.5 Our ~sales director became a public figure after his *speech.|销售主管演讲后成了公众人物。
+@demonstrate.prove 证据说明|留意主语是人还是证据。|事实或结果支持了一个判断
+Q1.1 Tests demonstrate the *need for change.|测试表明需要改变。
+Q1.2 These results demonstrate *progress.|这些结果表明有进步。
+Q1.3 The data demonstrate a clear *link.|数据表明有明确联系。
+Q1.4 Records demonstrate that costs *fell.|记录表明成本下降了。
+Q1.5 Studies demonstrate the *benefits of reading.|研究表明阅读有好处。
+Q2.1 Such delays demonstrate a lack of *planning.|这些延误表明缺乏规划。
+Q2.2 The samples demonstrate that water was *present.|样本表明曾有水存在。
+Q2.3 Her letters demonstrate a deep *understanding.|她的信表明她理解深刻。
+Q2.4 Few trials demonstrate lasting *improvement.|很少有试验表明改善能持续。
+Q2.5 The findings demonstrate how *fragile the system is.|研究结果表明系统多么脆弱。
+Q3.1 ~Protest numbers demonstrate growing *anger.|抗议人数表明愤怒在增长。
+Q3.2 Images of the ~march demonstrate the scale of *support.|游行图片表明支持规模之大。
+Q3.3 The ~crowds demonstrate that interest remains *strong.|人群表明大家兴趣依然浓厚。
+Q3.4 These ~banners demonstrate the power of *design.|这些横幅体现了设计的力量。
+Q3.5 Polls demonstrate *that voters ~oppose the *law.|民调表明选民反对这项法律。
+@demonstrate.protest 街头诉求|看人们是否在公开表达诉求。|人们集体公开表达立场
+Q1.1 Workers demonstrate *against cuts.|工人示威反对削减开支。
+Q1.2 *Students demonstrate for lower *fees.|学生示威要求降低收费。
+Q1.3 Thousands demonstrate in the *streets.|数千人在街头示威。
+Q1.4 Citizens may demonstrate *peacefully.|公民可以和平示威。
+Q1.5 We will demonstrate outside *parliament.|我们将在议会外示威。
+Q2.1 Unions called on members to demonstrate for higher *wages.|工会号召会员示威争取加薪。
+Q2.2 Despite rain they *gathered to demonstrate *against pollution.|尽管下雨他们仍集会示威反对污染。
+Q2.3 Hundreds plan to demonstrate in the town *square.|数百人计划在镇广场示威。
+Q2.4 Parents took to the *streets to demonstrate for change.|家长走上街头示威要求改变。
+Q2.5 Workers have the *right to demonstrate *peacefully in public.|工人有权公开和平示威。
+Q3.1 ~Scientists demonstrate outside the *ministry.|科学家们在部委外示威。
+Q3.2 After seeing the ~data residents chose to demonstrate *against the plan.|看到数据后居民决定示威反对计划。
+Q3.3 Despite ~evidence of progress workers still demonstrate for fair *pay.|尽管有进步迹象，工人仍示威争取公平报酬。
+Q3.4 The ~results led students to demonstrate on *campus.|结果促使学生在校园示威。
+Q3.5 ~Researchers will demonstrate in *protest at funding cuts.|研究人员将示威抗议经费削减。

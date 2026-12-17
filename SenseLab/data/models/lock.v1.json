@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "freezeSha256": "502632426f9029000c14c5b8718deb8ce17f0ce80824ca7f5e3b18492cd66ae9",
+  "lockedAt": "2026-12-14T07:21:01Z",
+  "referenceRuntime": "Node.js v26.4.0",
+  "platform": "Windows",
+  "targets": {
+    "coverage": 0.75,
+    "accuracy": 0.8,
+    "baseline": 300
+  }
+}

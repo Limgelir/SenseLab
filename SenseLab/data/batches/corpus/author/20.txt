@@ -1,0 +1,294 @@
+@record.entry
+#school
+The school keeps a record of attendance.
+Her academic record lists every course.
+Teachers update each student's record weekly.
+I requested a copy of my exam record.
+Absences appear on your school record.
+#bank
+Each bank transfer creates a permanent record.
+Check your payment record for errors.
+We found no record of that deposit.
+Customers can download a transaction record online.
+A detailed expense record helps during tax season.
+#history
+This document provides a record of village life.
+Historians found a record of the original sale.
+A written record survived the fire.
+The oldest record dates from ancient times.
+Our museum preserves a detailed historical record.
+#office
+The secretary kept a record of decisions.
+We need an accurate record of discussions.
+Check the meeting record before voting.
+That agreement appears in the official record.
+Staff filed a record of every call.
+#library
+Librarians maintain a record of borrowed books.
+This record includes the author's name.
+Our database contains a record for each title.
+She corrected the publication date in the record.
+Search your reading record by title.
+#travel
+His diary contains a record of every journey.
+The hotel has no record of our booking.
+I saved a digital record of my tickets.
+We checked the passenger record for her name.
+This stamp provides a record of your visit.
+#research
+Scientists keep a daily record of rainfall.
+Each observation requires a separate record.
+The research record includes dates and locations.
+Students compared their notes with the laboratory record.
+I made a record of each measurement.
+#store
+The shop keeps a record of purchases.
+We searched for a missing sales record.
+Customers may request a printed order record.
+Our inventory record shows twelve chairs.
+Please update the delivery record after each trip.
+@record.best
+#running
+She broke the national record for speed.
+His fastest mile set a new record.
+No runner has beaten that track record in decades.
+The champion hopes to improve her personal record.
+Yesterday's sprint shattered the previous school record.
+#swimming
+Her swim broke the world record yesterday.
+The pool record fell during the final.
+His time matched the Olympic record.
+Can she break the existing swimming record?
+Our relay team beat the national record.
+#weather
+Summer temperatures broke the local record in July.
+Rainfall broke the previous monthly record.
+The hottest day surpassed a century old record.
+Snowfall set a local record in January.
+This year's summer heat beat every earlier record.
+#sales
+December sales set a company record.
+We broke last year's revenue record.
+Online orders reached a new daily record.
+The store beat its previous sales record.
+The holiday weekend set a record for customer visits.
+#football
+Our striker broke the scoring record.
+The team set a league record for wins.
+His final goal equaled the club record.
+Nobody has beaten that championship record.
+The goalkeeper set a record for consecutive saves.
+#height
+The new tower broke the height record.
+Their balloon broke the previous record for altitude.
+Our pilot set a national altitude record.
+The tallest tree beat the previous record.
+Engineers hope to break the world record for height.
+#crowds
+Attendance reached a record at the stadium.
+The festival broke its visitor record.
+Ticket demand hit a new record yesterday.
+Fans set an attendance record last night.
+The museum welcomed a record number of visitors.
+#endurance
+The cyclist set a distance record.
+His longest ride broke a regional record.
+Her nonstop journey beat the old endurance record.
+Sailors aim to set a speed record.
+A marathon runner broke the course record.
+@reference.mention
+#speech
+The mayor made no reference to taxes.
+His speech contained a brief reference to education.
+I noticed a passing reference to our school.
+The speaker avoided any reference to cost.
+She ended with a humorous reference to childhood.
+#letter
+His letter included a reference to our trip.
+There was no reference to the missing bag.
+A casual reference to Paris surprised me.
+His note contained an unexpected reference to my parents.
+I removed a private reference from the message.
+#news
+Reporters made little reference to the dispute.
+The article contains a direct reference to unemployment.
+Her interview included a reference to the election.
+News coverage omitted any reference to students.
+A brief reference to delays appeared in print.
+#meeting
+Nobody made any reference to the earlier proposal.
+Her reference to funding started a debate.
+We heard a passing reference to staff changes.
+The chairman avoided reference to last week's vote.
+We noticed one reference to safety during the meeting.
+#story
+The story opens with a reference to winter.
+Readers noticed a hidden reference to the war.
+The final chapter makes a passing reference to home.
+His novel contains a playful reference to football.
+A single reference to childhood explains her fear.
+#film
+The film includes a quick reference to local history.
+Fans recognized a subtle reference to the original movie.
+A comic reference to school life drew laughter.
+The script makes no reference to religion.
+We missed the opening reference to ancient legends.
+#friends
+She made a joking reference to my cooking.
+His unexpected reference to the accident upset us.
+Conversation continued without further reference to money.
+A passing reference to music caught my attention.
+His reference to the wedding amused our friends.
+#class
+Our teacher made a brief reference to climate change.
+The lecture ended without reference to exams.
+I heard a familiar reference to campus life.
+A student's reference to travel led to questions.
+Her talk contained one reference to mathematics.
+@reference.source
+#authors
+Every reference should include the author's surname.
+The second reference lists three authors.
+Check the author's initials in that reference.
+One reference lacks the writer's full name.
+We corrected an author's name in the final reference.
+#titles
+Add the book title to this reference.
+The reference gives the journal title in full.
+An incomplete reference omitted the article title.
+I found a spelling mistake in the title of a reference.
+Copy the exact title into your reference.
+#journal
+The journal reference includes a volume number.
+Please add page numbers to the article reference.
+She checked each reference against the original journal citation.
+This reference lacks the journal's publication date.
+The first reference cites a research paper.
+#books
+A book reference usually names the publisher.
+Our final reference cites an old textbook.
+Which edition does this book reference list?
+The librarian checked the publication year in my reference.
+Include the translator's name in this book reference.
+#style
+Format each reference according to the citation guide.
+Put the author's name first in a reference.
+The style guide requires a date for every reference.
+This reference uses the wrong citation format.
+Italicize the journal name within the reference.
+#online
+A website reference needs a page title.
+We added an access date to our online reference.
+The reference cites a digital edition of the book.
+Include a link in each online article reference.
+Her web reference gives both author and date.
+#thesis
+My thesis includes a reference citing two historians.
+A missing reference left this quotation without a source.
+We matched each citation to a reference.
+The final reference in the bibliography names six authors.
+My supervisor requested a complete reference for that quotation.
+#editor
+Editors checked the first reference for missing citation details.
+She added a publisher to the incomplete reference.
+One reference incorrectly cites a newspaper article.
+A duplicate reference listed the same book twice.
+Check each author's name against the published reference.
+@contract.agreement
+#work
+She signed a new employment contract yesterday.
+My contract specifies weekly working hours.
+The company offered him a permanent contract.
+Both parties agreed to renew the work contract.
+Read your contract before accepting the job.
+#rent
+Our rental contract expires in June.
+The landlord prepared a written contract.
+Tenants should keep a copy of the contract.
+Does the contract allow pets inside?
+We signed the lease contract on Monday.
+#building
+The builder won a large construction contract.
+Our contract sets a deadline for completion.
+Both companies signed a bridge repair contract.
+The city awarded the contract to local engineers.
+Contractors must follow the written contract terms.
+#sales
+The sales contract lists all agreed prices.
+Buyers may cancel the contract within seven days.
+A lawyer reviewed our purchase contract.
+The supplier signed a contract for steel deliveries.
+We negotiated a better price under the contract.
+#sport
+The player signed a three year contract.
+His club offered a contract extension.
+The coach wants to renew her contract.
+Both teams discussed the terms of his contract.
+That football contract includes a signing bonus.
+#publishing
+Our publisher sent a draft contract.
+The author signed a contract for two books.
+Does your publishing contract cover digital rights?
+Her agent negotiated the final contract terms.
+Writers should study their contract before signing.
+#service
+A service contract covers equipment repairs.
+We renewed the cleaning contract last month.
+The hotel canceled its laundry contract.
+This contract requires monthly inspections.
+Our phone contract includes unlimited calls.
+#law
+Lawyers checked the contract for errors.
+The court ruled the contract valid.
+Both parties must honor their contract.
+His signature appears below the contract terms.
+A legal dispute arose over a broken contract.
+@contract.shrink
+#metal
+Steel rails contract in cold weather.
+Most metals contract when temperatures drop.
+Copper wires contract slightly during cooling.
+Will the iron ring contract overnight?
+Metal parts expand and contract with temperature.
+#wood
+Wooden doors contract in dry air.
+These floorboards contract as moisture escapes.
+Dry winters make timber contract noticeably.
+Fresh boards may contract after drying.
+Wood fibers contract when they lose water.
+#fabric
+Cotton shirts can contract in hot water.
+Rough washing can make delicate fabrics contract.
+A wool sweater may contract after drying.
+Heat causes these fibers to contract.
+Will the cloth contract in the dryer?
+#gas
+Gases contract when cooled under constant pressure.
+Air can contract inside a balloon during cooling.
+Some gases contract as pressure increases.
+The enclosed gas will contract during cooling.
+Does air contract when its temperature falls?
+#muscle
+Muscles contract to move bones.
+Watch the muscle contract as she bends her arm.
+Leg muscles contract during a jump.
+How quickly can muscle fibers contract?
+These muscles relax and contract in turn.
+#clay
+Wet clay will contract as it dries.
+Potters expect bowls to contract during firing.
+Ceramic tiles may contract in the kiln.
+Drying makes soft clay contract unevenly.
+Some pots contract enough to crack.
+#rubber
+Elastic bands contract when released.
+The stretched rubber will contract again.
+Springs contract after the weight is removed.
+Does this elastic material contract evenly?
+Flexible cords contract to their original length.
+#liquid
+Most liquids contract as they cool.
+Alcohol can contract inside a thermometer.
+Oil tends to contract at lower temperatures.
+The liquid will contract slightly overnight.
+Cooling makes the fluid contract in volume.

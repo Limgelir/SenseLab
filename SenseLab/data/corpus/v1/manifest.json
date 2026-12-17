@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "seed": "SenseLab-corpus-v1-20261214",
+  "inputs": {
+    "catalog": "7da5a4af0eea07321b2befd7f9a26340fe9044b74857726345387fc26011e4ad",
+    "format": "743f11a8b61c6bc52e0eaca80ed75c09447f65db5e67ee8ea26da13a7785af5b",
+    "practice": "62152e9c1c18c42b05539bac90c60633e96af2936e2c571a72c4aad99043846a",
+    "manifest": "3500e6c3cd52071c76ed7424d31dee1e8974566f6ac2afdcb061672a5fc293de",
+    "excluded": "4690dd4894f21102fbc521d620c740d13fafb4c39122ecdc6670e8dd6cfc2bb0"
+  },
+  "reviewSha256": "db32f65ce242f67b31a34dbdb2fb99a272bceebd2c3cc863341abc3a2517d482",
+  "counts": {
+    "practice": 1800,
+    "train": 3600,
+    "validation": 600,
+    "test": 600
+  },
+  "groups": 960,
+  "perSense": {
+    "train": 30,
+    "validation": 5,
+    "test": 5
+  },
+  "files": {
+    "train.json": "2f3bf140985d236a9724b2ecbf44442b1bd4fc492db55fd2dba0cafd65d9c031",
+    "validation.json": "9e9bdb90c71655bcf6c1aa9c12a4a214fb9fe8af40b8cbec90e38225089e7d10",
+    "sealed/test.json": "cc6c46235d05bd1e4f0afcb1b6c8e0b1a6b2b70b4c1c3211d6e65560886eb2ef",
+    "groups.json": "acd12b3caccfeba8dca229837a297f204ff60f738eba6a1003a49af260369949",
+    "excluded.json": "4690dd4894f21102fbc521d620c740d13fafb4c39122ecdc6670e8dd6cfc2bb0",
+    "audit.json": "abe6bd5af370eb6d6837a47f079455959c19c060adb64d5cb04ac49b3e2c1af9"
+  }
+}
